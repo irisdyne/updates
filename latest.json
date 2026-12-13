@@ -1,19 +1,19 @@
 {
   "format": 1,
   "base": {
-    "version": "2.52.1",
+    "version": "2.52.5",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.52.1.bota",
-      "size": 1477832
+      "file": "firmware-esp32dev-2.52.5.bota",
+      "size": 1477944
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.52.1.bota",
-      "size": 1492504
+      "file": "firmware-base_c3-2.52.5.bota",
+      "size": 1492616
     }
   },
   "watch": {
-    "version": "0.32.3",
-    "file": "watch-0.32.3.wota",
-    "size": 1516584
+    "version": "0.32.5",
+    "file": "watch-0.32.5.wota",
+    "size": 1516680
   }
 }
