@@ -12,8 +12,8 @@
     }
   },
   "watch": {
-    "version": "0.35.1",
-    "file": "watch-0.35.1.wota",
+    "version": "0.35.2",
+    "file": "watch-0.35.2.wota",
     "size": 1518856
   }
 }
