@@ -60,6 +60,10 @@
   .signals button { text-align:left; display:flex; align-items:center; gap:8px; font-size:.88rem; line-height:1.2; min-height:48px; }
   .signals button[aria-pressed=true] { border-color:#4aa8ff; box-shadow:0 0 0 1px #4aa8ff; }
   .dot { flex:0 0 13px; height:13px; border-radius:50%; }
+  .units { display:flex; gap:6px; justify-content:center; flex-wrap:wrap; }
+  .units button { min-width:64px; }
+  .stage .units button[aria-pressed=true] { background:#1668d8; border-color:#1668d8; color:#fff; font-weight:700; }
+  .big { font-size:2.4rem; font-weight:700; margin:12px 0 0; min-height:3.6rem; font-variant-numeric:tabular-nums; }
   .loop { margin:8px 0 0; font-size:.85rem; color:#8fa0b8; } .loop span.on { color:#fff; font-weight:700; text-decoration:underline; }
   #pad { touch-action:none; user-select:none; -webkit-user-select:none; cursor:grab; }
   .arrows { display:flex; gap:6px; justify-content:center; }
@@ -142,7 +146,32 @@
         </div></div>
         <div class="see"><strong>You should see:</strong> the dashboard with a live distance.</div>
         <p class="note">A "Not secure" label in the browser is expected; the page stays on your own network.</p>
-        <details><summary>parking.local does not open</summary><p>Check that the phone is on your home Wi-Fi, not on mobile data. Some phones cannot open names ending in <code>.local</code>: use the unit's IP address from your router's device list.</p></details>
+        <details id="localHelp"><summary>parking.local does not open</summary>
+          <ol>
+            <li>Type it in full, with <code>http://</code> in front: <code>http://parking.local</code>. Without it the browser may search the web instead.</li>
+            <li>Stay on your home Wi-Fi. Turn off mobile data and any VPN.</li>
+            <li><strong>Android:</strong> names ending in <code>.local</code> need Android 12 or newer. If yours is newer and it still fails, try turning Private DNS off.</li>
+            <li><strong>iPhone or iPad:</strong> try Safari. For another browser, allow it under Settings &gt; (the browser) &gt; Local Network.</li>
+            <li><strong>Windows:</strong> turn off the VPN and set your home network to Private.</li>
+            <li><strong>Always works: the IP address.</strong> Open your router's list of connected devices and find the unit: its name starts with <code>esp32</code>. Type its address, for example <code>http://192.168.1.23</code>, and save it as a bookmark.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="step" data-title="Choose your units">
+        <h1>Choose your units</h1>
+        <p>Tap the one you like. This guide will use it too.</p>
+        <div class="stage">
+          <div class="units" role="group" aria-label="Distance unit">
+            <button type="button" data-u="cm">CM</button>
+            <button type="button" data-u="in">IN</button>
+            <button type="button" data-u="ft_in">FT + IN</button>
+            <button type="button" data-u="ft">FT</button>
+          </div>
+          <p class="big" id="unitSample">1.20 m</p>
+          <p class="cap">The same distance in each unit.</p>
+        </div>
+        <div class="see"><strong>On your unit:</strong> choose it under <strong>Unit</strong> at the top of the page. The watch follows it.</div>
       </section>
 
       <section class="step" data-title="Mount the sensor">
@@ -169,7 +198,7 @@
           </svg>
           <p class="cap"><span style="color:#2ee27a">Green</span>: what you see. <span style="color:#ff6b6b">Red cone</span>: what the sensor sees.</p>
         </div>
-        <p class="note">Before you fix it to the wall: hold it there, sit in the car and check that you see it. Range: up to about 4 m indoors.</p>
+        <p class="note">Before you fix it to the wall: hold it there, sit in the car and check that you see it. Range: up to about <span id="rangeText">4 m</span> indoors.</p>
         <div class="see"><strong>You should see:</strong> the lights from your seat, and a distance on the phone that changes when the car moves.</div>
         <details><summary>No distance, or it does not change</summary><p>The sensor is probably looking past the car or at the floor: change the tilt. Keep nothing in front of it and keep direct sunlight off the car's front.</p></details>
       </section>
@@ -193,12 +222,12 @@
           <button type="button" class="primary" id="stopBtn">SET STOP HERE</button>
         </div>
         <div class="see"><strong>On your unit:</strong> the line under the button shows the new stop distance.</div>
-        <p class="note">The warning starts at 1.2 m. Change it under Settings &gt; Parking. For sound, tap the speaker button in Driver HUD.</p>
+        <p class="note">The warning starts at <span class="warnAt">1.20 m</span>. Change it under Settings &gt; Parking. For sound, tap the speaker button in Driver HUD.</p>
       </section>
 
       <section class="step" data-title="Learn the colors">
         <h1>Learn the colors</h1>
-        <p>Drag the car closer, or let it park by itself.</p>
+        <p>Your stop point is <strong id="myStop">45 cm</strong> and the warning starts at <strong class="warnAt">1.20 m</strong>. Drag the car closer, or let it park by itself.</p>
         <div class="stage">
           <div class="strip" id="tryStrip" aria-hidden="true"></div>
           <svg class="watch" viewBox="0 0 240 240" width="190" role="img" aria-label="Watch preview">
@@ -229,7 +258,7 @@
         </div>
         <div class="see"><strong>You should see:</strong> <strong>PAIRED</strong> on the watch. Check that the new entry in the list is your watch.</div>
         <details><summary>It does not pair</summary><p>Keep the watch close to the unit, check that Watch Link is ON and open the window again.</p></details>
-        <p class="note">No watch? Press Next.</p>
+        <p><button type="button" id="skipWatch">I have no watch</button></p>
       </section>
 
       <section class="step" data-title="Use the watch">
@@ -280,7 +309,7 @@
     <div class="card">
       <h2 style="margin-top:0">Problems</h2>
       <details><summary>The watch shows NO LINK</summary><p>Make sure the unit is powered, Watch Link is ON (Watches page) and the watch is within range.</p></details>
-      <details><summary>parking.local does not open</summary><p>Use your home Wi-Fi, not mobile data. Or use the unit's IP address from your router's device list.</p></details>
+      <div id="localCopy"></div>
       <details><summary>No distance, or it jumps</summary><p>Point the sensor straight at a flat surface and keep sunlight off the target.</p></details>
       <details><summary>The setup network does not appear</summary><p>Wait a minute after power-up. It normally appears only when the unit is not connected to a home Wi-Fi.</p></details>
       <details><summary>I forgot the admin password</summary><p>There is no reset button. Write to <code>irisdynehq@gmail.com</code></p></details>
@@ -290,7 +319,7 @@
 
 <nav class="foot" id="foot"><div>
   <button type="button" id="back">Back</button>
-  <button type="button" class="primary" id="next">Next</button>
+  <button type="button" class="primary" id="next">Start</button>
 </div></nav>
 
 <script>
@@ -301,18 +330,20 @@
   function $(id) { return document.getElementById(id); }
   function q(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
 
-  // ---- Steps and progress (only the step number and the checkbox are kept, in this browser) ----
-  var steps = q('.step'), dots = $('dots'), at = 0, seen = 0, agreed = false;
+  // ---- Steps and progress (step, checkbox, unit and stop point are kept, in this browser) ----
+  var steps = q('.step'), dots = $('dots'), at = 0, seen = 0, agreed = false, unit = 'cm', stopAt = 450;
   try {
     var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
     at = Math.min(steps.length - 1, Math.max(0, saved.at | 0));
     seen = Math.min(steps.length - 1, Math.max(at, saved.seen | 0));
     agreed = saved.agreed === true;
+    if (['cm', 'in', 'ft_in', 'ft'].indexOf(saved.unit) >= 0) unit = saved.unit;
+    if (saved.stop >= 150 && saved.stop <= 2500) stopAt = Number(saved.stop);
   } catch (e) { at = 0; }
   if (!agreed) at = 0;
   $('agree').checked = agreed;
 
-  function save() { try { localStorage.setItem(KEY, JSON.stringify({ at: at, seen: seen, agreed: agreed })); } catch (e) { } }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify({ at: at, seen: seen, agreed: agreed, unit: unit, stop: stopAt })); } catch (e) { } }
   function go(n) {
     at = Math.min(steps.length - 1, Math.max(0, n));
     if (at > 0 && !agreed) at = 0;
@@ -330,8 +361,9 @@
     });
     $('back').disabled = at === 0;
     var last = at === steps.length - 1;
-    $('next').textContent = last ? 'Finished' : (at === 0 ? 'Start' : 'Done, next');
-    $('next').disabled = last || (at === 0 && !agreed);
+    $('next').textContent = at === 0 ? 'Start' : 'Next';
+    $('next').disabled = at === 0 && !agreed;
+    $('next').hidden = last;
     save();
   }
   steps.forEach(function (s, i) {
@@ -344,6 +376,7 @@
   $('next').addEventListener('click', function () { go(at + 1); window.scrollTo(0, 0); });
   $('back').addEventListener('click', function () { go(at - 1); window.scrollTo(0, 0); });
   $('agree').addEventListener('change', function () { agreed = this.checked; go(at); });
+  $('skipWatch').addEventListener('click', function () { seen = steps.length - 1; go(steps.length - 1); window.scrollTo(0, 0); });
   $('restart').addEventListener('click', function () { agreed = false; seen = 0; $('agree').checked = false; go(0); window.scrollTo(0, 0); });
   $('helpBtn').addEventListener('click', function () {
     var open = $('help').hidden;
@@ -353,6 +386,10 @@
     this.textContent = open ? 'Back to the guide' : 'Help';
     window.scrollTo(0, 0);
   });
+
+  var copy = $('localHelp').cloneNode(true);
+  copy.removeAttribute('id');
+  $('localCopy').appendChild(copy);
 
   // ---- Light strips ----
   function buildStrip(el) {
@@ -411,9 +448,23 @@
 
   var bootLeds = buildStrip(document.querySelector('[data-anim=boot]'));
 
+  // ---- Units, as the dashboard formats them (the watch shows whole inches for FT + IN) ----
+  function fmt(mm, onWatch) {
+    if (unit === 'in') return (mm / 25.4).toFixed(1) + ' in';
+    if (unit === 'ft') return (mm / 304.8).toFixed(2) + ' ft';
+    if (unit === 'ft_in') {
+      var all = mm / 25.4, ft = Math.floor(all / 12), rest = Number((all - ft * 12).toFixed(onWatch ? 0 : 1));
+      if (rest >= 12) { ft += 1; rest = 0; }
+      return ft + "' " + rest + '"';
+    }
+    var cm = Math.round(mm / 10);
+    return cm >= 100 ? (cm / 100).toFixed(2) + ' m' : cm + ' cm';
+  }
+  // Where the warning starts: 1.2 m, moved up like SET STOP HERE does when the stop point is close to it
+  function warnAt() { return stopAt + 200 >= 1200 ? Math.min(3800, stopAt + 600) : 1200; }
+
   // ---- Stop point practice ----
   function carX(mm) { return 22 + mm * 0.076; }
-  var stopAt = 450;
   function drawStop() {
     var mm = Number($('stopRange').value);
     $('stopCar').setAttribute('transform', 'translate(' + carX(mm) + ',0)');
@@ -422,27 +473,29 @@
   }
   $('stopRange').addEventListener('input', function () {
     drawStop();
-    $('stopText').textContent = 'The car is ' + Math.round(this.value / 10) + ' cm from the wall.';
+    $('stopText').textContent = 'The car is ' + fmt(Number(this.value)) + ' from the wall.';
   });
   $('stopBtn').addEventListener('click', function () {
     stopAt = Number($('stopRange').value);
     drawStop();
-    $('stopText').textContent = 'Stop point saved: ' + Math.round(stopAt / 10) + ' cm. Red dashed line.';
+    $('stopText').textContent = 'Stop point saved: ' + fmt(stopAt) + '. Red dashed line.';
+    refresh();
+    save();
   });
-  drawStop();
 
-  // ---- Colors practice (stop 45 cm, warning 1.2 m, the unit's defaults) ----
-  var STOP = 450, WARN = 1200, FAR = 3000, ARC = 508.9, CIRC = 678.6;
+  // ---- Colors practice, with the stop point of the step before ----
+  var ARC = 508.9, CIRC = 678.6;
   var tryLeds = buildStrip($('tryStrip')), drive = 0;
   function show(mm) {
-    var zone = mm <= STOP ? 'STOP' : (mm <= WARN ? 'WARN' : 'SAFE');
-    var f = Math.max(0, Math.min(1, (WARN - mm) / (WARN - STOP)));
+    var stop = stopAt, warn = warnAt(), far = Math.max(3000, warn + 500);
+    var zone = mm <= stop ? 'STOP' : (mm <= warn ? 'WARN' : 'SAFE');
+    var f = Math.max(0, Math.min(1, (warn - mm) / (warn - stop)));
     var color = zone === 'STOP' ? '#ff2a2a' : (zone === 'WARN' ? '#ff9f0a' : '#00d060');
     var lit = zone === 'WARN' ? Math.max(1, Math.round(N * f)) : N;
     var led = zone === 'STOP' ? RED : (zone === 'WARN' ? AMBER : GREEN);
     paint(tryLeds, function (i) { return i < lit ? [led, 1] : null; });
     var part = 1, width = 13;
-    if (zone === 'SAFE') width = Math.max(1, Math.min(13, 1 + (mm - WARN) * 12 / (FAR - WARN)));
+    if (zone === 'SAFE') width = Math.max(1, Math.min(13, 1 + (mm - warn) * 12 / (far - warn)));
     else if (zone === 'WARN') part = Math.max(0.06, f);
     var r = 108 + (13 - width) / 2, k = r / 108, fill = $('ringFill');
     $('ringTrack').setAttribute('stroke', zone === 'SAFE' ? '#000' : '#262d3a');
@@ -450,7 +503,7 @@
     fill.setAttribute('stroke-width', width);
     fill.setAttribute('r', r);
     fill.setAttribute('stroke-dasharray', (ARC * k * part) + ' ' + (CIRC * k));
-    $('wDist').textContent = mm < 1000 ? Math.round(mm / 10) + ' cm' : (mm / 1000).toFixed(2) + ' m';
+    $('wDist').textContent = fmt(mm, true);
     $('wZone').textContent = zone;
     $('wZone').setAttribute('fill', color);
   }
@@ -458,15 +511,34 @@
   $('driveBtn').addEventListener('click', function () {
     var s = $('dist');
     clearInterval(drive);
-    s.value = 3000;
+    s.value = s.max;
     drive = setInterval(function () {
-      var mm = Number(s.value), next = Math.max(STOP, mm - (mm > WARN ? 40 : 15));
+      var mm = Number(s.value), next = Math.max(stopAt, mm - (mm > warnAt() ? 40 : 15));
       s.value = next;
       show(next);
-      if (next <= STOP) clearInterval(drive);
+      if (next <= stopAt) clearInterval(drive);
     }, 70);
   });
-  show(2500);
+
+  // Everything that shows a distance, after the unit or the stop point changed
+  function refresh() {
+    var warn = warnAt(), s = $('dist');
+    clearInterval(drive);
+    $('unitSample').textContent = fmt(1200);
+    q('.units button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-u') === unit ? 'true' : 'false'); });
+    q('.warnAt').forEach(function (e) { e.textContent = fmt(warn); });
+    $('myStop').textContent = fmt(stopAt);
+    $('rangeText').textContent = unit === 'cm' ? '4 m' : '13 ft';
+    s.min = stopAt;
+    s.max = Math.max(3000, warn + 900);
+    s.value = Math.round((warn + Number(s.max)) / 2);
+    show(Number(s.value));
+  }
+  q('.units button').forEach(function (b) {
+    b.addEventListener('click', function () { unit = b.getAttribute('data-u'); refresh(); save(); });
+  });
+  drawStop();
+  refresh();
 
   // ---- Pairing practice ----
   var pairTimer = 0;
