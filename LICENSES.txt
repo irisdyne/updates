@@ -2,7 +2,7 @@ DRAFT - prepared by an AI assistant, not legal advice - for review by a qualifie
 
 ==============================================================================
 OPEN SOURCE LICENSES AND THIRD-PARTY NOTICES
-Parking Base Unit and Driver Watch firmware, and the Base Unit web dashboard
+Parking Base Unit and Car Display firmware, and the Base Unit web dashboard
 ==============================================================================
 
 This product contains software written by the product owner and software written by others. The software
@@ -11,7 +11,7 @@ end-user licence agreement limits the rights you receive under those terms. The 
 described in the files LICENSE_DRAFT.md and NOTICE.
 
 Section 1 lists each component (name, version, licence, copyright, source URL, and whether it is used in the
-Base Unit, the Driver Watch, or both). Section 2 explains how to obtain the corresponding source code and how to
+Base Unit, the Car Display, or both). Section 2 explains how to obtain the corresponding source code and how to
 rebuild and reinstall the parts licensed under the GNU Lesser General Public License. Section 3 contains the
 full text of each distinct licence once.
 
@@ -251,7 +251,7 @@ Web dashboard (web-dashboard/): none found. web-dashboard contains app.js, index
 
 The following components are licensed under the GNU Lesser General Public License (LGPL) and are linked into the
 firmware image: AsyncTCP and ESPAsyncWebServer (LGPL-3.0, Base Unit) and the Arduino-ESP32 core (LGPL-2.1 or
-later, Base Unit and Driver Watch). You are entitled to the complete corresponding source code of these
+later, Base Unit and Car Display). You are entitled to the complete corresponding source code of these
 components and to the object files and tools needed to relink the firmware with a modified version of them.
 The exact library versions, PlatformIO platform versions, build commands and flashing steps are in the file
 docs/legal/RELINK_KIT.md of the product's source repository. The unmodified source of each LGPL component is
