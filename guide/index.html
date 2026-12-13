@@ -106,6 +106,7 @@
       <section class="step" data-title="Join the setup Wi-Fi">
         <h1>Join the setup Wi-Fi</h1>
         <p>On your phone open Wi-Fi settings and tap <code>Base-Unit-Setup-XXXX</code>. It has no password.</p>
+        <p>Write down the last 4 characters (digits and letters, for example <code>371C</code>). That is your <strong>unit code</strong>.</p>
         <div class="stage"><div class="phone">
           <p class="mt">Wi-Fi</p>
           <div class="f">Neighbor network</div>
@@ -153,7 +154,7 @@
             <li><strong>Android:</strong> names ending in <code>.local</code> need Android 12 or newer. If yours is newer and it still fails, try turning Private DNS off.</li>
             <li><strong>iPhone or iPad:</strong> try Safari. For another browser, allow it under Settings &gt; (the browser) &gt; Local Network.</li>
             <li><strong>Windows:</strong> turn off the VPN and set your home network to Private.</li>
-            <li><strong>Always works: the IP address.</strong> Open your router's list of connected devices and find the unit: its name starts with <code>esp32</code>. Type its address, for example <code>http://192.168.1.23</code>, and save it as a bookmark.</li>
+            <li><strong>Always works: the IP address.</strong> Open your router's list of connected devices and find the unit: its name starts with <code>esp32</code> and ends with your unit code, the same 4 characters as in <code>Base-Unit-Setup-XXXX</code> (digits and letters, for example <code>371C</code>). Type its address, for example <code>http://192.168.1.23</code>, and save it as a bookmark.</li>
           </ol>
         </details>
       </section>
