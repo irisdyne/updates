@@ -70,4 +70,4 @@ nav.foot button { padding:12px; }
 .door:active, .door:focus-visible { border-color:var(--accent); }
 .door b { display:block; font-size:1.35rem; color:var(--accent); }
 .door span { display:block; color:var(--muted); margin-top:4px; }
-#imuText { min-height:4.8em; }
+#imuText { min-height:6.2em; }
