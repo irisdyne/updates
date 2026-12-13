@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Irisdyne - User guide</title>
-<link rel="stylesheet" href="guide.css?v=5">
+<link rel="stylesheet" href="guide.css?v=6">
 </head>
 <body>
 <main>
@@ -19,6 +19,7 @@
     <a class="btn" href="#driving">Driving</a>
     <a class="btn" href="#updates">Updates</a>
     <a class="btn" href="#help">Problems</a>
+    <a class="btn" href="#new">What's new</a>
   </nav>
 
   <div class="card">
@@ -210,11 +211,18 @@
 
     <section data-tab="updates" hidden>
       <h1>Updates</h1>
-      <p>When a new version is out, the page asks you (your phone needs internet). Press <strong>Update all</strong>, keep the page open and keep everything powered until it says it is done.</p>
+      <p>When a new version is out, the page asks you (your phone needs internet). Press <strong>Update all</strong>, keep the page open and keep everything powered until it says it is done. Pressed <strong>Later</strong>? Go to <strong>Settings &gt; Firmware update</strong> and press <strong>Update all</strong> there.</p>
+      <p>The same is under <strong>Settings &gt; Firmware update &gt; Updates</strong>: each device shows its version, and <strong>Check now</strong> looks again. A progress bar appears only during an update.</p>
+      <details><summary>Sign in needed, or Not available</summary><p>Another unit or car display still waits for the new version. For <strong>Sign in needed</strong>, sign in on that unit. For <strong>Not available</strong>, power it and keep it within range.</p></details>
       <div class="see"><strong>Never unplug during an update.</strong></div>
       <h2>Tell us</h2>
       <p>What worked, what confused you, what broke. Include the version shown at the top of the page and what you were doing.</p>
       <p><a href="mailto:irisdynehq@gmail.com?subject=Irisdyne%20tester%20feedback">irisdynehq@gmail.com</a></p>
+    </section>
+
+    <section data-tab="new" hidden>
+      <h1>What's new</h1>
+      <div id="news"><p>The list needs an internet connection.</p></div>
     </section>
 
     <section data-tab="help" hidden>
@@ -247,6 +255,20 @@
     window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', show);
+
+  // What's new: the same list the update window shows (../latest.json), as plain text.
+  if (location.protocol !== 'file:') fetch('../latest.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (l) {
+    var box = $('news');
+    if (!Array.isArray(l.notes) || !l.notes.length) return;
+    box.textContent = '';
+    l.notes.forEach(function (n) {
+      var h = document.createElement('h2'), ul = document.createElement('ul');
+      h.textContent = 'Version ' + n.base;
+      (n.items || []).forEach(function (t) { var li = document.createElement('li'); li.textContent = String(t); ul.appendChild(li); });
+      box.appendChild(h);
+      box.appendChild(ul);
+    });
+  }).catch(function () {});
   $('resume').hidden = !st.agreed;
 
   var lights = G.lights($('lightBox'));

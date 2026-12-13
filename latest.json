@@ -1,19 +1,40 @@
 {
   "format": 1,
   "base": {
-    "version": "2.58.1",
+    "version": "2.59.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.58.1.bota",
-      "size": 1482968
+      "file": "firmware-esp32dev-2.59.0.bota",
+      "size": 1483864
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.58.1.bota",
-      "size": 1497704
+      "file": "firmware-base_c3-2.59.0.bota",
+      "size": 1498600
     }
   },
   "watch": {
     "version": "0.35.2",
     "file": "watch-0.35.2.wota",
     "size": 1518856
-  }
+  },
+  "notes": [
+    {
+      "base": "2.59.0",
+      "watch": "0.35.2",
+      "items": [
+        "Updates now list what changed, with a link to the guide.",
+        "The update window says where to update later: Settings > Firmware update.",
+        "The empty progress bar is hidden until something is being installed.",
+        "Fixed: a new version was announced when everything was already up to date."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.58.1",
+      "watch": "0.35.2",
+      "items": [
+        "Fixed: after a car display update the bay name shows again within seconds."
+      ],
+      "guide": ""
+    }
+  ]
 }
