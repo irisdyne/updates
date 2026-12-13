@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.54.0",
+    "version": "2.55.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.54.0.bota",
-      "size": 1480200
+      "file": "firmware-esp32dev-2.55.0.bota",
+      "size": 1480904
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.54.0.bota",
-      "size": 1494824
+      "file": "firmware-base_c3-2.55.0.bota",
+      "size": 1495256
     }
   },
   "watch": {
