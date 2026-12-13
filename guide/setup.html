@@ -9,7 +9,7 @@
 </head>
 <body>
 <main>
-  <header><b>Installation guide</b><button type="button" id="helpBtn">Help</button></header>
+  <header><b>Installation guide</b><span><a class="btn" id="menuLink" href="index.html#menu">All guides</a> <button type="button" id="helpBtn">Help</button></span></header>
 
   <div id="guide">
     <div class="bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div>
@@ -244,6 +244,8 @@
     $('next').textContent = at === 0 ? 'Start' : 'Next';
     $('next').disabled = at === 0 && !st.agreed;
     $('next').hidden = at === steps.length - 1;
+    // Steps 3 and 4: the phone is on the unit's own Wi-Fi, without internet, so another page would not load
+    $('menuLink').style.visibility = at === 2 || at === 3 ? 'hidden' : '';
     G.save();
   }
   function jump(n) { go(n); window.scrollTo(0, 0); }
