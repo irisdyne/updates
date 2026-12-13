@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Irisdyne - User guide</title>
+<link rel="stylesheet" href="guide.css?v=3">
+</head>
+<body>
+<main>
+  <header><b>User guide</b><a class="btn" href="index.html#menu">All guides</a></header>
+  <p id="resume" hidden><a href="setup.html">&larr; Back to the installation guide</a></p>
+
+  <nav class="tabs" id="tabs">
+    <a class="btn" href="#colors">Colors</a>
+    <a class="btn" href="#lights">Lights</a>
+    <a class="btn" href="#display">Car display</a>
+    <a class="btn" href="#driving">Driving</a>
+    <a class="btn" href="#updates">Updates</a>
+    <a class="btn" href="#help">Problems</a>
+  </nav>
+
+  <div class="card">
+    <section data-tab="colors">
+      <h1>Parking colors</h1>
+      <p>Stop point <strong id="myStop">45 cm</strong>, warning from <strong class="warnAt">1.20 m</strong>. Drag the car closer, or let it park by itself.</p>
+      <div class="stage">
+        <div class="strip" id="tryStrip" aria-hidden="true"></div>
+        <svg viewBox="0 0 240 240" width="190" role="img" aria-label="Car display preview">
+          <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
+          <circle id="ringTrack" cx="120" cy="120" r="108" fill="none" stroke="#000" stroke-width="13" stroke-dasharray="508.9 678.6" transform="rotate(135 120 120)"/>
+          <circle id="ringFill" cx="120" cy="120" r="108" fill="none" stroke="#00d060" stroke-width="13" stroke-dasharray="508.9 678.6" transform="rotate(135 120 120)"/>
+          <text id="wDist" x="120" y="134" text-anchor="middle" fill="#fff" font-size="48" font-weight="700">2.50 m</text>
+          <text id="wZone" x="120" y="200" text-anchor="middle" fill="#00d060" font-size="26" font-weight="700">SAFE</text>
+        </svg>
+        <input type="range" id="dist" min="450" max="3000" step="10" value="2500" aria-label="Distance to the wall">
+        <button type="button" id="driveBtn">Park the car for me</button>
+        <p class="mt" style="margin-top:12px">Units</p>
+        <div class="units" role="group" aria-label="Distance unit">
+          <button type="button" data-u="cm">CM</button>
+          <button type="button" data-u="in">IN</button>
+          <button type="button" data-u="ft_in">FT + IN</button>
+          <button type="button" data-u="ft">FT</button>
+        </div>
+      </div>
+      <div class="see"><strong>Green</strong> keep going. <strong>Amber</strong> slow down, it fills up. <strong>Red</strong> stop now.</div>
+      <p class="note">On your unit: <strong>Driver HUD</strong> &gt; <strong>SET STOP HERE</strong> saves where you stop. For sound, tap the speaker button there. <a href="setup.html#stop">Show me how</a></p>
+    </section>
+
+    <section data-tab="lights" hidden>
+      <h1>Light signals</h1>
+      <p>Tap a signal to see it. The light strip is on from the start; to turn it off: Settings &gt; LED strip.</p>
+      <div id="lightBox"></div>
+    </section>
+
+    <section data-tab="display" hidden>
+      <h1>Car display</h1>
+      <p><strong>Main, Graph and Approach form a loop:</strong> swipe left or right to go round. From Main, swipe up for Link info and down for Brightness. Try it:</p>
+      <div class="stage">
+        <svg id="pad" viewBox="0 0 240 240" width="200" role="img" aria-label="Swipe practice">
+          <circle cx="120" cy="120" r="116" fill="#000" stroke="#00d060" stroke-width="6"/>
+          <text id="padTitle" x="120" y="128" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">MAIN</text>
+        </svg>
+        <p class="loop" aria-hidden="true"><span data-s="main">Main</span> &#8644; <span data-s="left">Graph</span> &#8644; <span data-s="right">Approach</span> &#8644; <span data-s="main">Main</span></p>
+        <p class="cap" id="padText"></p>
+        <div class="arrows">
+          <button type="button" data-g="left" aria-label="Swipe left">&larr;</button>
+          <button type="button" data-g="up" aria-label="Swipe up">&uarr;</button>
+          <button type="button" data-g="down" aria-label="Swipe down">&darr;</button>
+          <button type="button" data-g="right" aria-label="Swipe right">&rarr;</button>
+        </div>
+      </div>
+      <ul>
+        <li>Parked on level ground: hold a finger on the main screen for 2 seconds to calibrate the motion sensor.</li>
+        <li>After you drive away it changes to the <a href="#driving">driving screens</a>.</li>
+        <li>To unpair: delete the car display in the page, or hold 5 seconds on Link info.</li>
+        <li>It shows NO LINK: make sure the unit is powered, Car Display Link is ON (Car Display page) and the car display is within range.</li>
+      </ul>
+      <p><a href="setup.html#pair">Pair a car display</a></p>
+    </section>
+
+    <section data-tab="driving" hidden>
+      <h1>Driving screens</h1>
+      <p>About 4 seconds after you drive away, the car display switches to these screens, from its motion sensor. They form a loop: swipe left or right.</p>
+      <div class="stage">
+        <svg id="imuPad" class="pad" viewBox="0 0 240 240" width="200" role="img" aria-label="Driving screens">
+          <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
+          <g id="imu0">
+            <clipPath id="round"><circle cx="120" cy="120" r="112"/></clipPath>
+            <g clip-path="url(#round)"><g transform="rotate(-9 120 120)"><rect x="-20" y="-20" width="280" height="140" fill="#0b2350"/><rect x="-20" y="120" width="280" height="140" fill="#12100e"/><line x1="-20" y1="120" x2="260" y2="120" stroke="#00e5ff" stroke-width="3"/></g></g>
+            <path d="M66 128h34l10 10h20l10-10h34" fill="none" stroke="#ffb300" stroke-width="5"/>
+            <text x="70" y="188" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">9&#176; L</text>
+            <text x="170" y="188" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">2&#176; UP</text>
+          </g>
+          <g id="imu1">
+            <g transform="rotate(6 70 98)" fill="#e8eef7"><path d="M40 110v-16l10-18h40l10 18v16z"/><rect x="42" y="110" width="12" height="10" fill="#8fa0b8"/><rect x="86" y="110" width="12" height="10" fill="#8fa0b8"/></g>
+            <g transform="rotate(-8 172 98)" fill="#e8eef7"><path d="M130 108v-12l20-6 20-14h18l24 18 6 4v10z"/><circle cx="148" cy="110" r="10" fill="#8fa0b8"/><circle cx="198" cy="110" r="10" fill="#8fa0b8"/></g>
+            <line x1="30" y1="134" x2="210" y2="134" stroke="#2a3344" stroke-width="2"/>
+            <text x="70" y="166" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">6&#176; R</text>
+            <text x="172" y="166" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">8&#176; UP</text>
+            <text x="120" y="48" text-anchor="middle" fill="#8fa0b8" font-size="18" font-weight="700">INCLINE</text>
+          </g>
+          <g id="imu2" fill="none" stroke="#00e5ff">
+            <circle cx="120" cy="120" r="96" stroke-width="2"/><circle cx="120" cy="120" r="64" opacity=".5"/><circle cx="120" cy="120" r="32" opacity=".5"/>
+            <path d="M24 120h192M120 24v192" opacity=".35"/><circle cx="146" cy="96" r="12" fill="#00e5ff"/>
+            <text x="120" y="50" text-anchor="middle" fill="#8fa0b8" stroke="none" font-size="18" font-weight="700">G-FORCE</text>
+            <text x="120" y="198" text-anchor="middle" fill="#fff" stroke="none" font-size="22" font-weight="700">0.21 g</text>
+          </g>
+          <g id="imu3">
+            <path d="M27 120a93 93 0 0 1 186 0" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="3 21.35"/>
+            <path d="M120 120L176 62" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="120" cy="120" r="9" fill="#8fa0b8"/>
+            <text x="52" y="142" text-anchor="middle" fill="#ff4d4d" font-size="16" font-weight="700">BRAKE</text>
+            <text x="188" y="142" text-anchor="middle" fill="#2ee27a" font-size="16" font-weight="700">ACCEL</text>
+            <text x="120" y="164" text-anchor="middle" fill="#2ee27a" font-size="24" font-weight="700">0.31 g</text>
+          </g>
+          <g id="imu4">
+            <line x1="30" y1="120" x2="210" y2="120" stroke="#8fa0b8"/>
+            <path d="M36 120v-12M48 120v-26M60 120v-40M72 120v-18M126 120v-30M138 120v-44M150 120v-16M192 120v-22M204 120v-34" stroke="#2ee27a" stroke-width="7"/>
+            <path d="M90 120v22M102 120v46M114 120v18M168 120v34M180 120v14" stroke="#ff4d4d" stroke-width="7"/>
+            <text x="120" y="48" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">ACCEL 60 s</text>
+          </g>
+          <g id="imu5">
+            <text x="120" y="52" text-anchor="middle" fill="#8fa0b8" font-size="18" font-weight="700">RUN</text>
+            <text x="120" y="142" text-anchor="middle" fill="#fff" font-size="72" font-weight="700">64</text>
+            <text x="120" y="170" text-anchor="middle" fill="#8fa0b8" font-size="18">km/h, estimate</text>
+            <path d="M50 196h140" stroke="#2ee27a" stroke-width="6" stroke-linecap="round"/>
+          </g>
+          <g id="imu6" fill="#fff" font-size="21" font-weight="700">
+            <text x="120" y="48" text-anchor="middle" fill="#8fa0b8" font-size="18">TRIP</text>
+            <text x="52" y="84">ACCEL</text><text x="188" y="84" text-anchor="end">0.34 g</text>
+            <text x="52" y="112">BRAKE</text><text x="188" y="112" text-anchor="end">0.52 g</text>
+            <text x="52" y="140">LEFT</text><text x="188" y="140" text-anchor="end">0.28 g</text>
+            <text x="52" y="168">RIGHT</text><text x="188" y="168" text-anchor="end">0.31 g</text>
+            <text x="52" y="196">BUMP</text><text x="188" y="196" text-anchor="end">0.12 g</text>
+          </g>
+        </svg>
+        <p class="cap" id="imuText"></p>
+        <div class="arrows">
+          <button type="button" data-i="1" aria-label="Swipe left">&larr;</button>
+          <button type="button" data-i="-1" aria-label="Swipe right">&rarr;</button>
+        </div>
+      </div>
+      <div class="see"><strong>Choose your screens:</strong> in the page open <strong>Car Display</strong> and press <strong>Screens</strong> next to your car display. Turn screens off or change their order.</div>
+      <p class="note">Glance only: never operate or read the screens while it takes your eyes off the road. RUN is a rough estimate and is for closed roads only.</p>
+    </section>
+
+    <section data-tab="updates" hidden>
+      <h1>Updates</h1>
+      <p>When a new version is out, the page asks you (your phone needs internet). Press <strong>Update all</strong>, keep the page open and keep everything powered until it says it is done.</p>
+      <div class="see"><strong>Never unplug during an update.</strong></div>
+      <h2>Tell us</h2>
+      <p>What worked, what confused you, what broke. Include the version shown at the top of the page and what you were doing.</p>
+      <p><a href="mailto:irisdynehq@gmail.com?subject=Irisdyne%20tester%20feedback">irisdynehq@gmail.com</a></p>
+    </section>
+
+    <section data-tab="help" hidden>
+      <h1>Problems</h1>
+      <div data-local></div>
+      <details><summary>No distance, or it jumps</summary><p>Point the sensor straight at a flat surface and keep sunlight off the target. <a href="setup.html#mount">Check the mounting</a></p></details>
+      <details><summary>The car display shows NO LINK</summary><p>Make sure the unit is powered, Car Display Link is ON (Car Display page) and the car display is within range.</p></details>
+      <details><summary>The setup network does not appear</summary><p>Wait a minute after power-up. It normally appears only when the unit is not connected to a home Wi-Fi.</p></details>
+      <details><summary>I forgot the admin password</summary><p>There is no reset button. Write to <code>irisdynehq@gmail.com</code></p></details>
+      <p><a href="setup.html">Set up a unit again: installation guide</a></p>
+    </section>
+  </div>
+  <p class="note">A parking aid only, not a safety device: always look around the car yourself.</p>
+</main>
+
+<script src="guide.js?v=2"></script>
+<script>
+(function () {
+  var $ = G.$, q = G.q, st = G.state;
+
+  // ---- Tabs, by the part after # in the address ----
+  var sections = q('[data-tab]'), links = q('#tabs a'), tab = 'colors';
+  function show() {
+    var want = location.hash.slice(1);
+    tab = sections.some(function (s) { return s.getAttribute('data-tab') === want; }) ? want : 'colors';
+    sections.forEach(function (s) { s.hidden = s.getAttribute('data-tab') !== tab; });
+    links.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  $('resume').hidden = !st.agreed;
+
+  var lights = G.lights($('lightBox'));
+
+  // ---- Colors practice, with the stop point from the installation guide ----
+  var ARC = 508.9, CIRC = 678.6;
+  var tryLeds = G.buildStrip($('tryStrip')), drive = 0;
+  function zoneAt(mm) {
+    var stop = st.stop, warn = G.warnAt(), far = Math.max(3000, warn + 500);
+    var zone = mm <= stop ? 'STOP' : (mm <= warn ? 'WARN' : 'SAFE');
+    var f = Math.max(0, Math.min(1, (warn - mm) / (warn - stop)));
+    var color = zone === 'STOP' ? '#ff2a2a' : (zone === 'WARN' ? '#ff9f0a' : '#00d060');
+    var lit = zone === 'WARN' ? Math.max(1, Math.round(G.N * f)) : G.N;
+    var led = zone === 'STOP' ? G.RED : (zone === 'WARN' ? G.AMBER : G.GREEN);
+    G.paint(tryLeds, function (i) { return i < lit ? [led, 1] : null; });
+    var part = 1, width = 13;
+    if (zone === 'SAFE') width = Math.max(1, Math.min(13, 1 + (mm - warn) * 12 / (far - warn)));
+    else if (zone === 'WARN') part = Math.max(0.06, f);
+    var r = 108 + (13 - width) / 2, k = r / 108, fill = $('ringFill');
+    $('ringTrack').setAttribute('stroke', zone === 'SAFE' ? '#000' : '#262d3a');
+    fill.setAttribute('stroke', color);
+    fill.setAttribute('stroke-width', width);
+    fill.setAttribute('r', r);
+    fill.setAttribute('stroke-dasharray', (ARC * k * part) + ' ' + (CIRC * k));
+    $('wDist').textContent = G.fmt(mm, true);
+    $('wZone').textContent = zone;
+    $('wZone').setAttribute('fill', color);
+  }
+  $('dist').addEventListener('input', function () { clearInterval(drive); zoneAt(Number(this.value)); });
+  $('driveBtn').addEventListener('click', function () {
+    var s = $('dist');
+    clearInterval(drive);
+    s.value = s.max;
+    drive = setInterval(function () {
+      var mm = Number(s.value), next = Math.max(st.stop, mm - (mm > G.warnAt() ? 40 : 15));
+      s.value = next;
+      zoneAt(next);
+      if (next <= st.stop) clearInterval(drive);
+    }, 70);
+  });
+  function refresh() {
+    var warn = G.warnAt(), s = $('dist');
+    clearInterval(drive);
+    q('.warnAt').forEach(function (e) { e.textContent = G.fmt(warn); });
+    $('myStop').textContent = G.fmt(st.stop);
+    s.min = st.stop;
+    s.max = Math.max(3000, warn + 900);
+    s.value = Math.round((warn + Number(s.max)) / 2);
+    zoneAt(Number(s.value));
+  }
+  G.unitButtons(refresh);
+  refresh();
+
+  // ---- Swipe practice ----
+  var screens = {
+    main: ['MAIN', 'Distance, zone and motion. The ring fills as you get close.'],
+    left: ['GRAPH', 'The distance over the last 30 seconds.'],
+    right: ['APPROACH', 'Seconds left to the stop point, speed and distance.'],
+    up: ['LINK INFO', 'Signal strength and software version. Any swipe goes back.'],
+    down: ['BRIGHTNESS', 'Tap the upper half for brighter, the lower half for darker. Any swipe goes back.']
+  };
+  var on = 'main';
+  function screen(name) {
+    on = name; $('padTitle').textContent = screens[name][0]; $('padText').textContent = screens[name][1];
+    q('.loop span').forEach(function (s) { s.className = s.getAttribute('data-s') === name ? 'on' : ''; });
+  }
+  function swipe(g) {
+    if (on === 'main') screen(g);
+    else if ((on === 'left' || on === 'right') && (g === 'left' || g === 'right')) {
+      var circle = ['main', 'left', 'right'], i = circle.indexOf(on);
+      screen(circle[(i + (g === 'left' ? 1 : 2)) % 3]);
+    } else screen('main');
+  }
+  var sx = 0, sy = 0, down = false;
+  $('pad').addEventListener('pointerdown', function (e) { down = true; sx = e.clientX; sy = e.clientY; this.setPointerCapture(e.pointerId); });
+  $('pad').addEventListener('pointerup', function (e) {
+    if (!down) return;
+    down = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 30) return;
+    swipe(Math.abs(dx) > Math.abs(dy) ? (dx < 0 ? 'left' : 'right') : (dy < 0 ? 'up' : 'down'));
+  });
+  q('.arrows button[data-g]').forEach(function (b) { b.addEventListener('click', function () { swipe(b.getAttribute('data-g')); }); });
+  screen('main');
+
+  // ---- Driving screens ----
+  var imuTexts = [
+    'HORIZON: how the car leans, left or right, and up or down.',
+    'INCLINE: the same angles drawn on two cars.',
+    'G-FORCE: the ball moves as you feel it, when braking or turning. Hold 2 s to reset the peaks.',
+    'DIAL: a needle for speeding up and braking.',
+    'ACCEL: speeding up and braking over the last minute.',
+    'RUN: times an acceleration run. Hold 2 s to start. An estimate only.',
+    'TRIP: the strongest moments since the last reset.'
+  ];
+  var imu = 0, ix = 0, iDown = false;
+  function imuShow(n) {
+    imu = (n + imuTexts.length) % imuTexts.length;
+    for (var i = 0; i < imuTexts.length; i++) $('imu' + i).style.display = i === imu ? '' : 'none';
+    $('imuText').textContent = (imu + 1) + ' of ' + imuTexts.length + '. ' + imuTexts[imu];
+  }
+  q('[data-i]').forEach(function (b) { b.addEventListener('click', function () { imuShow(imu + Number(b.getAttribute('data-i'))); }); });
+  $('imuPad').addEventListener('pointerdown', function (e) { iDown = true; ix = e.clientX; this.setPointerCapture(e.pointerId); });
+  $('imuPad').addEventListener('pointerup', function (e) {
+    if (!iDown) return;
+    iDown = false;
+    if (Math.abs(e.clientX - ix) >= 30) imuShow(imu + (e.clientX < ix ? 1 : -1));
+  });
+  imuShow(0);
+
+  function frame(ms) {
+    if (tab === 'lights') lights(ms / 1000);
+    requestAnimationFrame(frame);
+  }
+  show();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
