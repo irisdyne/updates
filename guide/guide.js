@@ -82,7 +82,9 @@
     ['Slow purple blink', G.PURPLE, 'Cannot reach the saved home Wi-Fi.', G.blink(G.PURPLE)],
     ['Blue breathing', G.BLUE, 'The car display pairing window is open.', breathe(G.BLUE, 2)],
     ['Solid purple', G.PURPLE, 'Calibrating the distance.', function () { return all(G.PURPLE, 1); }],
-    ['Amber bar, updating', G.AMBER, 'Software update. Do NOT unplug the unit.', G.bar(G.AMBER, 8)]
+    ['Amber bar, updating', G.AMBER, 'Software update. Do NOT unplug the unit.', G.bar(G.AMBER, 8)],
+    ['Blue ends', G.BLUE, 'The first and last light: a new version is waiting. Shown only while no car is moving.',
+      function () { return function (i) { return i === 0 || i === G.N - 1 ? [G.BLUE, 1] : [G.GREEN, 0.18]; }; }]
   ];
 
   // Builds the light signal chooser inside el. Returns the painter to call with the time in seconds.

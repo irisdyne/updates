@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.59.0",
+    "version": "2.60.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.59.0.bota",
-      "size": 1483864
+      "file": "firmware-esp32dev-2.60.3.bota",
+      "size": 1627768
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.59.0.bota",
-      "size": 1498600
+      "file": "firmware-base_c3-2.60.3.bota",
+      "size": 1644392
     }
   },
   "watch": {
@@ -17,6 +17,18 @@
     "size": 1518856
   },
   "notes": [
+    {
+      "base": "2.60.3",
+      "watch": "0.35.2",
+      "items": [
+        "The unit looks for new versions by itself once a day.",
+        "A new version lights the first and last light of the strip in blue while no car is moving.",
+        "While testing, the unit sends its 4-character code and versions to Irisdyne once a day.",
+        "Settings looks tidier: less empty space in Updates, and both columns end on the same line.",
+        "The license field under About now appears only on a unit that needs a license."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.59.0",
       "watch": "0.35.2",
