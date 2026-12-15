@@ -124,10 +124,10 @@
             <path d="M233.4 131.9L237.4 132.3M231.5 143.7L235.4 144.5M228.4 155.2L232.2 156.5M224.1 166.4L227.8 168M212.2 187L215.5 189.4M204.7 196.3L207.7 199M196.3 204.7L199 207.7M187 212.2L189.4 215.5M166.4 224.1L168 227.8M155.2 228.4L156.5 232.2M143.7 231.5L144.5 235.4M131.9 233.4L132.3 237.4M108.1 233.4L107.7 237.4M96.3 231.5L95.5 235.4M84.8 228.4L83.5 232.2M73.6 224.1L72 227.8M53 212.2L50.6 215.5M43.7 204.7L41 207.7M35.3 196.3L32.3 199M27.8 187L24.5 189.4M15.9 166.4L12.2 168M11.6 155.2L7.8 156.5M8.5 143.7L4.6 144.5M6.6 131.9L2.6 132.3M6.6 108.1L2.6 107.7M8.5 96.3L4.6 95.5M11.6 84.8L7.8 83.5M15.9 73.6L12.2 72M27.8 53L24.5 50.6M35.3 43.7L32.3 41M43.7 35.3L41 32.3M53 27.8L50.6 24.5M73.6 15.9L72 12.2M84.8 11.6L83.5 7.8M96.3 8.5L95.5 4.6M108.1 6.6L107.7 2.6M131.9 6.6L132.3 2.6M143.7 8.5L144.5 4.6M155.2 11.6L156.5 7.8M166.4 15.9L168 12.2M187 27.8L189.4 24.5M196.3 35.3L199 32.3M204.7 43.7L207.7 41M212.2 53L215.5 50.6M224.1 73.6L227.8 72M228.4 84.8L232.2 83.5M231.5 96.3L235.4 95.5M233.4 108.1L237.4 107.7" stroke="#4fd8ff" opacity=".3"/><path d="M230 120L238 120M215.3 175L222.2 179M175 215.3L179 222.2M120 230L120 238M65 215.3L61 222.2M24.7 175L17.8 179M10 120L2 120M24.7 65L17.8 61M65 24.7L61 17.8M120 10L120 2M175 24.7L179 17.8M215.3 65L222.2 61" stroke="#4fd8ff" stroke-width="1.5" opacity=".6"/>
             <path d="M12 120H228M120 12V228" stroke="#4fd8ff" opacity=".2"/>
             <g fill="none" stroke="#4fd8ff"><circle cx="120" cy="120" r="27" opacity=".25"/><circle cx="120" cy="120" r="54" opacity=".25"/><circle cx="120" cy="120" r="81" opacity=".25"/><circle cx="120" cy="120" r="108" stroke-width="2" opacity=".6"/></g>
-            <path d="M130.7 64.8L120 63.8L109.3 64.8" fill="none" stroke="#ffb020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M113 156.1L120 156.7L127 156.1" fill="none" stroke="#ffb020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M149.7 125.8L150.2 120L149.7 114.2" fill="none" stroke="#ffb020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M87.1 113.6L86.5 120L87.1 126.4" fill="none" stroke="#ffb020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M120 63.8L125 71.8H115Z" fill="#ffb020" stroke="#ffb020" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M120 156.7L115 148.7H125Z" fill="#ffb020" stroke="#ffb020" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M150.2 120L142.2 115V125Z" fill="#ffb020" stroke="#ffb020" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M86.5 120L94.5 125V115Z" fill="#ffb020" stroke="#ffb020" stroke-width="1.5" stroke-linejoin="round"/>
             <text x="120" y="40" text-anchor="middle" fill="#4fd8ff" font-size="15" font-weight="700">G-FORCE</text>
             <text x="76" y="187" text-anchor="middle" fill="#e8f6ff" font-size="28" font-weight="700">0.18</text>
             <text x="164" y="187" text-anchor="middle" fill="#e8f6ff" font-size="28" font-weight="700">0.24</text>
@@ -230,7 +230,7 @@
     <section data-tab="help" hidden>
       <h1>Problems</h1>
       <div data-local></div>
-      <details><summary>No distance, or it jumps</summary><p>Point the sensor straight at a flat surface and keep sunlight off the target. <a href="setup.html#mount">Check the mounting</a></p></details>
+      <details><summary>No distance, or it jumps</summary><p>Point the sensor straight at a flat surface and keep sunlight off the target. In strong light the unit measures a little more slowly to keep the number steady. <a href="setup.html#mount">Check the mounting</a></p></details>
       <details><summary>The car display shows NO LINK</summary><p>Make sure the unit is powered, Car Display Link is ON (Car Display page) and the car display is within range.</p></details>
       <details><summary>The setup network does not appear</summary><p>Wait a minute after power-up. It normally appears only when the unit is not connected to a home Wi-Fi.</p></details>
       <details><summary>I forgot the admin password</summary><p>There is no reset button. Write to <code>irisdynehq@gmail.com</code></p></details>
@@ -360,7 +360,7 @@
   var imuTexts = [
     'HORIZON: how the car leans, left or right, and up or down.',
     'INCLINE: the angles drawn on a car seen from behind and from the side. MAX keeps the biggest so far.',
-    'G-FORCE: the ball moves as you feel it, when braking or turning. The amber marks show the strongest each way. Hold 2 s to reset them.',
+    'G-FORCE: the ball moves as you feel it, when braking or turning. The amber triangles show the strongest each way. Hold 2 s to reset them.',
     'DIAL: a needle for speeding up and braking. The amber triangles mark the strongest of the trip.',
     'ACCEL: speeding up and braking over the last minute.',
     'RUN: times an acceleration run. Hold 2 s to start, then tap through the result. An estimate only.',

@@ -1,22 +1,39 @@
 {
   "format": 1,
   "base": {
-    "version": "2.60.3",
+    "version": "2.61.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.60.3.bota",
-      "size": 1627768
+      "file": "firmware-esp32dev-2.61.1.bota",
+      "size": 1628200
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.60.3.bota",
-      "size": 1644392
+      "file": "firmware-base_c3-2.61.1.bota",
+      "size": 1644840
     }
   },
   "watch": {
-    "version": "0.35.2",
-    "file": "watch-0.35.2.wota",
-    "size": 1518856
+    "version": "0.36.0",
+    "file": "watch-0.36.0.wota",
+    "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.61.1",
+      "watch": "0.36.0",
+      "items": [
+        "The distance holds steadier when there is a lot of light on the target."
+      ],
+      "guide": "driving"
+    },
+    {
+      "base": "2.61.0",
+      "watch": "0.36.0",
+      "items": [
+        "The distance on the car display now updates twice as often.",
+        "G-FORCE on the car display marks the strongest values with amber triangles, like DIAL."
+      ],
+      "guide": "driving"
+    },
     {
       "base": "2.60.3",
       "watch": "0.35.2",
