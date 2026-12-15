@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.1",
+    "version": "2.63.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.1.bota",
-      "size": 1647752
+      "file": "firmware-esp32dev-2.63.2.bota",
+      "size": 1648056
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.1.bota",
-      "size": 1664120
+      "file": "firmware-base_c3-2.63.2.bota",
+      "size": 1664440
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.2",
+      "watch": "0.36.0",
+      "items": [
+        "The setup Wi-Fi password field now checks what you type: letters other than English, spaces and short passwords are refused at once, and the line under the field says which characters are allowed."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.1",
       "watch": "0.36.0",
@@ -82,14 +90,6 @@
         "Fixed: a new version was announced when everything was already up to date."
       ],
       "guide": "updates"
-    },
-    {
-      "base": "2.58.1",
-      "watch": "0.35.2",
-      "items": [
-        "Fixed: after a car display update the bay name shows again within seconds."
-      ],
-      "guide": ""
     }
   ]
 }
