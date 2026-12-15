@@ -74,8 +74,8 @@
       </div>
       <ul>
         <li>Parked on level ground: hold a finger on the main screen for 2 seconds to calibrate the motion sensor.</li>
-        <li>After you drive away it changes to the <a href="#driving">driving screens</a>.</li>
-        <li>To unpair: delete the car display in the page, or hold 5 seconds on Link info.</li>
+        <li>Out of range of the unit it changes to the <a href="#driving">driving screens</a>.</li>
+        <li>To unpair: press <strong>Unpair</strong> next to it on the Car Display page, or hold 5 seconds on Link info.</li>
         <li>It shows NO LINK: make sure the unit is powered, Car Display Link is ON (Car Display page) and the car display is within range.</li>
       </ul>
       <p><a href="setup.html#pair">Pair a car display</a></p>
@@ -83,7 +83,7 @@
 
     <section data-tab="driving" hidden>
       <h1>Driving screens</h1>
-      <p>About 4 seconds after you drive away, the car display switches to these screens, from its motion sensor. They form a loop: swipe left or right.</p>
+      <p>When the car display has been out of range of the unit for about 4 seconds (you drove away, or the unit has no power), it switches to these screens, from its motion sensor. They form a loop: swipe left or right.</p>
       <div class="stage">
         <svg id="imuPad" class="pad" viewBox="0 0 240 240" width="200" role="img" aria-label="Driving screens">
           <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
@@ -364,7 +364,7 @@
     'DIAL: a needle for speeding up and braking. The amber triangles mark the strongest of the trip.',
     'ACCEL: speeding up and braking over the last minute.',
     'RUN: times an acceleration run. Hold 2 s to start, then tap through the result. An estimate only.',
-    'TRIP: the strongest speeding up, braking and cornering of the trip, and the up and down level now.'
+    'TRIP: the strongest speeding up, braking and cornering of the trip, and the up and down level now. Hold 2 s to reset them.'
   ];
   var imu = 0, ix = 0, iDown = false;
   function imuShow(n) {

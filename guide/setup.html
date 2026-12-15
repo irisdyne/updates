@@ -60,6 +60,7 @@
         <div class="stage">
           <div class="phone" data-demo="setup">
             <p class="mt">First-time setup</p>
+            <div class="f">Admin Username</div>
             <div class="f">Admin Password</div>
             <div class="f">Confirm Admin Password</div>
             <div class="f">Select Wireless Network (2.4 GHz)</div>
@@ -328,7 +329,7 @@
 
   // ---- Animations ----
   var setupFields = q('[data-demo=setup] .f'), mountCar = $('mountCar'), beam = $('beam');
-  var setupCaps = ['Choose your own password (at least 4 characters, longer is better).', 'Type it again.', 'Pick your home network.', 'Enter the Wi-Fi password.', 'Save.'];
+  var setupCaps = ['Keep admin, or type your own name.', 'Choose your own password (at least 4 characters, longer is better).', 'Type it again.', 'Pick your home network.', 'Enter the Wi-Fi password.', 'Save.'];
   function frame(ms) {
     var t = ms / 1000;
     if (!$('help').hidden) lights(t);
