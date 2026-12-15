@@ -234,11 +234,43 @@
         <li>Reports are kept only in that browser. Download what you want to keep (JSON, CSV or Markdown).</li>
         <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
       </ul>
+      <h2>RUN: time an acceleration</h2>
+      <p>RUN estimates your top speed, your 0-60 mph time (0-100 km/h when the unit is set to CM) and the slope of the road, from the motion sensor alone. Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
+      <ol>
+        <li>Stop the car and open <strong>RUN</strong>. Hold 2 seconds to arm it.</li>
+        <li>Lift your finger and keep the car still until it says <strong>GO WHEN READY</strong>.</li>
+        <li>Drive off. Recording starts by itself and shows the speed and the time.</li>
+        <li>The result shows when you brake hard, stop, or after 45 seconds. It is marked <strong>RAW</strong>.</li>
+        <li>Then slow down to a full stop and stand still for a moment. The result is corrected and marked <strong>CORRECTED</strong>. This has to happen within 3 minutes of the start.</li>
+      </ol>
+      <p>Hold 2 seconds at any time to cancel.</p>
+      <details><summary>Reading the result</summary>
+        <p>Swipe <strong>up or down</strong> to move through the numbers:</p>
+        <ol>
+          <li>Top speed and the 0-60 mph time. <strong>--</strong> means that speed was not reached.</li>
+          <li>The time of the recorded run and the strongest acceleration (g).</li>
+          <li>The slope. Approximate: it includes how much the car body tilts.</li>
+          <li>A reminder that <strong>+/-</strong>, how far off a number may be, is calculated and not measured; and whether the forward direction was learned or estimated.</li>
+          <li>The drift that was removed, or why the result stays RAW.</li>
+          <li><strong>SEND TO PHONE</strong>.</li>
+        </ol>
+        <p><strong>Tap</strong> for the graph of speed, acceleration and slope over time. Tap a name above the graph to hide or show that line; tap anywhere else to go back.</p>
+        <p>The car display keeps your last 3 runs.</p>
+      </details>
+      <details><summary>Messages on the RUN screen</summary>
+        <ul>
+          <li><strong>NO RUN YET</strong>: nothing was recorded. Stop the car and hold 2 seconds.</li>
+          <li><strong>STAND STILL</strong>: the car moved while it was getting ready. Stop and hold 2 seconds again.</li>
+          <li><strong>NO STOP SEEN</strong>: no full stop within 3 minutes, so the result stays RAW.</li>
+          <li><strong>DRIFT REJECTED</strong>: the stop did not give a believable correction, so the result stays RAW.</li>
+          <li><strong>DIR EST</strong>: the car display had not learned which way is forward and took it from your start.</li>
+        </ul>
+      </details>
       <h2>RUN results on your phone</h2>
       <ol>
         <li>Stop the car. Open <strong>RUN</strong> with a result on the screen.</li>
         <li>Swipe up until <strong>SEND TO PHONE</strong>, then hold 2 seconds.</li>
-        <li>The car display opens its own Wi-Fi for 5 minutes. Scan the first code to join, swipe left and scan the second one.</li>
+        <li>The car display opens its own Wi-Fi for 5 minutes. Scan the first code to join, swipe left and scan the second one. Tap a code to make it large. If a code does not scan, swipe left again for the network name, password and address.</li>
         <li>Press <strong>Save image</strong> or <strong>Download CSV</strong>. Hold 2 seconds on the car display to close.</li>
       </ol>
       <p class="note">Tried on Android phones; not yet on an iPhone.</p>
