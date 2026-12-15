@@ -42,7 +42,7 @@
 
       <section class="step" data-title="Join the setup Wi-Fi">
         <h1>Join the setup Wi-Fi</h1>
-        <p>On your phone open Wi-Fi settings and tap <code>Base-Unit-Setup-XXXX</code>. It has no password.</p>
+        <p>On your phone open Wi-Fi settings and tap <code>Base-Unit-Setup-XXXX</code>. Enter the password printed on the unit's label, or scan the label's code with the phone camera to join.</p>
         <p>Write down the last 4 characters (digits and letters, for example <code>371C</code>). That is your <strong>unit code</strong>.</p>
         <div class="stage"><div class="phone">
           <p class="mt">Wi-Fi</p>
@@ -328,7 +328,7 @@
 
   // ---- Animations ----
   var setupFields = q('[data-demo=setup] .f'), mountCar = $('mountCar'), beam = $('beam');
-  var setupCaps = ['Keep admin, or type your own name.', 'Choose your own password (at least 4 characters, longer is better).', 'Type it again.', 'Pick your home network.', 'Enter the Wi-Fi password.', 'Save.'];
+  var setupCaps = ['Keep admin, or type your own name.', 'Choose your own password (at least 8 characters).', 'Type it again.', 'Pick your home network.', 'Enter the Wi-Fi password.', 'Save.'];
   function frame(ms) {
     var t = ms / 1000;
     if (!$('help').hidden) lights(t);
