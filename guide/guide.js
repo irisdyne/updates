@@ -11,7 +11,7 @@
   G.q = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
   // ---- Progress, unit and stop point: kept while this tab is open (the menu page clears them) ----
-  var s = G.state = { at: 0, seen: 0, agreed: false, unit: 'cm', stop: 450 };
+  var s = G.state = { at: 0, seen: 0, agreed: false, unit: 'in', stop: 450 };
   try {
     var saved = JSON.parse(sessionStorage.getItem(KEY) || '{}');
     s.at = saved.at | 0;
@@ -34,6 +34,8 @@
     var cm = Math.round(mm / 10);
     return cm >= 100 ? (cm / 100).toFixed(2) + ' m' : cm + ' cm';
   };
+  // A distance inside a sentence: inches, with centimetres in parentheses
+  G.both = function (mm) { return Math.round(mm / 25.4) + ' in (' + Math.round(mm / 10) + ' cm)'; };
   // Where the warning starts: 1.2 m, moved up like SET STOP HERE does when the stop point is close to it
   G.warnAt = function () { return s.stop + 200 >= 1200 ? Math.min(3800, s.stop + 600) : 1200; };
 

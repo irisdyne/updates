@@ -65,7 +65,6 @@ nav.foot button { padding:12px; }
 .arrows button { min-width:52px; }
 .tabs { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin:12px 0; }
 .tabs a { text-align:center; padding:9px 4px; font-size:.9rem; }
-.tabs a[href="#new"] { grid-column:1/-1; }
 .tabs a[aria-current=page] { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:700; }
 .door { display:block; text-decoration:none; color:var(--text); background:var(--card); border:2px solid var(--line); border-radius:18px; padding:20px 18px; margin:14px 0; }
 .door:active, .door:focus-visible { border-color:var(--accent); }

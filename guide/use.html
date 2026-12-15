@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Irisdyne - User guide</title>
-<link rel="stylesheet" href="guide.css?v=6">
+<link rel="stylesheet" href="guide.css?v=7">
 </head>
 <body>
 <main>
@@ -15,8 +15,10 @@
   <nav class="tabs" id="tabs">
     <a class="btn" href="#colors">Colors</a>
     <a class="btn" href="#lights">Lights</a>
+    <a class="btn" href="#distance">Distance</a>
     <a class="btn" href="#display">Car display</a>
     <a class="btn" href="#driving">Driving</a>
+    <a class="btn" href="#units">Units</a>
     <a class="btn" href="#updates">Updates</a>
     <a class="btn" href="#help">Problems</a>
     <a class="btn" href="#new">What's new</a>
@@ -25,14 +27,14 @@
   <div class="card">
     <section data-tab="colors">
       <h1>Parking colors</h1>
-      <p>Stop point <strong id="myStop">45 cm</strong>, warning from <strong class="warnAt">1.20 m</strong>. Drag the car closer, or let it park by itself.</p>
+      <p>Stop point <strong id="myStop">18 in (45 cm)</strong>, warning from <strong class="warnAt">47 in (120 cm)</strong>. Drag the car closer, or let it park by itself.</p>
       <div class="stage">
         <div class="strip" id="tryStrip" aria-hidden="true"></div>
         <svg viewBox="0 0 240 240" width="190" role="img" aria-label="Car display preview">
           <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
           <circle id="ringTrack" cx="120" cy="120" r="108" fill="none" stroke="#000" stroke-width="13" stroke-dasharray="508.9 678.6" transform="rotate(135 120 120)"/>
           <circle id="ringFill" cx="120" cy="120" r="108" fill="none" stroke="#00d060" stroke-width="13" stroke-dasharray="508.9 678.6" transform="rotate(135 120 120)"/>
-          <text id="wDist" x="120" y="134" text-anchor="middle" fill="#fff" font-size="48" font-weight="700">2.50 m</text>
+          <text id="wDist" x="120" y="134" text-anchor="middle" fill="#fff" font-size="48" font-weight="700">98.4 in</text>
           <text id="wZone" x="120" y="200" text-anchor="middle" fill="#00d060" font-size="26" font-weight="700">SAFE</text>
         </svg>
         <input type="range" id="dist" min="450" max="3000" step="10" value="2500" aria-label="Distance to the wall">
@@ -47,12 +49,30 @@
       </div>
       <div class="see"><strong>Green</strong> keep going. <strong>Amber</strong> slow down, it fills up. <strong>Red</strong> stop now.</div>
       <p class="note">On your unit: <strong>Driver HUD</strong> &gt; <strong>SET STOP HERE</strong> saves where you stop. For sound, tap the speaker button there. <a href="setup.html#stop">Show me how</a></p>
+      <p class="note">The distance can differ from a tape measure by a few centimetres. <a href="#distance">Why that is fine</a></p>
     </section>
 
     <section data-tab="lights" hidden>
       <h1>Light signals</h1>
       <p>Tap a signal to see it. The light strip is on from the start; to turn it off: Settings &gt; LED strip.</p>
       <div id="lightBox"></div>
+    </section>
+
+    <section data-tab="distance" hidden>
+      <h1>Distance and accuracy</h1>
+      <p>This is a parking aid, not a measuring tool. A difference of <strong>up to about 2 in (5 cm)</strong> from a tape measure is normal: do not expect exact accuracy. Strong light on the target can add to it.</p>
+      <h2>Your stop point is still right</h2>
+      <p><strong>SET STOP HERE</strong> saves the number the unit itself reads where your car stands. The next time the car reaches that place, the unit reads about the same number, so the difference cancels out.</p>
+      <div class="see">Example: the car is really 24 in (61 cm) from the sensor and the unit reads 23 in (58 cm). SET STOP HERE saves 23 in (58 cm), and STOP comes on when the car is back at the same place.</div>
+      <p class="note">A stop distance you type by hand (Settings &gt; Parking) does not cancel the difference.</p>
+      <details><summary>Off by much more? Calibrate</summary>
+        <ol>
+          <li>Open <strong>Settings &gt; Parking &gt; Calibrate distance</strong>.</li>
+          <li>Hold a flat target still, at about your stop distance. Measure from the sensor face with a tape.</li>
+          <li>Enter it in <strong>True distance (mm)</strong> in millimeters (1 in = 25.4 mm) and press <strong>Calibrate</strong>.</li>
+          <li>Park at your stop point and press <strong>SET STOP HERE</strong> again.</li>
+        </ol>
+      </details>
     </section>
 
     <section data-tab="display" hidden>
@@ -168,8 +188,8 @@
             <text x="120" y="36" text-anchor="middle" fill="#e8f6ff" font-size="15" font-weight="700" letter-spacing="2">CORRECTED</text>
             <text x="120" y="52" text-anchor="middle" fill="#bac5cc" font-size="11" font-weight="700" letter-spacing="2">ESTIMATE</text>
             <text x="120" y="78" text-anchor="middle" fill="#43b7d9" font-size="12" font-weight="700" letter-spacing="2">TOP SPEED</text>
-            <text x="120" y="120" text-anchor="middle" fill="#e8f6ff" font-size="40" font-weight="700">112 <tspan font-size="14" fill="#8fe6ff">km/h</tspan> <tspan font-size="12" fill="#64a1b2">+/-4</tspan></text>
-            <text x="120" y="150" text-anchor="middle" fill="#43b7d9" font-size="12" font-weight="700" letter-spacing="1">0-100 km/h</text>
+            <text x="120" y="120" text-anchor="middle" fill="#e8f6ff" font-size="40" font-weight="700">70 <tspan font-size="14" fill="#8fe6ff">mph</tspan> <tspan font-size="12" fill="#64a1b2">+/-3</tspan></text>
+            <text x="120" y="150" text-anchor="middle" fill="#43b7d9" font-size="12" font-weight="700" letter-spacing="1">0-60 mph</text>
             <text x="120" y="190" text-anchor="middle" fill="#e8f6ff" font-size="32" font-weight="700">9.8 <tspan font-size="14" fill="#8fe6ff">s</tspan> <tspan font-size="12" fill="#64a1b2">+/-0.5</tspan></text>
             <text x="120" y="212" text-anchor="middle" fill="#4e7e8c" font-size="11" font-weight="700" letter-spacing="2">TAP: GRAPH</text>
             <circle cx="214" cy="90" r="3" fill="#4fd8ff"/>
@@ -207,6 +227,33 @@
       </div>
       <div class="see"><strong>Choose your screens:</strong> in the page open <strong>Car Display</strong> and press <strong>Screens</strong> next to your car display. Turn screens off or change their order.</div>
       <p class="note">Glance only: never operate or read the screens while it takes your eyes off the road. RUN is a rough estimate and is for closed roads only.</p>
+      <h2>Trip reports</h2>
+      <p>The car display records a trip from its motion sensor. Back home, parked, with its main screen on, it sends the report to the unit. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows.</p>
+      <ul>
+        <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps.</li>
+        <li>Reports are kept only in that browser. Download what you want to keep (JSON, CSV or Markdown).</li>
+        <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
+      </ul>
+      <h2>RUN results on your phone</h2>
+      <ol>
+        <li>Stop the car. Open <strong>RUN</strong> with a result on the screen.</li>
+        <li>Swipe up until <strong>SEND TO PHONE</strong>, then hold 2 seconds.</li>
+        <li>The car display opens its own Wi-Fi for 5 minutes. Scan the first code to join, swipe left and scan the second one.</li>
+        <li>Press <strong>Save image</strong> or <strong>Download CSV</strong>. Hold 2 seconds on the car display to close.</li>
+      </ol>
+      <p class="note">Tried on Android phones; not yet on an iPhone.</p>
+    </section>
+
+    <section data-tab="units" hidden>
+      <h1>More than one unit</h1>
+      <p>Use one unit for each parking spot. Set them all up on the same home Wi-Fi, then follow them on one page.</p>
+      <ol>
+        <li>Open the page of one unit: <strong>Settings &gt; Base units &gt; + Add unit</strong>.</li>
+        <li>Enter the other unit's address, for example <code>parking-1a2b.local</code> (its own 4-character ID) or its IP address, and press <strong>Look up</strong>.</li>
+        <li>Check that the name and ID are the unit you mean, then sign in. The password goes only to that unit.</li>
+      </ol>
+      <p>The bar at the top now has one button for each unit, and <strong>All units</strong> to see them together. The list is kept in that browser.</p>
+      <p class="note">A car display works with the one unit it is paired to.</p>
     </section>
 
     <section data-tab="updates" hidden>
@@ -240,7 +287,7 @@
   <p class="note">A parking aid only, not a safety device: always look around the car yourself.</p>
 </main>
 
-<script src="guide.js?v=4"></script>
+<script src="guide.js?v=5"></script>
 <script>
 (function () {
   var $ = G.$, q = G.q, st = G.state;
@@ -314,8 +361,8 @@
   function refresh() {
     var warn = G.warnAt(), s = $('dist');
     clearInterval(drive);
-    q('.warnAt').forEach(function (e) { e.textContent = G.fmt(warn); });
-    $('myStop').textContent = G.fmt(st.stop);
+    q('.warnAt').forEach(function (e) { e.textContent = G.both(warn); });
+    $('myStop').textContent = G.both(st.stop);
     s.min = st.stop;
     s.max = Math.max(3000, warn + 900);
     s.value = Math.round((warn + Number(s.max)) / 2);
@@ -363,7 +410,7 @@
     'G-FORCE: the ball moves as you feel it, when braking or turning. The amber triangles show the strongest each way. Hold 2 s to reset them.',
     'DIAL: a needle for speeding up and braking. The amber triangles mark the strongest of the trip.',
     'ACCEL: speeding up and braking over the last minute.',
-    'RUN: times an acceleration run. Hold 2 s to start, then tap through the result. An estimate only.',
+    'RUN: times an acceleration run. Hold 2 s to start. Swipe up or down through the result, tap for the graph. An estimate only.',
     'TRIP: the strongest speeding up, braking and cornering of the trip, and the up and down level now. Hold 2 s to reset them.'
   ];
   var imu = 0, ix = 0, iDown = false;

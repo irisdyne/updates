@@ -98,7 +98,7 @@
             <button type="button" data-u="ft_in">FT + IN</button>
             <button type="button" data-u="ft">FT</button>
           </div>
-          <p class="big" id="unitSample">1.20 m</p>
+          <p class="big" id="unitSample">47.2 in</p>
           <p class="cap">The same distance in each unit.</p>
         </div>
         <div class="see"><strong>On your unit:</strong> choose it under <strong>Unit</strong> at the top of the page. The car display follows it.</div>
@@ -128,7 +128,7 @@
           </svg>
           <p class="cap"><span style="color:#2ee27a">Green</span>: what you see. <span style="color:#ff6b6b">Red cone</span>: what the sensor sees.</p>
         </div>
-        <p class="note">Before you fix it to the wall: hold it there, sit in the car and check that you see it. Range: up to about <span id="rangeText">4 m</span> indoors.</p>
+        <p class="note">Before you fix it to the wall: hold it there, sit in the car and check that you see it. Range: up to about 13 ft (4 m) indoors.</p>
         <div class="see"><strong>You should see:</strong> the lights from your seat, and a distance on the phone that changes when the car moves.</div>
         <details><summary>No distance, or it does not change</summary><p>The sensor is probably looking past the car or at the floor: change the tilt. Keep nothing in front of it and keep direct sunlight off the car's front.</p></details>
       </section>
@@ -153,7 +153,7 @@
         </div>
         <div class="see"><strong>On your unit:</strong> the line under the button shows the new stop distance.</div>
         <p><a href="use.html#colors">See what the colors do with this stop point &rarr;</a></p>
-        <p class="note">The warning starts at <span class="warnAt">1.20 m</span>. Change it under Settings &gt; Parking. For sound, tap the speaker button in Driver HUD.</p>
+        <p class="note">The warning starts at <span class="warnAt">47 in (120 cm)</span>. Change it under Settings &gt; Parking. For sound, tap the speaker button in Driver HUD.</p>
       </section>
 
       <section class="step" data-title="Pair the car display" data-id="pair">
@@ -204,7 +204,7 @@
   <button type="button" class="primary" id="next">Start</button>
 </div></nav>
 
-<script src="guide.js?v=4"></script>
+<script src="guide.js?v=5"></script>
 <script>
 (function () {
   var $ = G.$, q = G.q, st = G.state;
@@ -289,7 +289,7 @@
   $('stopBtn').addEventListener('click', function () {
     st.stop = Number($('stopRange').value);
     drawStop();
-    $('stopText').textContent = 'Stop point saved: ' + G.fmt(st.stop) + '. Red dashed line.';
+    $('stopText').textContent = 'Stop point saved: ' + G.both(st.stop) + '. Red dashed line.';
     refresh();
     G.save();
   });
@@ -297,8 +297,7 @@
   // Everything that shows a distance, after the unit or the stop point changed
   function refresh() {
     $('unitSample').textContent = G.fmt(1200);
-    q('.warnAt').forEach(function (e) { e.textContent = G.fmt(G.warnAt()); });
-    $('rangeText').textContent = st.unit === 'cm' ? '4 m' : '13 ft';
+    q('.warnAt').forEach(function (e) { e.textContent = G.both(G.warnAt()); });
   }
   G.unitButtons(refresh);
   drawStop();
