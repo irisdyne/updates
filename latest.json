@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.62.0",
+    "version": "2.63.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.62.0.bota",
-      "size": 1646792
+      "file": "firmware-esp32dev-2.63.1.bota",
+      "size": 1647752
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.62.0.bota",
-      "size": 1663160
+      "file": "firmware-base_c3-2.63.1.bota",
+      "size": 1664120
     }
   },
   "watch": {
@@ -17,6 +17,23 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.1",
+      "watch": "0.36.0",
+      "items": [
+        "The setup Wi-Fi password is now irisdyne1 on every unit, as printed in the installation guide.",
+        "You can set your own setup Wi-Fi password under Settings, Home Wi-Fi. Reset sign-in and Wi-Fi brings back irisdyne1."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.0",
+      "watch": "0.36.0",
+      "items": [
+        "The setup Wi-Fi password is now the same on every unit: it is printed in the installation guide. With more than one unit, finish the setup of one before you start the next."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.62.0",
       "watch": "0.36.0",
