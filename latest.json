@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.9",
+    "version": "2.63.10",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.9.bota",
+      "file": "firmware-esp32dev-2.63.10.bota",
       "size": 1648728
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.9.bota",
-      "size": 1665112
+      "file": "firmware-base_c3-2.63.10.bota",
+      "size": 1665144
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.10",
+      "watch": "0.36.0",
+      "items": [
+        "Light strip test: the last light now shows cyan, so you can check the update colour too."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.9",
       "watch": "0.36.0",
@@ -73,14 +81,6 @@
         "The Unit conflict window says why a unit has no Move button, for example that you need to sign in to it first."
       ],
       "guide": "driving"
-    },
-    {
-      "base": "2.63.2",
-      "watch": "0.36.0",
-      "items": [
-        "The setup Wi-Fi password field now checks what you type: letters other than English, spaces and short passwords are refused at once, and the line under the field says which characters are allowed."
-      ],
-      "guide": "updates"
     }
   ]
 }
