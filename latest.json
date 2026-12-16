@@ -1,13 +1,13 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.3",
+    "version": "2.63.4",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.3.bota",
+      "file": "firmware-esp32dev-2.63.4.bota",
       "size": 1648280
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.3.bota",
+      "file": "firmware-base_c3-2.63.4.bota",
       "size": 1664664
     }
   },
@@ -17,6 +17,14 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.4",
+      "watch": "0.36.0",
+      "items": [
+        "While the unit installs a software update, the light strip now fills with a cyan (light blue-green) bar. It was amber, too close to the warning colour. Do not unplug the unit while it fills."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.3",
       "watch": "0.36.0",
@@ -76,18 +84,6 @@
         "G-FORCE on the car display marks the strongest values with amber triangles, like DIAL."
       ],
       "guide": "driving"
-    },
-    {
-      "base": "2.60.3",
-      "watch": "0.35.2",
-      "items": [
-        "The unit looks for new versions by itself once a day.",
-        "A new version lights the first and last light of the strip in blue while no car is moving.",
-        "While testing, the unit sends its 4-character code and versions to Irisdyne once a day.",
-        "Settings looks tidier: less empty space in Updates, and both columns end on the same line.",
-        "The license field under About now appears only on a unit that needs a license."
-      ],
-      "guide": "updates"
     }
   ]
 }

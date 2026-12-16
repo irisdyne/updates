@@ -5,7 +5,7 @@
   var KEY = 'irisdyne_guide';
 
   G.N = 16;
-  G.GREEN = '#00ff00'; G.AMBER = '#ff8c00'; G.RED = '#ff0000'; G.BLUE = '#2060ff'; G.PURPLE = '#9a30ff';
+  G.GREEN = '#00ff00'; G.AMBER = '#ff8c00'; G.RED = '#ff0000'; G.BLUE = '#2060ff'; G.PURPLE = '#9a30ff'; G.CYAN = '#00e5ff';
   G.reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   G.$ = function (id) { return document.getElementById(id); };
   G.q = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
@@ -84,7 +84,7 @@
     ['Slow purple blink', G.PURPLE, 'Cannot reach the saved home Wi-Fi.', G.blink(G.PURPLE)],
     ['Blue breathing', G.BLUE, 'The car display pairing window is open.', breathe(G.BLUE, 2)],
     ['Solid purple', G.PURPLE, 'Calibrating the distance.', function () { return all(G.PURPLE, 1); }],
-    ['Amber bar, updating', G.AMBER, 'Software update. Do NOT unplug the unit.', G.bar(G.AMBER, 8)],
+    ['Cyan bar, updating', G.CYAN, 'Software update. Do NOT unplug the unit.', G.bar(G.CYAN, 8)],
     ['Blue ends', G.BLUE, 'The first and last light: a new version is waiting. Shown only while no car is moving.',
       function () { return function (i) { return i === 0 || i === G.N - 1 ? [G.BLUE, 1] : [G.GREEN, 0.18]; }; }]
   ];
