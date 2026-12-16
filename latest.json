@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.4",
+    "version": "2.63.7",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.4.bota",
-      "size": 1648280
+      "file": "firmware-esp32dev-2.63.7.bota",
+      "size": 1648760
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.4.bota",
-      "size": 1664664
+      "file": "firmware-base_c3-2.63.7.bota",
+      "size": 1665144
     }
   },
   "watch": {
@@ -17,6 +17,30 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.7",
+      "watch": "0.36.0",
+      "items": [
+        "Version number only: no change in behaviour."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.6",
+      "watch": "0.36.0",
+      "items": [
+        "The update window no longer lists a car display as waiting when it is connected to another unit and up to date."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.5",
+      "watch": "0.36.0",
+      "items": [
+        "In the update window, a unit or car display that says Sign in needed now has a Sign in button on its row, so you can sign in and update without leaving the window."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.4",
       "watch": "0.36.0",
@@ -58,32 +82,6 @@
         "The setup Wi-Fi password is now the same on every unit: it is printed in the installation guide. With more than one unit, finish the setup of one before you start the next."
       ],
       "guide": "updates"
-    },
-    {
-      "base": "2.62.0",
-      "watch": "0.36.0",
-      "items": [
-        "The setup Wi-Fi of the unit now has a password. It is on the unit's label and under Settings, Home Wi-Fi.",
-        "A new admin password needs at least 8 characters."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.61.1",
-      "watch": "0.36.0",
-      "items": [
-        "The distance holds steadier when there is a lot of light on the target."
-      ],
-      "guide": "driving"
-    },
-    {
-      "base": "2.61.0",
-      "watch": "0.36.0",
-      "items": [
-        "The distance on the car display now updates twice as often.",
-        "G-FORCE on the car display marks the strongest values with amber triangles, like DIAL."
-      ],
-      "guide": "driving"
     }
   ]
 }
