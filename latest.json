@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.2",
+    "version": "2.63.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.2.bota",
-      "size": 1648056
+      "file": "firmware-esp32dev-2.63.3.bota",
+      "size": 1648280
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.2.bota",
-      "size": 1664440
+      "file": "firmware-base_c3-2.63.3.bota",
+      "size": 1664664
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.3",
+      "watch": "0.36.0",
+      "items": [
+        "The distance history chart and the CSV logger now record 10 times a second (it was 4), so the line is smoother and the file is finer.",
+        "The Unit conflict window says why a unit has no Move button, for example that you need to sign in to it first."
+      ],
+      "guide": "driving"
+    },
     {
       "base": "2.63.2",
       "watch": "0.36.0",
@@ -77,17 +86,6 @@
         "While testing, the unit sends its 4-character code and versions to Irisdyne once a day.",
         "Settings looks tidier: less empty space in Updates, and both columns end on the same line.",
         "The license field under About now appears only on a unit that needs a license."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.59.0",
-      "watch": "0.35.2",
-      "items": [
-        "Updates now list what changed, with a link to the guide.",
-        "The update window says where to update later: Settings > Firmware update.",
-        "The empty progress bar is hidden until something is being installed.",
-        "Fixed: a new version was announced when everything was already up to date."
       ],
       "guide": "updates"
     }
