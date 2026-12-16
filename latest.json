@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.8",
+    "version": "2.63.9",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.8.bota",
-      "size": 1648840
+      "file": "firmware-esp32dev-2.63.9.bota",
+      "size": 1648728
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.8.bota",
-      "size": 1665224
+      "file": "firmware-base_c3-2.63.9.bota",
+      "size": 1665112
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.9",
+      "watch": "0.36.0",
+      "items": [
+        "The update window no longer lists a unit or car display that is switched off or out of range. It is offered by itself when it is back."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.8",
       "watch": "0.36.0",
@@ -71,15 +79,6 @@
       "watch": "0.36.0",
       "items": [
         "The setup Wi-Fi password field now checks what you type: letters other than English, spaces and short passwords are refused at once, and the line under the field says which characters are allowed."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.1",
-      "watch": "0.36.0",
-      "items": [
-        "The setup Wi-Fi password is now irisdyne1 on every unit, as printed in the installation guide.",
-        "You can set your own setup Wi-Fi password under Settings, Home Wi-Fi. Reset sign-in and Wi-Fi brings back irisdyne1."
       ],
       "guide": "updates"
     }
