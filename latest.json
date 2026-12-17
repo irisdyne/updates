@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.11",
+    "version": "2.63.12",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.11.bota",
+      "file": "firmware-esp32dev-2.63.12.bota",
       "size": 1648808
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.11.bota",
+      "file": "firmware-base_c3-2.63.12.bota",
       "size": 1665256
     }
   },
   "watch": {
-    "version": "0.36.0",
-    "file": "watch-0.36.0.wota",
-    "size": 1518728
+    "version": "0.37.0",
+    "file": "watch-0.37.0.wota",
+    "size": 1518696
   },
   "notes": [
+    {
+      "base": "2.63.12",
+      "watch": "0.37.0",
+      "items": [
+        "Car display: long presses (calibrate, unpair) now forgive small finger movements.",
+        "Car display demo: double tap on the Link info screen (was a triple tap on the main screen)."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.11",
       "watch": "0.36.0",
@@ -70,14 +79,6 @@
       "watch": "0.36.0",
       "items": [
         "In the update window, a unit or car display that says Sign in needed now has a Sign in button on its row, so you can sign in and update without leaving the window."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.4",
-      "watch": "0.36.0",
-      "items": [
-        "While the unit installs a software update, the light strip now fills with a cyan (light blue-green) bar. It was amber, too close to the warning colour. Do not unplug the unit while it fills."
       ],
       "guide": "updates"
     }
