@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.10",
+    "version": "2.63.11",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.10.bota",
-      "size": 1648728
+      "file": "firmware-esp32dev-2.63.11.bota",
+      "size": 1648808
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.10.bota",
-      "size": 1665144
+      "file": "firmware-base_c3-2.63.11.bota",
+      "size": 1665256
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1518728
   },
   "notes": [
+    {
+      "base": "2.63.11",
+      "watch": "0.36.0",
+      "items": [
+        "A unit aimed at a far, noisy surface (for example a ceiling 1.7 m away) no longer shows constant motion."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.10",
       "watch": "0.36.0",
@@ -72,15 +80,6 @@
         "While the unit installs a software update, the light strip now fills with a cyan (light blue-green) bar. It was amber, too close to the warning colour. Do not unplug the unit while it fills."
       ],
       "guide": "updates"
-    },
-    {
-      "base": "2.63.3",
-      "watch": "0.36.0",
-      "items": [
-        "The distance history chart and the CSV logger now record 10 times a second (it was 4), so the line is smoother and the file is finer.",
-        "The Unit conflict window says why a unit has no Move button, for example that you need to sign in to it first."
-      ],
-      "guide": "driving"
     }
   ]
 }
