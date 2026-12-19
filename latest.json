@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.68.0",
+    "version": "2.68.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.68.0.bota",
-      "size": 1658488
+      "file": "firmware-esp32dev-2.68.1.bota",
+      "size": 1658744
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.68.0.bota",
-      "size": 1675576
+      "file": "firmware-base_c3-2.68.1.bota",
+      "size": 1675816
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1529656
   },
   "notes": [
+    {
+      "base": "2.68.1",
+      "watch": "0.42.0",
+      "items": [
+        "Web page: the green ring gets thinner as the car gets closer, like on the car display.",
+        "Trips: older reports now show the current smoothness score in the list."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.68.0",
       "watch": "0.42.0",
@@ -78,14 +87,6 @@
         "Paired displays: Last seen now shows seconds, minutes or hours, and LONG TIME AGO after a day.",
         "Car display: the RUN screen keeps your last 5 runs (was 3).",
         "Car display: a long press tolerates more finger movement, and a normal tap no longer shows the hold screen."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.30",
-      "watch": "0.37.0",
-      "items": [
-        "Very bright light: the unit now measures more slowly but much more reliably, so the reading no longer drops out in direct sun."
       ],
       "guide": "updates"
     }
