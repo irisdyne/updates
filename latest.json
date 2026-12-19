@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.65.0",
+    "version": "2.65.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.65.0.bota",
-      "size": 1654920
+      "file": "firmware-esp32dev-2.65.1.bota",
+      "size": 1655352
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.65.0.bota",
-      "size": 1671768
+      "file": "firmware-base_c3-2.65.1.bota",
+      "size": 1672200
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1526744
   },
   "notes": [
+    {
+      "base": "2.65.1",
+      "watch": "0.39.0",
+      "items": [
+        "RUN reports: Analyse now shows the same graph as the phone page: speed, acceleration and slope, each can be hidden."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.65.0",
       "watch": "0.39.0",
@@ -76,15 +84,6 @@
       "watch": "0.37.0",
       "items": [
         "Strong daylight no longer makes the distance reading drop out: the unit keeps a reading when the light is very bright."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.12",
-      "watch": "0.37.0",
-      "items": [
-        "Car display: long presses (calibrate, unpair) now forgive small finger movements.",
-        "Car display demo: double tap on the Link info screen (was a triple tap on the main screen)."
       ],
       "guide": "updates"
     }
