@@ -1,22 +1,74 @@
 {
   "format": 1,
   "base": {
-    "version": "2.63.12",
+    "version": "2.64.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.63.12.bota",
-      "size": 1648808
+      "file": "firmware-esp32dev-2.64.0.bota",
+      "size": 1652728
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.63.12.bota",
-      "size": 1665256
+      "file": "firmware-base_c3-2.64.0.bota",
+      "size": 1669576
     }
   },
   "watch": {
-    "version": "0.37.0",
-    "file": "watch-0.37.0.wota",
-    "size": 1518696
+    "version": "0.39.0",
+    "file": "watch-0.39.0.wota",
+    "size": 1526744
   },
   "notes": [
+    {
+      "base": "2.64.0",
+      "watch": "0.39.0",
+      "items": [
+        "RUN: your runs now go to the unit by themselves when the car is parked at home. Open Car Display, RUN reports to download them as CSV or JSON. The car display deletes a run only after it arrived.",
+        "Trips: the smoothness score is fairer. Mild events count half, so a few light accelerations no longer drag the score down."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.33",
+      "watch": "0.38.0",
+      "items": [
+        "Very bright light: the distance reading follows a moving car faster than before.",
+        "Paired displays: Last seen now shows seconds, minutes or hours, and LONG TIME AGO after a day.",
+        "Car display: the RUN screen keeps your last 5 runs (was 3).",
+        "Car display: a long press tolerates more finger movement, and a normal tap no longer shows the hold screen."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.30",
+      "watch": "0.37.0",
+      "items": [
+        "Very bright light: the unit now measures more slowly but much more reliably, so the reading no longer drops out in direct sun."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.23",
+      "watch": "0.37.0",
+      "items": [
+        "Very bright light: the distance reading is steadier and no longer shows false motion."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.20",
+      "watch": "0.37.0",
+      "items": [
+        "Version number only: no change in behaviour."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.63.13",
+      "watch": "0.37.0",
+      "items": [
+        "Strong daylight no longer makes the distance reading drop out: the unit keeps a reading when the light is very bright."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.63.12",
       "watch": "0.37.0",
@@ -31,54 +83,6 @@
       "watch": "0.36.0",
       "items": [
         "A unit aimed at a far, noisy surface (for example a ceiling 1.7 m away) no longer shows constant motion."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.10",
-      "watch": "0.36.0",
-      "items": [
-        "Light strip test: the last light now shows cyan, so you can check the update colour too."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.9",
-      "watch": "0.36.0",
-      "items": [
-        "The update window no longer lists a unit or car display that is switched off or out of range. It is offered by itself when it is back."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.8",
-      "watch": "0.36.0",
-      "items": [
-        "Settings: the setup Wi-Fi name and the setup Wi-Fi password fields now line up side by side."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.7",
-      "watch": "0.36.0",
-      "items": [
-        "Version number only: no change in behaviour."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.6",
-      "watch": "0.36.0",
-      "items": [
-        "The update window no longer lists a car display as waiting when it is connected to another unit and up to date."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.5",
-      "watch": "0.36.0",
-      "items": [
-        "In the update window, a unit or car display that says Sign in needed now has a Sign in button on its row, so you can sign in and update without leaving the window."
       ],
       "guide": "updates"
     }
