@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.64.0",
+    "version": "2.65.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.64.0.bota",
-      "size": 1652728
+      "file": "firmware-esp32dev-2.65.0.bota",
+      "size": 1654920
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.64.0.bota",
-      "size": 1669576
+      "file": "firmware-base_c3-2.65.0.bota",
+      "size": 1671768
     }
   },
   "watch": {
@@ -17,6 +17,16 @@
     "size": 1526744
   },
   "notes": [
+    {
+      "base": "2.65.0",
+      "watch": "0.39.0",
+      "items": [
+        "Settings, Updates: every unit and its car displays are listed with their versions, each with its own Update button.",
+        "RUN reports: the list works like the trip list, with icons, selection and Analyse, which shows the numbers and a graph of a run.",
+        "RUN reports: the card now uses the full width of the page."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.64.0",
       "watch": "0.39.0",
@@ -75,14 +85,6 @@
       "items": [
         "Car display: long presses (calibrate, unpair) now forgive small finger movements.",
         "Car display demo: double tap on the Link info screen (was a triple tap on the main screen)."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.11",
-      "watch": "0.36.0",
-      "items": [
-        "A unit aimed at a far, noisy surface (for example a ceiling 1.7 m away) no longer shows constant motion."
       ],
       "guide": "updates"
     }
