@@ -1,22 +1,30 @@
 {
   "format": 1,
   "base": {
-    "version": "2.67.0",
+    "version": "2.68.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.67.0.bota",
-      "size": 1657240
+      "file": "firmware-esp32dev-2.68.0.bota",
+      "size": 1658488
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.67.0.bota",
-      "size": 1674312
+      "file": "firmware-base_c3-2.68.0.bota",
+      "size": 1675576
     }
   },
   "watch": {
-    "version": "0.41.0",
-    "file": "watch-0.41.0.wota",
-    "size": 1527768
+    "version": "0.42.0",
+    "file": "watch-0.42.0.wota",
+    "size": 1529656
   },
   "notes": [
+    {
+      "base": "2.68.0",
+      "watch": "0.42.0",
+      "items": [
+        "Graphs: point with the mouse, or slide a finger across, to read the values at that moment."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.67.0",
       "watch": "0.41.0",
@@ -78,14 +86,6 @@
       "watch": "0.37.0",
       "items": [
         "Very bright light: the unit now measures more slowly but much more reliably, so the reading no longer drops out in direct sun."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.23",
-      "watch": "0.37.0",
-      "items": [
-        "Very bright light: the distance reading is steadier and no longer shows false motion."
       ],
       "guide": "updates"
     }
