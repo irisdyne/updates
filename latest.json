@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.65.1",
+    "version": "2.66.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.65.1.bota",
-      "size": 1655352
+      "file": "firmware-esp32dev-2.66.0.bota",
+      "size": 1656728
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.65.1.bota",
-      "size": 1672200
+      "file": "firmware-base_c3-2.66.0.bota",
+      "size": 1673800
     }
   },
   "watch": {
-    "version": "0.39.0",
-    "file": "watch-0.39.0.wota",
-    "size": 1526744
+    "version": "0.40.0",
+    "file": "watch-0.40.0.wota",
+    "size": 1527080
   },
   "notes": [
+    {
+      "base": "2.66.0",
+      "watch": "0.40.0",
+      "items": [
+        "RUN: choose km/h or mph (Car Display, RUN reports, Speed). Auto gives km/h when the unit is CM and mph otherwise. The dashboard, the car display and the phone results follow it.",
+        "RUN reports: the graph has a scale for each line, in the colour of the line."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.65.1",
       "watch": "0.39.0",
@@ -76,14 +85,6 @@
       "watch": "0.37.0",
       "items": [
         "Version number only: no change in behaviour."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.13",
-      "watch": "0.37.0",
-      "items": [
-        "Strong daylight no longer makes the distance reading drop out: the unit keeps a reading when the light is very bright."
       ],
       "guide": "updates"
     }
