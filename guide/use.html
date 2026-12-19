@@ -231,7 +231,7 @@
       <p>The car display records a trip from its motion sensor. Back home, parked, with its main screen on, it sends the report to the unit. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows.</p>
       <ul>
         <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps. The score starts at 100 and loses points for hard events (an event under 0.5 g counts half), bumps and jerky changes of speed.</li>
-        <li>Reports are kept only in that browser. Download what you want to keep (JSON, CSV or Markdown).</li>
+        <li>Reports are kept only in that browser. Download what you want to keep (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
         <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
       </ul>
       <h2>RUN: time an acceleration</h2>
@@ -256,7 +256,7 @@
         </ol>
         <p><strong>Tap</strong> for the graph of speed, acceleration and slope over time. Tap a name above the graph to hide or show that line; tap anywhere else to go back.</p>
         <p>The car display keeps your last 5 runs. When it is full, a new run replaces the oldest one that has not been delivered yet.</p>
-        <p><strong>Runs go to the unit by themselves.</strong> Back home, parked, with the main screen on, the car display sends each finished run to the unit, the same way it sends trip reports. Open <strong>Car Display &gt; RUN reports</strong> (below Trip reports). Each run shows the top speed, the 0-100 km/h (or 0-60 mph) time and the peak acceleration, in the speed unit you chose; downloaded files are always in km/h. Press <strong>Analyse</strong> for all its numbers and the same graph as on the phone: speed, acceleration and slope, each with a box to show or hide it and with its own scale in its colour. The arrow button downloads it (<strong>CSV</strong>, <strong>JSON</strong> or both), the bin deletes it from this browser, and the boxes on the left let you download or delete several at once. A run that you started as a test (RUN SIM) is never sent. The car display deletes a run only after the page confirms that it has stored it. Runs are kept only in that browser: download what you want to keep. <strong>SEND TO PHONE</strong> still works for a run that has not been delivered yet.</p>
+        <p><strong>Runs go to the unit by themselves.</strong> Back home, parked, with the main screen on, the car display sends each finished run to the unit, the same way it sends trip reports. Open <strong>Car Display &gt; RUN reports</strong> (below Trip reports). Each run shows the top speed, the 0-100 km/h (or 0-60 mph) time and the peak acceleration, in the speed unit you chose, and so do the downloaded files. Press <strong>Analyse</strong> for all its numbers and the same graph as on the phone: speed, acceleration and slope, each with a box to show or hide it and with its own scale in its colour. The arrow button downloads it (<strong>CSV</strong>, <strong>JSON</strong> or both), the bin deletes it from this browser, and the boxes on the left let you download or delete several at once. A run that you started as a test (RUN SIM) is never sent. The car display deletes a run only after the page confirms that it has stored it. Runs are kept only in that browser: download what you want to keep. <strong>SEND TO PHONE</strong> still works for a run that has not been delivered yet.</p>
       </details>
       <details><summary>Messages on the RUN screen</summary>
         <ul>
@@ -438,7 +438,7 @@
 
   // ---- Driving screens ----
   var imuTexts = [
-    'HORIZON: how the car leans, left or right, and up or down.',
+    'HORIZON: how the car leans, left or right, and up or down. If it leans the wrong way, hold 2 s to flip the front.',
     'INCLINE: the angles drawn on a car seen from behind and from the side. MAX keeps the biggest so far.',
     'G-FORCE: the ball moves as you feel it, when braking or turning. The amber triangles show the strongest each way. Hold 2 s to reset them.',
     'DIAL: a needle for speeding up and braking. The amber triangles mark the strongest of the trip.',
