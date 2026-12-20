@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.68.2",
+    "version": "2.69.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.68.2.bota",
-      "size": 1658744
+      "file": "firmware-esp32dev-2.69.0.bota",
+      "size": 1661288
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.68.2.bota",
-      "size": 1675816
+      "file": "firmware-base_c3-2.69.0.bota",
+      "size": 1678600
     }
   },
   "watch": {
-    "version": "0.42.1",
-    "file": "watch-0.42.1.wota",
-    "size": 1529672
+    "version": "0.43.2",
+    "file": "watch-0.43.2.wota",
+    "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.69.0",
+      "watch": "0.43.2",
+      "items": [
+        "Car display: after parking it asks SAVE STOP? Hold the screen to save that spot, tap to take it back.",
+        "For a car display you already have: open the 60 s pairing window once, until it shows STOP READY."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.68.2",
       "watch": "0.42.1",
@@ -75,15 +84,6 @@
         "Settings, Updates: every unit and its car displays are listed with their versions, each with its own Update button.",
         "RUN reports: the list works like the trip list, with icons, selection and Analyse, which shows the numbers and a graph of a run.",
         "RUN reports: the card now uses the full width of the page."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.64.0",
-      "watch": "0.39.0",
-      "items": [
-        "RUN: your runs now go to the unit by themselves when the car is parked at home. Open Car Display, RUN reports to download them as CSV or JSON. The car display deletes a run only after it arrived.",
-        "Trips: the smoothness score is fairer. Mild events count half, so a few light accelerations no longer drag the score down."
       ],
       "guide": "updates"
     }
