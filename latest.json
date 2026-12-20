@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.70.1",
+    "version": "2.70.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.70.1.bota",
-      "size": 1669256
+      "file": "firmware-esp32dev-2.70.2.bota",
+      "size": 1669592
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.70.1.bota",
-      "size": 1687320
+      "file": "firmware-base_c3-2.70.2.bota",
+      "size": 1687656
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.70.2",
+      "watch": "0.43.3",
+      "items": [
+        "Sync devices: the window now shows the result for 3 seconds, so a quick sync is not missed."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.70.1",
       "watch": "0.43.3",
@@ -76,15 +84,6 @@
       "watch": "0.42.0",
       "items": [
         "Graphs: point with the mouse, or slide a finger across, to read the values at that moment."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.67.0",
-      "watch": "0.41.0",
-      "items": [
-        "Downloaded files use your units: distances in cm, in or ft and speeds in km/h or mph.",
-        "Car display, HORIZON: hold 2 seconds to flip the front, if it leans the wrong way."
       ],
       "guide": "updates"
     }
