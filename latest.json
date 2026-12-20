@@ -1,22 +1,30 @@
 {
   "format": 1,
   "base": {
-    "version": "2.68.1",
+    "version": "2.68.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.68.1.bota",
+      "file": "firmware-esp32dev-2.68.2.bota",
       "size": 1658744
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.68.1.bota",
+      "file": "firmware-base_c3-2.68.2.bota",
       "size": 1675816
     }
   },
   "watch": {
-    "version": "0.42.0",
-    "file": "watch-0.42.0.wota",
-    "size": 1529656
+    "version": "0.42.1",
+    "file": "watch-0.42.1.wota",
+    "size": 1529672
   },
   "notes": [
+    {
+      "base": "2.68.2",
+      "watch": "0.42.1",
+      "items": [
+        "New default: inches. A unit where no unit was ever chosen now shows inches; choose CM once under Unit to keep cm."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.68.1",
       "watch": "0.42.0",
@@ -76,17 +84,6 @@
       "items": [
         "RUN: your runs now go to the unit by themselves when the car is parked at home. Open Car Display, RUN reports to download them as CSV or JSON. The car display deletes a run only after it arrived.",
         "Trips: the smoothness score is fairer. Mild events count half, so a few light accelerations no longer drag the score down."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.63.33",
-      "watch": "0.38.0",
-      "items": [
-        "Very bright light: the distance reading follows a moving car faster than before.",
-        "Paired displays: Last seen now shows seconds, minutes or hours, and LONG TIME AGO after a day.",
-        "Car display: the RUN screen keeps your last 5 runs (was 3).",
-        "Car display: a long press tolerates more finger movement, and a normal tap no longer shows the hold screen."
       ],
       "guide": "updates"
     }
