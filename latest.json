@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.69.1",
+    "version": "2.70.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.69.1.bota",
-      "size": 1661288
+      "file": "firmware-esp32dev-2.70.0.bota",
+      "size": 1668280
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.69.1.bota",
-      "size": 1678600
+      "file": "firmware-base_c3-2.70.0.bota",
+      "size": 1686344
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.70.0",
+      "watch": "0.43.3",
+      "items": [
+        "Sync devices (Trip reports): copy reports between your phone and computers. Open the page on each, press it on one, then Sync on the others.",
+        "Deleting a report now deletes it on your other devices at the next sync."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.69.1",
       "watch": "0.43.3",
@@ -75,14 +84,6 @@
       "items": [
         "RUN: choose km/h or mph (Car Display, RUN reports, Speed). Auto gives km/h when the unit is cm and mph otherwise. The dashboard, the car display and the phone results follow it.",
         "RUN reports: the graph has a scale for each line, in the colour of the line."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.65.1",
-      "watch": "0.39.0",
-      "items": [
-        "RUN reports: Analyse now shows the same graph as the phone page: speed, acceleration and slope, each can be hidden."
       ],
       "guide": "updates"
     }

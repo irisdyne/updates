@@ -239,9 +239,25 @@
       <p>The car display records a trip from its motion sensor. Back home, parked, with its main screen on, it sends the report to the unit. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows.</p>
       <ul>
         <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps. The score starts at 100 and loses points for hard events (an event under 0.5 g counts half), bumps and jerky changes of speed.</li>
-        <li>Reports are kept only in the browser that collected them, not on the unit: another computer or phone does not see them. Download what you want to keep or move (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
+        <li>Reports are kept in your browsers, not on the unit. A report first appears only in the browser that collected it; to have it on your other phones and computers too, use <strong>Sync devices</strong> (below). Download what you want to keep for good (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
         <li><strong>Graphs:</strong> point with the mouse, or slide a finger sideways, to read the values at that moment. This works on the live distance chart, the trip graph and the RUN graph, also in the phone results.</li>
         <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
+      </ul>
+      <h3>Sync your devices</h3>
+      <p><strong>Sync devices</strong> copies trip and RUN reports directly between your phone and computers at home. They do not pass through the internet and are not stored on the unit. Needs unit 2.70.0.</p>
+      <ol>
+        <li>On every device, open the page of the <strong>same unit</strong>, sign in, and keep it open on the screen.</li>
+        <li>On <strong>one</strong> device: <strong>Car Display &gt; Trip reports &gt; Sync devices</strong>.</li>
+        <li>Within a few seconds each of the others asks <strong>Sync reports?</strong> Press <strong>Sync</strong> on each one. Without that press nothing is sent from that device.</li>
+        <li>Back on the first device press <strong>Sync now</strong>, or wait 30 seconds.</li>
+      </ol>
+      <ul>
+        <li>All devices that joined end up with the same reports: the first device and up to 3 others at a time. More devices? Sync again.</li>
+        <li><strong>Deleting syncs too:</strong> a report you delete on one device is deleted on the others at the next sync. Download first what you want to keep.</li>
+        <li>A device that was closed or asleep catches up the next time it joins a sync, new reports and deletions alike.</li>
+        <li>A report you deleted before version 2.70.0 can come back from a device that still has it. Delete it once more.</li>
+        <li>Press <strong>Sync</strong> only for a sync you started yourself.</li>
+        <li><strong>Could not reach the other device?</strong> Check that both are on your home Wi-Fi (not a guest network, not mobile data), keep both pages on the screen and try again.</li>
       </ul>
       <h2>RUN: time an acceleration</h2>
       <p>RUN estimates your top speed, your 0-100 km/h or 0-60 mph time and the slope of the road, from the motion sensor alone. Speeds are in km/h when the unit is set to cm and in mph otherwise; to choose yourself, set <strong>Speed</strong> on the page under <strong>Car Display &gt; RUN reports</strong> (Auto, km/h or mph). The car display takes it over when it is linked to the unit (car display 0.40.0 or newer). Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
