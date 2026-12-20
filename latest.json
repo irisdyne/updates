@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.70.0",
+    "version": "2.70.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.70.0.bota",
-      "size": 1668280
+      "file": "firmware-esp32dev-2.70.1.bota",
+      "size": 1669256
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.70.0.bota",
-      "size": 1686344
+      "file": "firmware-base_c3-2.70.1.bota",
+      "size": 1687320
     }
   },
   "watch": {
@@ -17,6 +17,16 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.70.1",
+      "watch": "0.43.3",
+      "items": [
+        "Sync devices now shows a progress window with a Cancel button.",
+        "It starts by itself 5 seconds after another device joins.",
+        "Fixed: a second sync from the same device now asks the others again."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.70.0",
       "watch": "0.43.3",
@@ -75,15 +85,6 @@
       "items": [
         "Downloaded files use your units: distances in cm, in or ft and speeds in km/h or mph.",
         "Car display, HORIZON: hold 2 seconds to flip the front, if it leans the wrong way."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.66.0",
-      "watch": "0.40.0",
-      "items": [
-        "RUN: choose km/h or mph (Car Display, RUN reports, Speed). Auto gives km/h when the unit is cm and mph otherwise. The dashboard, the car display and the phone results follow it.",
-        "RUN reports: the graph has a scale for each line, in the colour of the line."
       ],
       "guide": "updates"
     }
