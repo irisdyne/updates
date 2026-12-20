@@ -41,10 +41,10 @@
         <button type="button" id="driveBtn">Park the car for me</button>
         <p class="mt" style="margin-top:12px">Units</p>
         <div class="units" role="group" aria-label="Distance unit">
-          <button type="button" data-u="cm">CM</button>
-          <button type="button" data-u="in">IN</button>
-          <button type="button" data-u="ft_in">FT + IN</button>
-          <button type="button" data-u="ft">FT</button>
+          <button type="button" data-u="cm">cm</button>
+          <button type="button" data-u="in">in</button>
+          <button type="button" data-u="ft_in">ft + in</button>
+          <button type="button" data-u="ft">ft</button>
         </div>
       </div>
       <div class="see"><strong>Green</strong> keep going, the ring gets thinner as you get closer (on the car display and on the web page). <strong>Amber</strong> slow down, it fills up. <strong>Red</strong> stop now.</div>
@@ -231,6 +231,7 @@
       <p>Drive in and stop where you want to stop. After a few seconds the car display asks <strong>SAVE STOP?</strong> for 10 seconds. <strong>Hold a finger on the screen</strong> until the ring is full to save it; a tap closes the question. After <strong>STOP SAVED</strong> you can tap within 8 seconds to take it back (<strong>UNDONE</strong>).</p>
       <ul>
         <li>It asks only when you stop more than 4 in (10 cm) away from the saved stop, and not far beyond the warning distance.</li>
+        <li>It asks once per parking: again only after the car has moved more than 1 ft (30 cm) farther away.</li>
         <li><strong>NOT SAVED</strong> means nothing changed, for example because the car moved. Use <strong>SET STOP HERE</strong> in the page.</li>
         <li><strong>Once, for a car display you already have:</strong> with it near the unit, open <strong>Car Display</strong> in the page and press <strong>Open 60 s Pairing Window</strong>. It shows <strong>STOP READY</strong>. A newly paired car display gets this by itself. Needs unit 2.69.0 and car display 0.43.2.</li>
       </ul>
@@ -243,7 +244,7 @@
         <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
       </ul>
       <h2>RUN: time an acceleration</h2>
-      <p>RUN estimates your top speed, your 0-100 km/h or 0-60 mph time and the slope of the road, from the motion sensor alone. Speeds are in km/h when the unit is set to CM and in mph otherwise; to choose yourself, set <strong>Speed</strong> on the page under <strong>Car Display &gt; RUN reports</strong> (Auto, KM/H or MPH). The car display takes it over when it is linked to the unit (car display 0.40.0 or newer). Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
+      <p>RUN estimates your top speed, your 0-100 km/h or 0-60 mph time and the slope of the road, from the motion sensor alone. Speeds are in km/h when the unit is set to cm and in mph otherwise; to choose yourself, set <strong>Speed</strong> on the page under <strong>Car Display &gt; RUN reports</strong> (Auto, km/h or mph). The car display takes it over when it is linked to the unit (car display 0.40.0 or newer). Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
       <ol>
         <li>Stop the car and open <strong>RUN</strong>. Hold 2 seconds to arm it.</li>
         <li>Lift your finger and keep the car still until it says <strong>GO WHEN READY</strong>.</li>

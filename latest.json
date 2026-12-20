@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.69.0",
+    "version": "2.69.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.69.0.bota",
+      "file": "firmware-esp32dev-2.69.1.bota",
       "size": 1661288
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.69.0.bota",
+      "file": "firmware-base_c3-2.69.1.bota",
       "size": 1678600
     }
   },
   "watch": {
-    "version": "0.43.2",
-    "file": "watch-0.43.2.wota",
+    "version": "0.43.3",
+    "file": "watch-0.43.3.wota",
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.69.1",
+      "watch": "0.43.3",
+      "items": [
+        "SAVE STOP? is offered again after the car has moved 30 cm (1 ft) away (was 50 cm).",
+        "Units are written the same way everywhere: cm, in, ft, km/h, mph."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.69.0",
       "watch": "0.43.2",
@@ -30,7 +39,7 @@
       "base": "2.68.2",
       "watch": "0.42.1",
       "items": [
-        "New default: inches. A unit where no unit was ever chosen now shows inches; choose CM once under Unit to keep cm."
+        "New default: inches. A unit where no unit was ever chosen now shows inches; choose cm once under Unit to keep cm."
       ],
       "guide": "updates"
     },
@@ -64,7 +73,7 @@
       "base": "2.66.0",
       "watch": "0.40.0",
       "items": [
-        "RUN: choose km/h or mph (Car Display, RUN reports, Speed). Auto gives km/h when the unit is CM and mph otherwise. The dashboard, the car display and the phone results follow it.",
+        "RUN: choose km/h or mph (Car Display, RUN reports, Speed). Auto gives km/h when the unit is cm and mph otherwise. The dashboard, the car display and the phone results follow it.",
         "RUN reports: the graph has a scale for each line, in the colour of the line."
       ],
       "guide": "updates"
@@ -74,16 +83,6 @@
       "watch": "0.39.0",
       "items": [
         "RUN reports: Analyse now shows the same graph as the phone page: speed, acceleration and slope, each can be hidden."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.65.0",
-      "watch": "0.39.0",
-      "items": [
-        "Settings, Updates: every unit and its car displays are listed with their versions, each with its own Update button.",
-        "RUN reports: the list works like the trip list, with icons, selection and Analyse, which shows the numbers and a graph of a run.",
-        "RUN reports: the card now uses the full width of the page."
       ],
       "guide": "updates"
     }
