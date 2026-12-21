@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.70.3",
+    "version": "2.70.4",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.70.3.bota",
-      "size": 1669624
+      "file": "firmware-esp32dev-2.70.4.bota",
+      "size": 1669912
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.70.3.bota",
-      "size": 1687704
+      "file": "firmware-base_c3-2.70.4.bota",
+      "size": 1687992
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.70.4",
+      "watch": "0.43.3",
+      "items": [
+        "The units bar keeps its order after opening the dashboard: the unit you opened is in its place at once."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.70.3",
       "watch": "0.43.3",
@@ -75,15 +83,6 @@
       "watch": "0.42.1",
       "items": [
         "New default: inches. A unit where no unit was ever chosen now shows inches; choose cm once under Unit to keep cm."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.68.1",
-      "watch": "0.42.0",
-      "items": [
-        "Web page: the green ring gets thinner as the car gets closer, like on the car display.",
-        "Trips: older reports now show the current smoothness score in the list."
       ],
       "guide": "updates"
     }
