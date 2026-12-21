@@ -123,6 +123,7 @@
     '<li><strong>Android:</strong> names ending in <code>.local</code> need Android 12 or newer. If yours is newer and it still fails, try turning Private DNS off.</li>' +
     '<li><strong>iPhone or iPad:</strong> try Safari. For another browser, allow it under Settings &gt; (the browser) &gt; Local Network.</li>' +
     '<li><strong>Windows:</strong> turn off the VPN.</li>' +
+    '<li><strong>It worked before and suddenly does not (for example on the computer, while the phone still opens it)?</strong> Wait 5 to 10 minutes: the router sometimes answers this name wrongly for a while, and it normally recovers by itself. If it does not, restart the computer or phone you are using. The unit itself is fine.</li>' +
     '<li><strong>Always works: the IP address.</strong> Open your router\'s list of connected devices and find the unit: its name starts with <code>esp32</code> and ends with your unit code, the same 4 characters as in <code>Base-Unit-Setup-XXXX</code> (digits and letters, for example <code>371C</code>). Type its address, for example <code>http://192.168.1.23</code>, and save it as a bookmark.</li>' +
     '</ol></details>';
   G.q('[data-local]').forEach(function (el) { el.innerHTML = LOCAL; });
