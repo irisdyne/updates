@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.70.4",
+    "version": "2.70.5",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.70.4.bota",
-      "size": 1669912
+      "file": "firmware-esp32dev-2.70.5.bota",
+      "size": 1670136
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.70.4.bota",
-      "size": 1687992
+      "file": "firmware-base_c3-2.70.5.bota",
+      "size": 1688200
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.70.5",
+      "watch": "0.43.3",
+      "items": [
+        "Signing in to your units on a new browser: a Tick all box selects every unit in one tap."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.70.4",
       "watch": "0.43.3",
@@ -75,14 +83,6 @@
       "items": [
         "Car display: after parking it asks SAVE STOP? Hold the screen to save that spot, tap to take it back.",
         "For a car display you already have: open the 60 s pairing window once, until it shows STOP READY."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.68.2",
-      "watch": "0.42.1",
-      "items": [
-        "New default: inches. A unit where no unit was ever chosen now shows inches; choose cm once under Unit to keep cm."
       ],
       "guide": "updates"
     }
