@@ -1,13 +1,13 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.6",
+    "version": "2.71.7",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.6.bota",
+      "file": "firmware-esp32dev-2.71.7.bota",
       "size": 1682232
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.6.bota",
+      "file": "firmware-base_c3-2.71.7.bota",
       "size": 1701128
     }
   },
@@ -17,6 +17,14 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.71.7",
+      "watch": "0.43.3",
+      "items": [
+        "The slow connection warning appears only after more than one slow measurement."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.6",
       "watch": "0.43.3",
@@ -71,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "The unit now checks how fast its Wi-Fi connection really is, and moves to a faster access point when it is slow. Find best connection in Settings does it on demand."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.6",
-      "watch": "0.43.3",
-      "items": [
-        "The unit now switches its setup Wi-Fi off properly after the home network comes back."
       ],
       "guide": "updates"
     }
