@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.8",
+    "version": "2.71.9",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.8.bota",
-      "size": 1682232
+      "file": "firmware-esp32dev-2.71.9.bota",
+      "size": 1682504
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.8.bota",
-      "size": 1701128
+      "file": "firmware-base_c3-2.71.9.bota",
+      "size": 1701400
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.71.9",
+      "watch": "0.43.4",
+      "items": [
+        "Driver HUD: the safety margin is shown and typed in the unit you chose."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.8",
       "watch": "0.43.4",
@@ -71,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "After the home network was down, the unit compares the access points again and picks the best one."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.1",
-      "watch": "0.43.3",
-      "items": [
-        "The connection speed is checked more often in the first minutes after connecting."
       ],
       "guide": "updates"
     }
