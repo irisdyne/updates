@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.9",
+    "version": "2.71.10",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.9.bota",
-      "size": 1682504
+      "file": "firmware-esp32dev-2.71.10.bota",
+      "size": 1683320
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.9.bota",
-      "size": 1701400
+      "file": "firmware-base_c3-2.71.10.bota",
+      "size": 1702216
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.71.10",
+      "watch": "0.43.4",
+      "items": [
+        "Settings: stop, warning, offset, empty and calibration distances use the unit you chose."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.9",
       "watch": "0.43.4",
@@ -71,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "After the home network was down, the page shows OPTIMIZING CONNECTION while the unit looks for the best access point."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.2",
-      "watch": "0.43.3",
-      "items": [
-        "After the home network was down, the unit compares the access points again and picks the best one."
       ],
       "guide": "updates"
     }
