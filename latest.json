@@ -1,22 +1,30 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.7",
+    "version": "2.71.8",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.7.bota",
+      "file": "firmware-esp32dev-2.71.8.bota",
       "size": 1682232
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.7.bota",
+      "file": "firmware-base_c3-2.71.8.bota",
       "size": 1701128
     }
   },
   "watch": {
-    "version": "0.43.3",
-    "file": "watch-0.43.3.wota",
-    "size": 1536680
+    "version": "0.43.4",
+    "file": "watch-0.43.4.wota",
+    "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.71.8",
+      "watch": "0.43.4",
+      "items": [
+        "Car display: the graph screen shows the distance in the unit you chose."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.7",
       "watch": "0.43.3",
@@ -71,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "The connection speed is checked more often in the first minutes after connecting."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.0",
-      "watch": "0.43.3",
-      "items": [
-        "The unit now checks how fast its Wi-Fi connection really is, and moves to a faster access point when it is slow. Find best connection in Settings does it on demand."
       ],
       "guide": "updates"
     }
