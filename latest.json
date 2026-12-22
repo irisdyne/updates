@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.70.5",
+    "version": "2.71.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.70.5.bota",
-      "size": 1670136
+      "file": "firmware-esp32dev-2.71.3.bota",
+      "size": 1681864
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.70.5.bota",
-      "size": 1688200
+      "file": "firmware-base_c3-2.71.3.bota",
+      "size": 1700712
     }
   },
   "watch": {
@@ -17,6 +17,46 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.71.3",
+      "watch": "0.43.3",
+      "items": [
+        "After the home network was down, the page shows OPTIMIZING CONNECTION while the unit looks for the best access point."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.71.2",
+      "watch": "0.43.3",
+      "items": [
+        "After the home network was down, the unit compares the access points again and picks the best one."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.71.1",
+      "watch": "0.43.3",
+      "items": [
+        "The connection speed is checked more often in the first minutes after connecting."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.71.0",
+      "watch": "0.43.3",
+      "items": [
+        "The unit now checks how fast its Wi-Fi connection really is, and moves to a faster access point when it is slow. Find best connection in Settings does it on demand."
+      ],
+      "guide": "updates"
+    },
+    {
+      "base": "2.70.6",
+      "watch": "0.43.3",
+      "items": [
+        "The unit now switches its setup Wi-Fi off properly after the home network comes back."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.70.5",
       "watch": "0.43.3",
@@ -38,51 +78,6 @@
       "watch": "0.43.3",
       "items": [
         "The unit name is shown at once after opening the dashboard, instead of \"Bay 1\" for a few seconds."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.2",
-      "watch": "0.43.3",
-      "items": [
-        "Sync devices: the window now shows the result for 3 seconds, so a quick sync is not missed."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.1",
-      "watch": "0.43.3",
-      "items": [
-        "Sync devices now shows a progress window with a Cancel button.",
-        "It starts by itself 5 seconds after another device joins.",
-        "Fixed: a second sync from the same device now asks the others again."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.0",
-      "watch": "0.43.3",
-      "items": [
-        "Sync devices (Trip reports): copy reports between your phone and computers. Open the page on each, press it on one, then Sync on the others.",
-        "Deleting a report now deletes it on your other devices at the next sync."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.69.1",
-      "watch": "0.43.3",
-      "items": [
-        "SAVE STOP? is offered again after the car has moved 30 cm (1 ft) away (was 50 cm).",
-        "Units are written the same way everywhere: cm, in, ft, km/h, mph."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.69.0",
-      "watch": "0.43.2",
-      "items": [
-        "Car display: after parking it asks SAVE STOP? Hold the screen to save that spot, tap to take it back.",
-        "For a car display you already have: open the 60 s pairing window once, until it shows STOP READY."
       ],
       "guide": "updates"
     }
