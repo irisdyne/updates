@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.5",
+    "version": "2.71.6",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.5.bota",
-      "size": 1682152
+      "file": "firmware-esp32dev-2.71.6.bota",
+      "size": 1682232
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.5.bota",
-      "size": 1701048
+      "file": "firmware-base_c3-2.71.6.bota",
+      "size": 1701128
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.71.6",
+      "watch": "0.43.3",
+      "items": [
+        "The connection message is easier to see.",
+        "Connection history shows switched when the unit changed access point on purpose."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.5",
       "watch": "0.43.3",
@@ -70,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "The unit now switches its setup Wi-Fi off properly after the home network comes back."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.5",
-      "watch": "0.43.3",
-      "items": [
-        "Signing in to your units on a new browser: a Tick all box selects every unit in one tap."
       ],
       "guide": "updates"
     }
