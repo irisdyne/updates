@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.4",
+    "version": "2.71.5",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.4.bota",
-      "size": 1681864
+      "file": "firmware-esp32dev-2.71.5.bota",
+      "size": 1682152
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.4.bota",
-      "size": 1700696
+      "file": "firmware-base_c3-2.71.5.bota",
+      "size": 1701048
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536680
   },
   "notes": [
+    {
+      "base": "2.71.5",
+      "watch": "0.43.3",
+      "items": [
+        "The connection check now also measures a real data transfer."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.4",
       "watch": "0.43.3",
@@ -70,14 +78,6 @@
       "watch": "0.43.3",
       "items": [
         "Signing in to your units on a new browser: a Tick all box selects every unit in one tap."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.70.4",
-      "watch": "0.43.3",
-      "items": [
-        "The units bar keeps its order after opening the dashboard: the unit you opened is in its place at once."
       ],
       "guide": "updates"
     }
