@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.10",
+    "version": "2.71.11",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.10.bota",
-      "size": 1683320
+      "file": "firmware-esp32dev-2.71.11.bota",
+      "size": 1683368
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.10.bota",
-      "size": 1702216
+      "file": "firmware-base_c3-2.71.11.bota",
+      "size": 1702264
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.71.11",
+      "watch": "0.43.4",
+      "items": [
+        "When the page opens and a unit needs a sign-in, one window offers to sign in to all."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.10",
       "watch": "0.43.4",
@@ -71,14 +79,6 @@
       "watch": "0.43.3",
       "items": [
         "The connection message moved to the bottom of the screen, so it no longer covers other notices."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.3",
-      "watch": "0.43.3",
-      "items": [
-        "After the home network was down, the page shows OPTIMIZING CONNECTION while the unit looks for the best access point."
       ],
       "guide": "updates"
     }
