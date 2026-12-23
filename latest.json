@@ -1,22 +1,49 @@
 {
   "format": 1,
   "base": {
-    "version": "2.75.0",
+    "version": "2.75.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.75.0.bota",
-      "size": 1687464
+      "file": "firmware-esp32dev-2.75.3.bota",
+      "size": 1687784
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.75.0.bota",
-      "size": 1706888
+      "file": "firmware-base_c3-2.75.3.bota",
+      "size": 1707176
     }
   },
   "watch": {
-    "version": "0.43.4",
-    "file": "watch-0.43.4.wota",
-    "size": 1536952
+    "version": "0.43.5",
+    "file": "watch-0.43.5.wota",
+    "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.75.3",
+      "watch": "0.43.5",
+      "items": [
+        "Car display: holding a finger down works reliably (long press actions).",
+        "Car display: a double tap no longer starts the demonstration.",
+        "Guide: what to expect with a dark car in strong sunlight."
+      ],
+      "guide": "setup"
+    },
+    {
+      "base": "2.75.3",
+      "watch": "0.43.4",
+      "items": [
+        "Strong sunlight: fewer short wrong distances when a car comes back into range."
+      ],
+      "guide": "driving"
+    },
+    {
+      "base": "2.75.1",
+      "watch": "0.43.4",
+      "items": [
+        "Strong sunlight: the distance follows a moving car better.",
+        "Mounting advice changed: put the unit low and level, facing the bumper."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.75.0",
       "watch": "0.43.4",
@@ -58,30 +85,6 @@
       "watch": "0.43.4",
       "items": [
         "When the page opens and a unit needs a sign-in, one window offers to sign in to all."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.10",
-      "watch": "0.43.4",
-      "items": [
-        "Settings: stop, warning, offset, empty and calibration distances use the unit you chose."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.9",
-      "watch": "0.43.4",
-      "items": [
-        "Driver HUD: the safety margin is shown and typed in the unit you chose."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.8",
-      "watch": "0.43.4",
-      "items": [
-        "Car display: the graph screen shows the distance in the unit you chose."
       ],
       "guide": "updates"
     }
