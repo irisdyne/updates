@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.72.0",
+    "version": "2.73.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.72.0.bota",
-      "size": 1683896
+      "file": "firmware-esp32dev-2.73.0.bota",
+      "size": 1684472
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.72.0.bota",
-      "size": 1702792
+      "file": "firmware-base_c3-2.73.0.bota",
+      "size": 1703368
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.73.0",
+      "watch": "0.43.4",
+      "items": [
+        "Simple and Advanced views: Simple hides the advanced settings. Switch at the top of Settings."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.72.0",
       "watch": "0.43.4",
@@ -72,14 +80,6 @@
       "items": [
         "The connection message is easier to see.",
         "Connection history shows switched when the unit changed access point on purpose."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.5",
-      "watch": "0.43.3",
-      "items": [
-        "The connection check now also measures a real data transfer."
       ],
       "guide": "updates"
     }
