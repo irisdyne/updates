@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.73.0",
+    "version": "2.74.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.73.0.bota",
-      "size": 1684472
+      "file": "firmware-esp32dev-2.74.0.bota",
+      "size": 1686200
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.73.0.bota",
-      "size": 1703368
+      "file": "firmware-base_c3-2.74.0.bota",
+      "size": 1705432
     }
   },
   "watch": {
@@ -17,6 +17,16 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.74.0",
+      "watch": "0.43.4",
+      "items": [
+        "Remove a unit that is off and it is removed on all your devices. It comes back by itself when switched on.",
+        "A unit that appears on the network is added by itself and offers a sign-in.",
+        "Settings: Reset calibration cancels a calibration."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.73.0",
       "watch": "0.43.4",
@@ -71,15 +81,6 @@
       "watch": "0.43.3",
       "items": [
         "The slow connection warning appears only after more than one slow measurement."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.6",
-      "watch": "0.43.3",
-      "items": [
-        "The connection message is easier to see.",
-        "Connection history shows switched when the unit changed access point on purpose."
       ],
       "guide": "updates"
     }
