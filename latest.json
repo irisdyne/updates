@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.71.11",
+    "version": "2.72.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.71.11.bota",
-      "size": 1683368
+      "file": "firmware-esp32dev-2.72.0.bota",
+      "size": 1683896
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.71.11.bota",
-      "size": 1702264
+      "file": "firmware-base_c3-2.72.0.bota",
+      "size": 1702792
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.72.0",
+      "watch": "0.43.4",
+      "items": [
+        "Settings: choose your home screen (Dashboard or Driver HUD, this unit or all units).",
+        "Opening on the Driver HUD shows TAP TO ENABLE BEEPS."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.71.11",
       "watch": "0.43.4",
@@ -71,14 +80,6 @@
       "watch": "0.43.3",
       "items": [
         "The connection check now also measures a real data transfer."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.4",
-      "watch": "0.43.3",
-      "items": [
-        "The connection message moved to the bottom of the screen, so it no longer covers other notices."
       ],
       "guide": "updates"
     }
