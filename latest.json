@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.74.0",
+    "version": "2.75.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.74.0.bota",
-      "size": 1686200
+      "file": "firmware-esp32dev-2.75.0.bota",
+      "size": 1687464
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.74.0.bota",
-      "size": 1705432
+      "file": "firmware-base_c3-2.75.0.bota",
+      "size": 1706888
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1536952
   },
   "notes": [
+    {
+      "base": "2.75.0",
+      "watch": "0.43.4",
+      "items": [
+        "Settings > This unit: Reset settings to default.",
+        "Light strip: one green pulse instead of two when the unit is ready."
+      ],
+      "guide": "updates"
+    },
     {
       "base": "2.74.0",
       "watch": "0.43.4",
@@ -73,14 +82,6 @@
       "watch": "0.43.4",
       "items": [
         "Car display: the graph screen shows the distance in the unit you chose."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.7",
-      "watch": "0.43.3",
-      "items": [
-        "The slow connection warning appears only after more than one slow measurement."
       ],
       "guide": "updates"
     }

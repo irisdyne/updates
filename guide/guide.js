@@ -79,7 +79,7 @@
     ['Dim green', G.GREEN, 'Working, no warning right now. It does NOT mean the space is clear.', function () { return all(G.GREEN, 0.18); }],
     ['Slow red blink', G.RED, 'Sensor problem. Unplug the unit and plug it in again. If it stays, tell us.', G.blink(G.RED)],
     ['Blue bar filling', G.BLUE, 'Starting up. Takes about 10 seconds.', G.bar(G.BLUE, 5)],
-    ['Green pulse', G.GREEN, 'Ready.', breathe(G.GREEN, 3)],
+    ['One green pulse', G.GREEN, 'Ready. Shown once after starting.', breathe(G.GREEN, 3)],
     ['Slow blue blink', G.BLUE, 'No home Wi-Fi saved yet. Do the setup.', G.blink(G.BLUE)],
     ['Slow purple blink', G.PURPLE, 'Cannot reach the saved home Wi-Fi.', G.blink(G.PURPLE)],
     ['Blue breathing', G.BLUE, 'The car display pairing window is open.', breathe(G.BLUE, 2)],
