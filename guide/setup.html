@@ -106,13 +106,13 @@
 
       <section class="step" data-title="Mount the sensor" data-id="mount">
         <h1>Mount the sensor</h1>
-        <p>Put it on the wall in front of (or behind) the car, <strong>low, at bumper height</strong> (but well above the floor). Keep it <strong>level</strong>, facing the most upright part of the bumper. Do not aim down at the hood and not at glass.</p>
+        <p>Put it on the wall in front of (or behind) the car, <strong>a little above the hood</strong>, so you can see the lights from your seat. Aim the sensor at the <strong>middle of the bumper</strong>, with the angle <strong>as flat as possible</strong> (as close to level as you can). Do not aim at glass.</p>
         <div class="stage">
-          <svg viewBox="0 0 320 130" width="320" role="img" aria-label="Unit low on the wall at bumper height, level, so the sensor cone covers the bumper of the car">
+          <svg viewBox="0 0 320 130" width="320" role="img" aria-label="Unit on the wall a little above the hood, aimed slightly down at the middle of the bumper">
             <rect x="10" y="8" width="12" height="108" fill="#3a465c"/>
             <line x1="10" y1="116" x2="310" y2="116" stroke="#3a465c" stroke-width="3"/>
-            <polygon id="cone" points="34,86 150,66 150,106" fill="#ff4d4d" fill-opacity="0.22" stroke="#ff4d4d" stroke-opacity="0.55"/>
-            <line id="beam" x1="34" y1="86" x2="150" y2="86" stroke="#ff4d4d" stroke-width="2" stroke-dasharray="6 6"/>
+            <polygon id="cone" points="34,58 150,66 150,106" fill="#ff4d4d" fill-opacity="0.22" stroke="#ff4d4d" stroke-opacity="0.55"/>
+            <line id="beam" x1="34" y1="58" x2="150" y2="86" stroke="#ff4d4d" stroke-width="2" stroke-dasharray="6 6"/>
             <g id="mountCar">
               <path d="M0 96 v-20 q0-6 7-7 l30-3 q14-24 38-24 h24 q20 0 30 24 l12 3 q7 2 7 9 v18 z" fill="#7c8aa3"/>
               <circle cx="34" cy="100" r="15" fill="#1c2433" stroke="#cfd8e8" stroke-width="3"/>
@@ -120,16 +120,16 @@
               <circle cx="80" cy="54" r="7" fill="#1c2433"/>
             </g>
             <g>
-              <rect x="22" y="75" width="14" height="23" rx="3" fill="#4aa8ff"/>
-              <rect x="32" y="89" width="4" height="7" fill="#00ff00"/>
-              <circle cx="35" cy="86" r="3" fill="#10151f"/>
+              <rect x="22" y="47" width="14" height="23" rx="3" fill="#4aa8ff"/>
+              <rect x="32" y="61" width="4" height="7" fill="#00ff00"/>
+              <circle cx="35" cy="58" r="3" fill="#10151f"/>
             </g>
           </svg>
           <p class="cap"><span style="color:#ff6b6b">Red cone</span>: what the sensor sees.</p>
         </div>
-        <p class="note">Before you fix it to the wall: hold it there, park, and check the distance on the phone in daylight with the garage door open. Range: up to about 13 ft (4 m) indoors. In strong sunlight the distance may appear only when the car is close. With a <strong>dark car</strong> in strong sunlight, trust the number only close to your stop point (about 1 ft): farther away it can show <strong>more than the real distance</strong>, or nothing. Check your stop point both in daylight and after dark.</p>
-        <div class="see"><strong>You should see:</strong> a distance on the phone that changes when the car moves. From this low position you may not see the lights from your seat: use the car display or the phone.</div>
-        <details><summary>No distance, or it does not change</summary><p>The sensor is probably looking past the car or at the floor: keep the unit level and lower it to bumper height. Keep nothing in front of it and keep direct sunlight off the car's front.</p></details>
+        <p class="note">Before you fix it to the wall: hold it there, park, and check the distance on the phone in daylight with the garage door open. Range: up to about 13 ft (4 m) indoors. In strong sunlight the distance may appear only when the car is close. With some cars (<strong>dark paint or a rounded front</strong>) the distance can disappear for a moment while the car moves, and in strong sunlight it can show <strong>more than the real distance</strong> when the car is far. Check your stop point both in daylight and after dark.</p>
+        <div class="see"><strong>You should see:</strong> a distance on the phone that changes when the car moves, and the lights from your seat.</div>
+        <details><summary>No distance, or it does not change</summary><p>The sensor is probably looking past the car or at the floor: aim it at the middle of the bumper, as flat as possible. Keep nothing in front of it and keep direct sunlight off the car's front.</p></details>
       </section>
 
       <section class="step" data-title="Set your stop point" data-id="stop">
@@ -347,7 +347,7 @@
       mountCar.setAttribute('transform', 'translate(' + x + ',0)');
       beam.setAttribute('x2', x + 2);
       var h = (x - 31) * 0.17;
-      $('cone').setAttribute('points', '34,86 ' + (x + 3) + ',' + (86 - h) + ' ' + (x + 3) + ',' + (86 + h));
+      $('cone').setAttribute('points', '34,58 ' + (x + 3) + ',' + (86 - h) + ' ' + (x + 3) + ',' + (86 + h));
     }
     requestAnimationFrame(frame);
   }
