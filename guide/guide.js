@@ -73,7 +73,7 @@
   };
 
   var signals = [
-    ['Solid green', G.GREEN, 'SAFE: a car is there and still far from the stop point.', function () { return all(G.GREEN, 1); }],
+    ['Solid green', G.GREEN, 'SAFE: a car is there and still far from the stop point. The green grows brighter as the car comes closer.', function () { return all(G.GREEN, 1); }],
     ['Amber filling up', G.AMBER, 'WARN: getting close. The more amber, the closer to the stop point.', G.bar(G.AMBER, 4)],
     ['Solid red', G.RED, 'STOP: stop the car now.', function () { return all(G.RED, 1); }],
     ['Dim green', G.GREEN, 'Working, no warning right now. It does NOT mean the space is clear.', function () { return all(G.GREEN, 0.18); }],

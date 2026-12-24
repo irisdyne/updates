@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.75.3",
+    "version": "2.76.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.75.3.bota",
-      "size": 1687784
+      "file": "firmware-esp32dev-2.76.0.bota",
+      "size": 1687928
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.75.3.bota",
-      "size": 1707176
+      "file": "firmware-base_c3-2.76.0.bota",
+      "size": 1707336
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.76.0",
+      "watch": "0.43.5",
+      "items": [
+        "Light strip: the green grows brighter as the car comes closer; it is brightest just before amber.",
+        "Mounting advice changed: a little above the hood, aimed at the middle of the bumper."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.75.3",
       "watch": "0.43.5",
@@ -77,14 +86,6 @@
       "items": [
         "Settings: choose your home screen (Dashboard or Driver HUD, this unit or all units).",
         "Opening on the Driver HUD shows TAP TO ENABLE BEEPS."
-      ],
-      "guide": "updates"
-    },
-    {
-      "base": "2.71.11",
-      "watch": "0.43.4",
-      "items": [
-        "When the page opens and a unit needs a sign-in, one window offers to sign in to all."
       ],
       "guide": "updates"
     }
