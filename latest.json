@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.0",
+    "version": "2.80.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.0.bota",
-      "size": 1692456
+      "file": "firmware-esp32dev-2.80.1.bota",
+      "size": 1692488
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.0.bota",
-      "size": 1712536
+      "file": "firmware-base_c3-2.80.1.bota",
+      "size": 1712552
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.80.1",
+      "watch": "0.43.5",
+      "items": [
+        "Light strip: Smart Glow is now on unless you turned it off yourself, and it is softer in little light."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.80.0",
       "watch": "0.43.5",
@@ -71,15 +79,6 @@
       "items": [
         "The unit connects to the home Wi-Fi more reliably after power-up, and restarts itself if it cannot connect although the network is there.",
         "The sign-in window also appears when a unit that was off comes back."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.76.0",
-      "watch": "0.43.5",
-      "items": [
-        "Light strip: the green grows brighter as the car comes closer; it is brightest just before amber.",
-        "Mounting advice changed: a little above the hood, aimed at the middle of the bumper."
       ],
       "guide": "setup"
     }
