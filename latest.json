@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.79.1",
+    "version": "2.79.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.79.1.bota",
-      "size": 1691640
+      "file": "firmware-esp32dev-2.79.2.bota",
+      "size": 1691768
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.79.1.bota",
-      "size": 1711560
+      "file": "firmware-base_c3-2.79.2.bota",
+      "size": 1711848
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.79.2",
+      "watch": "0.43.5",
+      "items": [
+        "Test period: an update or a restart of the unit no longer erases the report numbers that were not sent yet."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.79.1",
       "watch": "0.43.5",
@@ -76,14 +84,6 @@
         "Guide: what to expect with a dark car in strong sunlight."
       ],
       "guide": "setup"
-    },
-    {
-      "base": "2.75.3",
-      "watch": "0.43.4",
-      "items": [
-        "Strong sunlight: fewer short wrong distances when a car comes back into range."
-      ],
-      "guide": "driving"
     }
   ]
 }
