@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.78.0",
+    "version": "2.79.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.78.0.bota",
-      "size": 1690728
+      "file": "firmware-esp32dev-2.79.0.bota",
+      "size": 1691624
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.78.0.bota",
-      "size": 1710472
+      "file": "firmware-base_c3-2.79.0.bota",
+      "size": 1711528
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.79.0",
+      "watch": "0.43.5",
+      "items": [
+        "Test period: the report to Irisdyne now also says how each parking and departure went (where the car stopped, duration, speed). No times of day."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.78.0",
       "watch": "0.43.5",
@@ -77,15 +85,6 @@
         "Mounting advice changed: put the unit low and level, facing the bumper."
       ],
       "guide": "setup"
-    },
-    {
-      "base": "2.75.0",
-      "watch": "0.43.4",
-      "items": [
-        "Settings > This unit: Reset settings to default.",
-        "Light strip: one green pulse instead of two when the unit is ready."
-      ],
-      "guide": "updates"
     }
   ]
 }
