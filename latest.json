@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.79.0",
+    "version": "2.79.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.79.0.bota",
-      "size": 1691624
+      "file": "firmware-esp32dev-2.79.1.bota",
+      "size": 1691640
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.79.0.bota",
-      "size": 1711528
+      "file": "firmware-base_c3-2.79.1.bota",
+      "size": 1711560
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1536392
   },
   "notes": [
+    {
+      "base": "2.79.1",
+      "watch": "0.43.5",
+      "items": [
+        "Test period: the report to Irisdyne no longer counts a parking when only the reading jumped and nothing moved."
+      ],
+      "guide": "setup"
+    },
     {
       "base": "2.79.0",
       "watch": "0.43.5",
@@ -76,15 +84,6 @@
         "Strong sunlight: fewer short wrong distances when a car comes back into range."
       ],
       "guide": "driving"
-    },
-    {
-      "base": "2.75.1",
-      "watch": "0.43.4",
-      "items": [
-        "Strong sunlight: the distance follows a moving car better.",
-        "Mounting advice changed: put the unit low and level, facing the bumper."
-      ],
-      "guide": "setup"
     }
   ]
 }
