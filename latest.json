@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.3",
+    "version": "2.80.4",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.3.bota",
-      "size": 1692488
+      "file": "firmware-esp32dev-2.80.4.bota",
+      "size": 1692616
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.3.bota",
-      "size": 1712552
+      "file": "firmware-base_c3-2.80.4.bota",
+      "size": 1712696
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.4",
+      "watch": "0.43.6",
+      "items": [
+        "Unit bar: every unit now shows the distance it sees, next to its name."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.3",
       "watch": "0.43.6",
@@ -70,14 +78,6 @@
       "watch": "0.43.5",
       "items": [
         "Test period: the report to Irisdyne now also says how each parking and departure went (where the car stopped, duration, speed). No times of day."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.78.0",
-      "watch": "0.43.5",
-      "items": [
-        "Test period: the unit now also sends Irisdyne short health numbers (restarts, Wi-Fi signal, light level, parkings at or past STOP) 4 times a day. No network names, addresses, passwords or parking times."
       ],
       "guide": "setup"
     }
