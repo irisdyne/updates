@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.5",
+    "version": "2.80.6",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.5.bota",
-      "size": 1693096
+      "file": "firmware-esp32dev-2.80.6.bota",
+      "size": 1693144
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.5.bota",
-      "size": 1713128
+      "file": "firmware-base_c3-2.80.6.bota",
+      "size": 1713176
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.6",
+      "watch": "0.43.6",
+      "items": [
+        "RUN analysis shows only the time of your speed unit: 0-100 km/h or 0-60 mph."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.5",
       "watch": "0.43.6",
@@ -70,14 +78,6 @@
       "watch": "0.43.5",
       "items": [
         "Test period: an update or a restart of the unit no longer erases the report numbers that were not sent yet."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.79.1",
-      "watch": "0.43.5",
-      "items": [
-        "Test period: the report to Irisdyne no longer counts a parking when only the reading jumped and nothing moved."
       ],
       "guide": "setup"
     }
