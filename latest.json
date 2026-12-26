@@ -1,13 +1,13 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.2",
+    "version": "2.80.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.2.bota",
+      "file": "firmware-esp32dev-2.80.3.bota",
       "size": 1692488
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.2.bota",
+      "file": "firmware-base_c3-2.80.3.bota",
       "size": 1712552
     }
   },
@@ -17,6 +17,14 @@
     "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.3",
+      "watch": "0.43.6",
+      "items": [
+        "The update button is now called Update now."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.2",
       "watch": "0.43.6",
@@ -72,14 +80,6 @@
         "Test period: the unit now also sends Irisdyne short health numbers (restarts, Wi-Fi signal, light level, parkings at or past STOP) 4 times a day. No network names, addresses, passwords or parking times."
       ],
       "guide": "setup"
-    },
-    {
-      "base": "2.77.0",
-      "watch": "0.43.5",
-      "items": [
-        "The unit bar shows each parking spot's colour live: green, amber or red while a car is there."
-      ],
-      "guide": "driving"
     }
   ]
 }
