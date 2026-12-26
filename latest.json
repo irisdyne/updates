@@ -1,22 +1,30 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.1",
+    "version": "2.80.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.1.bota",
+      "file": "firmware-esp32dev-2.80.2.bota",
       "size": 1692488
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.1.bota",
+      "file": "firmware-base_c3-2.80.2.bota",
       "size": 1712552
     }
   },
   "watch": {
-    "version": "0.43.5",
-    "file": "watch-0.43.5.wota",
-    "size": 1536392
+    "version": "0.43.6",
+    "file": "watch-0.43.6.wota",
+    "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.2",
+      "watch": "0.43.6",
+      "items": [
+        "Car display: the angles on the INCLINE screen stay true during a drive and follow the road faster."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.1",
       "watch": "0.43.5",
@@ -72,15 +80,6 @@
         "The unit bar shows each parking spot's colour live: green, amber or red while a car is there."
       ],
       "guide": "driving"
-    },
-    {
-      "base": "2.76.1",
-      "watch": "0.43.5",
-      "items": [
-        "The unit connects to the home Wi-Fi more reliably after power-up, and restarts itself if it cannot connect although the network is there.",
-        "The sign-in window also appears when a unit that was off comes back."
-      ],
-      "guide": "setup"
     }
   ]
 }
