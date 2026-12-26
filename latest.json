@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.81.0",
+    "version": "2.81.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.81.0.bota",
-      "size": 1615272
+      "file": "firmware-esp32dev-2.81.1.bota",
+      "size": 1615112
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.81.0.bota",
-      "size": 1634536
+      "file": "firmware-base_c3-2.81.1.bota",
+      "size": 1634152
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538360
   },
   "notes": [
+    {
+      "base": "2.81.1",
+      "watch": "0.43.7",
+      "items": [
+        "Internal cleanup only: no change in how the unit or the car display behaves."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.81.0",
       "watch": "0.43.7",
@@ -72,14 +80,6 @@
       "watch": "0.43.6",
       "items": [
         "RUN analysis shows only the time of your speed unit: 0-100 km/h or 0-60 mph."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.5",
-      "watch": "0.43.6",
-      "items": [
-        "Light strip: Smart Glow fades smoothly, and the Brightness slider now shows how bright the strip is."
       ],
       "guide": "use"
     }
