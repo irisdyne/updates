@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.6",
+    "version": "2.80.7",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.6.bota",
-      "size": 1693144
+      "file": "firmware-esp32dev-2.80.7.bota",
+      "size": 1693224
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.6.bota",
-      "size": 1713176
+      "file": "firmware-base_c3-2.80.7.bota",
+      "size": 1713320
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.7",
+      "watch": "0.43.6",
+      "items": [
+        "Unit bar: switching units no longer turns the unit you left orange for a few seconds.",
+        "Test period: the report counts a car only after it stayed for a minute, so someone passing by is not counted."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.6",
       "watch": "0.43.6",
@@ -70,14 +79,6 @@
       "watch": "0.43.5",
       "items": [
         "Light strip: new Smart Glow switch in Settings. The strip follows the light around it: brighter in strong light, softer in the dark."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.79.2",
-      "watch": "0.43.5",
-      "items": [
-        "Test period: an update or a restart of the unit no longer erases the report numbers that were not sent yet."
       ],
       "guide": "setup"
     }
