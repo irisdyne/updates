@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.4",
+    "version": "2.80.5",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.4.bota",
-      "size": 1692616
+      "file": "firmware-esp32dev-2.80.5.bota",
+      "size": 1693096
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.4.bota",
-      "size": 1712696
+      "file": "firmware-base_c3-2.80.5.bota",
+      "size": 1713128
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1537096
   },
   "notes": [
+    {
+      "base": "2.80.5",
+      "watch": "0.43.6",
+      "items": [
+        "Light strip: Smart Glow fades smoothly, and the Brightness slider now shows how bright the strip is."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.4",
       "watch": "0.43.6",
@@ -70,14 +78,6 @@
       "watch": "0.43.5",
       "items": [
         "Test period: the report to Irisdyne no longer counts a parking when only the reading jumped and nothing moved."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.79.0",
-      "watch": "0.43.5",
-      "items": [
-        "Test period: the report to Irisdyne now also says how each parking and departure went (where the car stopped, duration, speed). No times of day."
       ],
       "guide": "setup"
     }
