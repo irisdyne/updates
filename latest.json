@@ -1,22 +1,30 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.7",
+    "version": "2.80.8",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.7.bota",
+      "file": "firmware-esp32dev-2.80.8.bota",
       "size": 1693224
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.7.bota",
+      "file": "firmware-base_c3-2.80.8.bota",
       "size": 1713320
     }
   },
   "watch": {
-    "version": "0.43.6",
-    "file": "watch-0.43.6.wota",
-    "size": 1537096
+    "version": "0.43.7",
+    "file": "watch-0.43.7.wota",
+    "size": 1538360
   },
   "notes": [
+    {
+      "base": "2.80.8",
+      "watch": "0.43.7",
+      "items": [
+        "Car display: braking and pulling away no longer tilt the INCLINE and G-FORCE readings."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.7",
       "watch": "0.43.6",
@@ -71,14 +79,6 @@
       "watch": "0.43.5",
       "items": [
         "Light strip: Smart Glow is now on unless you turned it off yourself, and it is softer in little light."
-      ],
-      "guide": "setup"
-    },
-    {
-      "base": "2.80.0",
-      "watch": "0.43.5",
-      "items": [
-        "Light strip: new Smart Glow switch in Settings. The strip follows the light around it: brighter in strong light, softer in the dark."
       ],
       "guide": "setup"
     }
