@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.80.8",
+    "version": "2.81.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.80.8.bota",
-      "size": 1693224
+      "file": "firmware-esp32dev-2.81.0.bota",
+      "size": 1615272
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.80.8.bota",
-      "size": 1713320
+      "file": "firmware-base_c3-2.81.0.bota",
+      "size": 1634536
     }
   },
   "watch": {
@@ -17,6 +17,39 @@
     "size": 1538360
   },
   "notes": [
+    {
+      "base": "2.81.0",
+      "watch": "0.43.7",
+      "items": [
+        "Security: a device that signed out, or whose sign-in ended, stops receiving live data at once.",
+        "Internal cleanup: unused parts of the unit software were removed."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.80.11",
+      "watch": "0.43.7",
+      "items": [
+        "Internal cleanup: unused update code was removed. The unit never sends your Wi-Fi password to a car display."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.80.10",
+      "watch": "0.43.7",
+      "items": [
+        "Settings: the unit itself now refuses a STOP line that is not closer than the WARN line."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.80.9",
+      "watch": "0.43.7",
+      "items": [
+        "Fixes for a unit that runs for weeks without a restart: car display pairing stays closed, trip reports keep transferring and the light strip does not turn purple."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.80.8",
       "watch": "0.43.7",
@@ -49,38 +82,6 @@
         "Light strip: Smart Glow fades smoothly, and the Brightness slider now shows how bright the strip is."
       ],
       "guide": "use"
-    },
-    {
-      "base": "2.80.4",
-      "watch": "0.43.6",
-      "items": [
-        "Unit bar: every unit now shows the distance it sees, next to its name."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.3",
-      "watch": "0.43.6",
-      "items": [
-        "The update button is now called Update now."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.2",
-      "watch": "0.43.6",
-      "items": [
-        "Car display: the angles on the INCLINE screen stay true during a drive and follow the road faster."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.1",
-      "watch": "0.43.5",
-      "items": [
-        "Light strip: Smart Glow is now on unless you turned it off yourself, and it is softer in little light."
-      ],
-      "guide": "setup"
     }
   ]
 }
