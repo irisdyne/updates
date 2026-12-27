@@ -1,22 +1,46 @@
 {
   "format": 1,
   "base": {
-    "version": "2.81.1",
+    "version": "2.81.4",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.81.1.bota",
-      "size": 1615112
+      "file": "firmware-esp32dev-2.81.4.bota",
+      "size": 1615288
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.81.1.bota",
-      "size": 1634152
+      "file": "firmware-base_c3-2.81.4.bota",
+      "size": 1634328
     }
   },
   "watch": {
-    "version": "0.43.7",
-    "file": "watch-0.43.7.wota",
-    "size": 1538360
+    "version": "0.43.8",
+    "file": "watch-0.43.8.wota",
+    "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.81.4",
+      "watch": "0.43.8",
+      "items": [
+        "Car display: farther than Empty beyond it shows EMPTY and no distance."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.81.3",
+      "watch": "0.43.7",
+      "items": [
+        "An empty bay stays EMPTY also when the floor is seen only rarely."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.81.2",
+      "watch": "0.43.7",
+      "items": [
+        "Farther than Empty beyond, the screen shows EMPTY and no distance, so the floor no longer makes a number blink."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.81.1",
       "watch": "0.43.7",
@@ -55,31 +79,6 @@
       "watch": "0.43.7",
       "items": [
         "Fixes for a unit that runs for weeks without a restart: car display pairing stays closed, trip reports keep transferring and the light strip does not turn purple."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.8",
-      "watch": "0.43.7",
-      "items": [
-        "Car display: braking and pulling away no longer tilt the INCLINE and G-FORCE readings."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.7",
-      "watch": "0.43.6",
-      "items": [
-        "Unit bar: switching units no longer turns the unit you left orange for a few seconds.",
-        "Test period: the report counts a car only after it stayed for a minute, so someone passing by is not counted."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.6",
-      "watch": "0.43.6",
-      "items": [
-        "RUN analysis shows only the time of your speed unit: 0-100 km/h or 0-60 mph."
       ],
       "guide": "use"
     }
