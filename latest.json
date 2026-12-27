@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.81.4",
+    "version": "2.81.6",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.81.4.bota",
-      "size": 1615288
+      "file": "firmware-esp32dev-2.81.6.bota",
+      "size": 1615368
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.81.4.bota",
-      "size": 1634328
+      "file": "firmware-base_c3-2.81.6.bota",
+      "size": 1634440
     }
   },
   "watch": {
@@ -17,6 +17,22 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.81.6",
+      "watch": "0.43.8",
+      "items": [
+        "The unit report: walking past the sensor after parking no longer changes the parking numbers."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.81.5",
+      "watch": "0.43.8",
+      "items": [
+        "The distance history graph no longer draws readings farther than Empty beyond."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.81.4",
       "watch": "0.43.8",
@@ -63,22 +79,6 @@
       "watch": "0.43.7",
       "items": [
         "Internal cleanup: unused update code was removed. The unit never sends your Wi-Fi password to a car display."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.10",
-      "watch": "0.43.7",
-      "items": [
-        "Settings: the unit itself now refuses a STOP line that is not closer than the WARN line."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.9",
-      "watch": "0.43.7",
-      "items": [
-        "Fixes for a unit that runs for weeks without a restart: car display pairing stays closed, trip reports keep transferring and the light strip does not turn purple."
       ],
       "guide": "use"
     }
