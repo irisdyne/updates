@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.81.6",
+    "version": "2.82.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.81.6.bota",
-      "size": 1615368
+      "file": "firmware-esp32dev-2.82.0.bota",
+      "size": 1616024
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.81.6.bota",
-      "size": 1634440
+      "file": "firmware-base_c3-2.82.0.bota",
+      "size": 1635080
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.82.0",
+      "watch": "0.43.8",
+      "items": [
+        "Swipe left or right to move between the screens of the page."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.81.6",
       "watch": "0.43.8",
@@ -71,14 +79,6 @@
       "items": [
         "Security: a device that signed out, or whose sign-in ended, stops receiving live data at once.",
         "Internal cleanup: unused parts of the unit software were removed."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.80.11",
-      "watch": "0.43.7",
-      "items": [
-        "Internal cleanup: unused update code was removed. The unit never sends your Wi-Fi password to a car display."
       ],
       "guide": "use"
     }
