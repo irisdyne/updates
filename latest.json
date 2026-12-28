@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.82.0",
+    "version": "2.82.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.82.0.bota",
-      "size": 1616024
+      "file": "firmware-esp32dev-2.82.1.bota",
+      "size": 1616840
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.82.0.bota",
-      "size": 1635080
+      "file": "firmware-base_c3-2.82.1.bota",
+      "size": 1635896
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.82.1",
+      "watch": "0.43.8",
+      "items": [
+        "Swiping between screens is animated: the screen follows your finger."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.82.0",
       "watch": "0.43.8",
@@ -70,15 +78,6 @@
       "watch": "0.43.7",
       "items": [
         "Internal cleanup only: no change in how the unit or the car display behaves."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.0",
-      "watch": "0.43.7",
-      "items": [
-        "Security: a device that signed out, or whose sign-in ended, stops receiving live data at once.",
-        "Internal cleanup: unused parts of the unit software were removed."
       ],
       "guide": "use"
     }
