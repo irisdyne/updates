@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.83.1",
+    "version": "2.83.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.83.1.bota",
-      "size": 1617320
+      "file": "firmware-esp32dev-2.83.2.bota",
+      "size": 1617816
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.83.1.bota",
-      "size": 1636376
+      "file": "firmware-base_c3-2.83.2.bota",
+      "size": 1636888
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.83.2",
+      "watch": "0.43.8",
+      "items": [
+        "Trip reports: Check now says what it found - which unit, how many new reports and how many are still in the car display."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.83.1",
       "watch": "0.43.8",
@@ -70,14 +78,6 @@
       "watch": "0.43.8",
       "items": [
         "Car display: farther than Empty beyond it shows EMPTY and no distance."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.3",
-      "watch": "0.43.7",
-      "items": [
-        "An empty bay stays EMPTY also when the floor is seen only rarely."
       ],
       "guide": "use"
     }
