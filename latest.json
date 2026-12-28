@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.82.1",
+    "version": "2.83.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.82.1.bota",
-      "size": 1616840
+      "file": "firmware-esp32dev-2.83.0.bota",
+      "size": 1617256
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.82.1.bota",
-      "size": 1635896
+      "file": "firmware-base_c3-2.83.0.bota",
+      "size": 1636312
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.83.0",
+      "watch": "0.43.8",
+      "items": [
+        "Scroll the units bar and the unit it stops on is shown, with no tap."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.82.1",
       "watch": "0.43.8",
@@ -70,14 +78,6 @@
       "watch": "0.43.7",
       "items": [
         "Farther than Empty beyond, the screen shows EMPTY and no distance, so the floor no longer makes a number blink."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.1",
-      "watch": "0.43.7",
-      "items": [
-        "Internal cleanup only: no change in how the unit or the car display behaves."
       ],
       "guide": "use"
     }
