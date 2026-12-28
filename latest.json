@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.83.0",
+    "version": "2.83.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.83.0.bota",
-      "size": 1617256
+      "file": "firmware-esp32dev-2.83.1.bota",
+      "size": 1617320
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.83.0.bota",
-      "size": 1636312
+      "file": "firmware-base_c3-2.83.1.bota",
+      "size": 1636376
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1538456
   },
   "notes": [
+    {
+      "base": "2.83.1",
+      "watch": "0.43.8",
+      "items": [
+        "Units bar: two swipes in a row now select the unit it stops on."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.83.0",
       "watch": "0.43.8",
@@ -70,14 +78,6 @@
       "watch": "0.43.7",
       "items": [
         "An empty bay stays EMPTY also when the floor is seen only rarely."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.2",
-      "watch": "0.43.7",
-      "items": [
-        "Farther than Empty beyond, the screen shows EMPTY and no distance, so the floor no longer makes a number blink."
       ],
       "guide": "use"
     }
