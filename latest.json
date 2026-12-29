@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.85.0",
+    "version": "2.85.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.85.0.bota",
-      "size": 1663768
+      "file": "firmware-esp32dev-2.85.1.bota",
+      "size": 1664104
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.85.0.bota",
-      "size": 1683416
+      "file": "firmware-base_c3-2.85.1.bota",
+      "size": 1683752
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1539912
   },
   "notes": [
+    {
+      "base": "2.85.1",
+      "watch": "0.45.0",
+      "items": [
+        "Distance history: the graph clears after the car has left.",
+        "Enter on the keyboard now works like the Save button."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.85.0",
       "watch": "0.45.0",
@@ -73,14 +82,6 @@
       "watch": "0.43.8",
       "items": [
         "Swiping between screens is animated: the screen follows your finger."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.82.0",
-      "watch": "0.43.8",
-      "items": [
-        "Swipe left or right to move between the screens of the page."
       ],
       "guide": "use"
     }
