@@ -1,22 +1,32 @@
 {
   "format": 1,
   "base": {
-    "version": "2.83.3",
+    "version": "2.84.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.83.3.bota",
-      "size": 1617816
+      "file": "firmware-esp32dev-2.84.0.bota",
+      "size": 1663640
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.83.3.bota",
-      "size": 1636888
+      "file": "firmware-base_c3-2.84.0.bota",
+      "size": 1683240
     }
   },
   "watch": {
-    "version": "0.43.9",
-    "file": "watch-0.43.9.wota",
-    "size": 1538520
+    "version": "0.44.0",
+    "file": "watch-0.44.0.wota",
+    "size": 1539832
   },
   "notes": [
+    {
+      "base": "2.84.0",
+      "watch": "0.44.0",
+      "items": [
+        "Trip and RUN reports are kept on the unit until your phone or computer collects them.",
+        "Car display, driving screens: hold 2 seconds for logo only or a dark screen.",
+        "Car display: FLIP FRONT and PEAK RESET are now on the Brightness screen (swipe down)."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.83.3",
       "watch": "0.43.9",
@@ -70,14 +80,6 @@
       "watch": "0.43.8",
       "items": [
         "The unit report: walking past the sensor after parking no longer changes the parking numbers."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.5",
-      "watch": "0.43.8",
-      "items": [
-        "The distance history graph no longer draws readings farther than Empty beyond."
       ],
       "guide": "use"
     }

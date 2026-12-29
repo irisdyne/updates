@@ -109,6 +109,7 @@
     <section data-tab="driving" hidden>
       <h1>Driving screens</h1>
       <p>When the car display has been out of range of the unit for about 4 seconds (you drove away, or the unit has no power), it switches to these screens, from its motion sensor. They form a loop: swipe left or right.</p>
+      <div class="see"><strong>Do not want them?</strong> Hold a finger on a driving screen for 2 seconds: <strong>LOGO</strong> (only the logo), hold again: <strong>SCREEN OFF</strong> (dark), hold again: <strong>GAUGES</strong>. The car display remembers the last choice, also after the engine is off. Trips are still recorded, and at home the distance shows as always. On <strong>RUN</strong>, holding starts a run as before. Needs car display 0.44.0.</div>
       <div class="stage">
         <svg id="imuPad" class="pad" viewBox="0 0 240 240" width="200" role="img" aria-label="Driving screens">
           <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
@@ -253,15 +254,16 @@
       <p>At the top of <strong>Settings</strong>, <strong>View</strong> switches between <strong>Simple</strong> (the everyday settings) and <strong>Advanced</strong> (everything). It starts on Simple and is kept on that phone or computer only; settings on the unit do not change. Needs unit 2.73.0.</p>
       <p>Only in Advanced: the distance history and recording on the Dashboard; adding a car display by MAC address; offset, empty distance and calibration; LED count, max current, mode and drive strength; installing from a file; setup Wi-Fi details, access point and connection speed; NTP server.</p>
       <h2>Trip reports</h2>
-      <p>The car display records a trip from its motion sensor. Back home, parked, with its main screen on, it sends the report to the unit. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows. The line under it says which unit was checked and when, how many reports are new, and how many are still in the car display. Reports come from the unit chosen at the top of the page, so choose the one your car display belongs to.</p>
+      <p>The car display records a trip from its motion sensor. Back home, parked, with its main screen on, it sends its reports to the unit. The unit keeps them until a browser collects them, also without power. If the engine is switched off before all were sent, the rest are sent the next time the car is started at home. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows. The line under it says what was found. The page collects from every unit it knows and is signed in to. Needs unit 2.84.0.</p>
       <ul>
         <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps. The score starts at 100 and loses points for hard events (an event under 0.5 g counts half), bumps and jerky changes of speed.</li>
-        <li>Reports are kept in your browsers, not on the unit. A report first appears only in the browser that collected it; to have it on your other phones and computers too, use <strong>Sync devices</strong> (below). Download what you want to keep for good (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
+        <li>After a browser collects a report, the unit deletes its copy: the report is then kept in your browsers. It first appears only in the browser that collected it; to have it on your other phones and computers too, use <strong>Sync devices</strong> (below). Download what you want to keep for good (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
         <li><strong>Graphs:</strong> point with the mouse, or slide a finger sideways, to read the values at that moment. This works on the live distance chart, the trip graph and the RUN graph, also in the phone results.</li>
-        <li>The car display holds about an hour of driving; after that the oldest report is dropped.</li>
+        <li><strong>Room for reports:</strong> the car display holds about an hour of driving. When it is full, the oldest report is dropped. A report that was sent to the unit no longer takes room on the car display, so park at home with the car on for a few seconds after each drive.</li>
+        <li>The unit holds about 90 KB of reports (about 2 hours of driving). When it is full, new reports wait in the car display.</li>
       </ul>
       <h3>Sync your devices</h3>
-      <p><strong>Sync devices</strong> copies trip and RUN reports directly between your phone and computers at home. They do not pass through the internet and are not stored on the unit. Needs unit 2.70.0 (<strong>Cancel</strong>: 2.70.1).</p>
+      <p><strong>Sync devices</strong> copies trip and RUN reports directly between your phone and computers at home. They do not pass through the internet or the unit. Needs unit 2.70.0 (<strong>Cancel</strong>: 2.70.1).</p>
       <ol>
         <li>On every device, open the page of the <strong>same unit</strong>, sign in, and keep it open on the screen.</li>
         <li>On <strong>one</strong> device: <strong>Car Display &gt; Trip reports &gt; Sync devices</strong>.</li>
@@ -486,13 +488,13 @@
 
   // ---- Driving screens ----
   var imuTexts = [
-    'HORIZON: how the car leans, left or right, and up or down. If it leans the wrong way, hold 2 s to flip the front.',
+    'HORIZON: how the car leans, left or right, and up or down. If it leans the wrong way, swipe down and press FLIP FRONT.',
     'INCLINE: the angles drawn on a car seen from behind and from the side. They follow the road also while driving; braking and pulling away do not tilt them. MAX keeps the biggest so far.',
-    'G-FORCE: the ball moves as you feel it, when braking or turning. The amber triangles show the strongest each way. Hold 2 s to reset them.',
+    'G-FORCE: the ball moves as you feel it, when braking or turning. The amber triangles show the strongest each way. To reset them, swipe down and press PEAK RESET.',
     'DIAL: a needle for speeding up and braking. The amber triangles mark the strongest of the trip.',
     'ACCEL: speeding up and braking over the last minute.',
     'RUN: times an acceleration run. Hold 2 s to start. Swipe up or down through the result, tap for the graph. An estimate only.',
-    'TRIP: the strongest speeding up, braking and cornering of the trip, and the up and down level now. Hold 2 s to reset them.'
+    'TRIP: the strongest speeding up, braking and cornering of the trip, and the up and down level now. To reset them, swipe down and press PEAK RESET.'
   ];
   var imu = 0, ix = 0, iDown = false;
   function imuShow(n) {
