@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.85.2",
+    "version": "2.85.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.85.2.bota",
-      "size": 1664104
+      "file": "firmware-esp32dev-2.85.3.bota",
+      "size": 1664536
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.85.2.bota",
-      "size": 1683752
+      "file": "firmware-base_c3-2.85.3.bota",
+      "size": 1684184
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540360
   },
   "notes": [
+    {
+      "base": "2.85.3",
+      "watch": "0.45.2",
+      "items": [
+        "Long messages are shown in full on a phone; several were cut off (updates, reports, sync, unit name)."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.85.2",
       "watch": "0.45.2",
@@ -74,14 +82,6 @@
       "watch": "0.43.9",
       "items": [
         "Car display: the tilt stays steady after fast driving - braking and pulling away no longer tilt it."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.83.2",
-      "watch": "0.43.8",
-      "items": [
-        "Trip reports: Check now says what it found - which unit, how many new reports and how many are still in the car display."
       ],
       "guide": "use"
     }
