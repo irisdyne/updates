@@ -12,11 +12,19 @@
     }
   },
   "watch": {
-    "version": "0.45.0",
-    "file": "watch-0.45.0.wota",
-    "size": 1539912
+    "version": "0.45.1",
+    "file": "watch-0.45.1.wota",
+    "size": 1540072
   },
   "notes": [
+    {
+      "base": "2.85.2",
+      "watch": "0.45.1",
+      "items": [
+        "Car display: SAVE STOP? is asked already when you park more than 2 in (5 cm) from the saved stop."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.85.2",
       "watch": "0.45.0",
@@ -74,14 +82,6 @@
       "watch": "0.43.8",
       "items": [
         "Units bar: two swipes in a row now select the unit it stops on."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.83.0",
-      "watch": "0.43.8",
-      "items": [
-        "Scroll the units bar and the unit it stops on is shown, with no tap."
       ],
       "guide": "use"
     }
