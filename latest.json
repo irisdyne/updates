@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.85.3",
+    "version": "2.86.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.85.3.bota",
-      "size": 1664536
+      "file": "firmware-esp32dev-2.86.0.bota",
+      "size": 1665128
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.85.3.bota",
-      "size": 1684184
+      "file": "firmware-base_c3-2.86.0.bota",
+      "size": 1684792
     }
   },
   "watch": {
-    "version": "0.45.2",
-    "file": "watch-0.45.2.wota",
-    "size": 1540360
+    "version": "0.45.3",
+    "file": "watch-0.45.3.wota",
+    "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.86.0",
+      "watch": "0.45.3",
+      "items": [
+        "Car display: INCLINE corrects a smaller tilt error while you drive, so it drifts less.",
+        "Trip reports: each report names its car, and the list is in the order of the drives."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.85.3",
       "watch": "0.45.2",
@@ -74,14 +83,6 @@
         "Trip and RUN reports are kept on the unit until your phone or computer collects them.",
         "Car display, driving screens: hold 2 seconds for logo only or a dark screen.",
         "Car display: FLIP FRONT and PEAK RESET are now on the Brightness screen (swipe down)."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.83.3",
-      "watch": "0.43.9",
-      "items": [
-        "Car display: the tilt stays steady after fast driving - braking and pulling away no longer tilt it."
       ],
       "guide": "use"
     }
