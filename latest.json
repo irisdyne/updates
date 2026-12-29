@@ -1,22 +1,31 @@
 {
   "format": 1,
   "base": {
-    "version": "2.84.0",
+    "version": "2.85.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.84.0.bota",
-      "size": 1663640
+      "file": "firmware-esp32dev-2.85.0.bota",
+      "size": 1663768
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.84.0.bota",
-      "size": 1683240
+      "file": "firmware-base_c3-2.85.0.bota",
+      "size": 1683416
     }
   },
   "watch": {
-    "version": "0.44.0",
-    "file": "watch-0.44.0.wota",
-    "size": 1539832
+    "version": "0.45.0",
+    "file": "watch-0.45.0.wota",
+    "size": 1539912
   },
   "notes": [
+    {
+      "base": "2.85.0",
+      "watch": "0.45.0",
+      "items": [
+        "Trip reports are sent as soon as the car is back in range - no need to wait after parking. Driving on starts a new trip.",
+        "Car display: the logo driving screen is dim, so it does not dazzle at night."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.84.0",
       "watch": "0.44.0",
@@ -72,14 +81,6 @@
       "watch": "0.43.8",
       "items": [
         "Swipe left or right to move between the screens of the page."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.81.6",
-      "watch": "0.43.8",
-      "items": [
-        "The unit report: walking past the sensor after parking no longer changes the parking numbers."
       ],
       "guide": "use"
     }
