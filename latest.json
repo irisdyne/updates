@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.87.1",
+    "version": "2.87.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.87.1.bota",
-      "size": 1665544
+      "file": "firmware-esp32dev-2.87.2.bota",
+      "size": 1665576
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.87.1.bota",
-      "size": 1685208
+      "file": "firmware-base_c3-2.87.2.bota",
+      "size": 1685240
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.87.2",
+      "watch": "0.45.3",
+      "items": [
+        "Times since something happened are shown in seconds, minutes or hours, and after a day as LONG TIME AGO."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.87.1",
       "watch": "0.45.3",
@@ -71,15 +79,6 @@
       "watch": "0.45.0",
       "items": [
         "Distance history: the WARN and STOP lines show also when the bay is empty."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.85.1",
-      "watch": "0.45.0",
-      "items": [
-        "Distance history: the graph clears after the car has left.",
-        "Enter on the keyboard now works like the Save button."
       ],
       "guide": "use"
     }
