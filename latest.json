@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.87.3",
+    "version": "2.88.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.87.3.bota",
-      "size": 1665720
+      "file": "firmware-esp32dev-2.88.1.bota",
+      "size": 1666440
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.87.3.bota",
-      "size": 1685384
+      "file": "firmware-base_c3-2.88.1.bota",
+      "size": 1686104
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.88.1",
+      "watch": "0.45.3",
+      "items": [
+        "One sign-in screen for all your units: one press signs in to every ticked unit."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.87.3",
       "watch": "0.45.3",
@@ -71,14 +79,6 @@
       "watch": "0.45.2",
       "items": [
         "Car display: a short stop on the way in no longer cancels SAVE STOP? for your final spot."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.85.2",
-      "watch": "0.45.1",
-      "items": [
-        "Car display: SAVE STOP? is asked already when you park more than 2 in (5 cm) from the saved stop."
       ],
       "guide": "use"
     }
