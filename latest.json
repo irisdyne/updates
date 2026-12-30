@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.87.0",
+    "version": "2.87.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.87.0.bota",
-      "size": 1665496
+      "file": "firmware-esp32dev-2.87.1.bota",
+      "size": 1665544
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.87.0.bota",
-      "size": 1685144
+      "file": "firmware-base_c3-2.87.1.bota",
+      "size": 1685208
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.87.1",
+      "watch": "0.45.3",
+      "items": [
+        "Settings: Update now sits next to Check now; the Name and Position fields are level again."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.87.0",
       "watch": "0.45.3",
@@ -72,15 +80,6 @@
       "items": [
         "Distance history: the graph clears after the car has left.",
         "Enter on the keyboard now works like the Save button."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.85.0",
-      "watch": "0.45.0",
-      "items": [
-        "Trip reports are sent as soon as the car is back in range - no need to wait after parking. Driving on starts a new trip.",
-        "Car display: the logo driving screen is dim, so it does not dazzle at night."
       ],
       "guide": "use"
     }
