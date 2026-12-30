@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.87.2",
+    "version": "2.87.3",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.87.2.bota",
-      "size": 1665576
+      "file": "firmware-esp32dev-2.87.3.bota",
+      "size": 1665720
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.87.2.bota",
-      "size": 1685240
+      "file": "firmware-base_c3-2.87.3.bota",
+      "size": 1685384
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.87.3",
+      "watch": "0.45.3",
+      "items": [
+        "After an update you sign in once, then one press signs in to all your units."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.87.2",
       "watch": "0.45.3",
@@ -71,14 +79,6 @@
       "watch": "0.45.1",
       "items": [
         "Car display: SAVE STOP? is asked already when you park more than 2 in (5 cm) from the saved stop."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.85.2",
-      "watch": "0.45.0",
-      "items": [
-        "Distance history: the WARN and STOP lines show also when the bay is empty."
       ],
       "guide": "use"
     }
