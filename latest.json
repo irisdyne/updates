@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.86.0",
+    "version": "2.87.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.86.0.bota",
-      "size": 1665128
+      "file": "firmware-esp32dev-2.87.0.bota",
+      "size": 1665496
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.86.0.bota",
-      "size": 1684792
+      "file": "firmware-base_c3-2.87.0.bota",
+      "size": 1685144
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1540648
   },
   "notes": [
+    {
+      "base": "2.87.0",
+      "watch": "0.45.3",
+      "items": [
+        "Each unit shows the trip and RUN reports of its own car display. All cars shows everything."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.86.0",
       "watch": "0.45.3",
@@ -73,16 +81,6 @@
       "items": [
         "Trip reports are sent as soon as the car is back in range - no need to wait after parking. Driving on starts a new trip.",
         "Car display: the logo driving screen is dim, so it does not dazzle at night."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.84.0",
-      "watch": "0.44.0",
-      "items": [
-        "Trip and RUN reports are kept on the unit until your phone or computer collects them.",
-        "Car display, driving screens: hold 2 seconds for logo only or a dark screen.",
-        "Car display: FLIP FRONT and PEAK RESET are now on the Brightness screen (swipe down)."
       ],
       "guide": "use"
     }
