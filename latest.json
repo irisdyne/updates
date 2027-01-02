@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.90.1",
+    "version": "2.90.2",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.90.1.bota",
-      "size": 1664296
+      "file": "firmware-esp32dev-2.90.2.bota",
+      "size": 1664184
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.90.1.bota",
-      "size": 1683624
+      "file": "firmware-base_c3-2.90.2.bota",
+      "size": 1683512
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.90.2",
+      "watch": "0.45.6",
+      "items": [
+        "After starting, the light strip goes straight to the distance colors; the green pulse is gone.",
+        "On phones the connection status in the header is no longer cut off."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.90.1",
       "watch": "0.45.6",
@@ -71,14 +80,6 @@
       "watch": "0.45.3",
       "items": [
         "One sign-in screen for all your units: one press signs in to every ticked unit."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.87.3",
-      "watch": "0.45.3",
-      "items": [
-        "After an update you sign in once, then one press signs in to all your units."
       ],
       "guide": "use"
     }
