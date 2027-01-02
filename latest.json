@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.90.2",
+    "version": "2.90.5",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.90.2.bota",
-      "size": 1664184
+      "file": "firmware-esp32dev-2.90.5.bota",
+      "size": 1663240
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.90.2.bota",
-      "size": 1683512
+      "file": "firmware-base_c3-2.90.5.bota",
+      "size": 1682552
     }
   },
   "watch": {
@@ -17,6 +17,30 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.90.5",
+      "watch": "0.45.6",
+      "items": [
+        "The live status bar under the header is gone, so all screens look the same."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.90.4",
+      "watch": "0.45.6",
+      "items": [
+        "Phone: the Driver HUD now has the same header as the other screens."
+      ],
+      "guide": "use"
+    },
+    {
+      "base": "2.90.3",
+      "watch": "0.45.6",
+      "items": [
+        "Phone: a Full screen button in the header hides the browser bars. Not on iPhone: use Share, Add to Home Screen there."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.90.2",
       "watch": "0.45.6",
@@ -56,30 +80,6 @@
       "watch": "0.45.6",
       "items": [
         "Car display: INCLINE follows the road much better while driving; pulling away and braking disturb it less."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.89.0",
-      "watch": "0.45.4",
-      "items": [
-        "Car display: the logo screen is a little brighter."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.89.0",
-      "watch": "0.45.3",
-      "items": [
-        "While units restart, the page waits and then shows one sign-in screen for all of them."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.88.1",
-      "watch": "0.45.3",
-      "items": [
-        "One sign-in screen for all your units: one press signs in to every ticked unit."
       ],
       "guide": "use"
     }
