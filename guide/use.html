@@ -56,7 +56,7 @@
       <h1>Light signals</h1>
       <p>Tap a signal to see it. The light strip is on from the start; to turn it off: Settings &gt; LED strip.</p>
       <h2>Smart Glow</h2>
-      <p><strong>Smart Glow</strong> is on from the start: the strip sets its own brightness to match the light around it, brighter in strong light and softer in the dark. The <strong>Brightness</strong> slider moves by itself and shows how bright the strip is now. To choose the brightness yourself, turn it off in <strong>Settings &gt; LED strip</strong> and use the <strong>Brightness</strong> slider. When nothing moves, the strip still dims as before.</p>
+      <p><strong>Smart Glow</strong> is on from the start: the strip sets its own brightness to match the light around it, brighter in strong light and softer in the dark. The <strong>Brightness</strong> slider moves by itself and shows how bright the strip is now. To choose the brightness yourself, turn it off in <strong>Settings &gt; LED strip</strong> and use the <strong>Brightness</strong> slider. After 5 minutes with nothing moving, the strip dims.</p>
       <p class="note">The sensor measures the light coming from the place it looks at, such as the car or the wall. Sun that falls only on the strip does not change the brightness.</p>
       <div id="lightBox"></div>
     </section>
@@ -109,7 +109,7 @@
     <section data-tab="driving" hidden>
       <h1>Driving screens</h1>
       <p>When the car display has been out of range of the unit for about 4 seconds (you drove away, or the unit has no power), it switches to these screens, from its motion sensor. They form a loop: swipe left or right.</p>
-      <div class="see"><strong>Do not want them?</strong> Hold a finger on a driving screen for 2 seconds: <strong>LOGO</strong> (only the logo, dim, so it does not dazzle at night), hold again: <strong>SCREEN OFF</strong> (dark), hold again: <strong>GAUGES</strong>. The car display remembers the last choice, also after the engine is off. Trips are still recorded, and at home the distance shows as always. On <strong>RUN</strong>, holding starts a run as before. Needs car display 0.44.0.</div>
+      <div class="see"><strong>Do not want them?</strong> Hold a finger on a driving screen for 2 seconds: <strong>LOGO</strong> (only the logo, dim, so it does not dazzle at night), hold again: <strong>SCREEN OFF</strong> (dark), hold again: <strong>GAUGES</strong>. The car display remembers the last choice, also after the engine is off. Trips are still recorded, and at home the distance shows as always. On <strong>RUN</strong>, holding starts a run as before.</div>
       <div class="stage">
         <svg id="imuPad" class="pad" viewBox="0 0 240 240" width="200" role="img" aria-label="Driving screens">
           <circle cx="120" cy="120" r="118" fill="#000" stroke="#2a3344" stroke-width="2"/>
@@ -234,40 +234,41 @@
       <div class="see"><strong>Choose your screens:</strong> in the page open <strong>Car Display</strong> and press <strong>Screens</strong> next to your car display. Turn screens off or change their order.</div>
       <p class="note">Glance only: never operate or read the screens while it takes your eyes off the road. RUN is a rough estimate and is for closed roads only.</p>
       <h2>Save your stop from the car display</h2>
-      <p>Drive in and stop where you want to stop. After a few seconds the car display asks <strong>SAVE STOP?</strong> for 10 seconds. <strong>Hold a finger on the screen</strong> until the ring is full to save it; a tap closes the question. After <strong>STOP SAVED</strong> you can tap within 8 seconds to take it back (<strong>UNDONE</strong>).</p>
+      <p>Drive in and stop where you want to stop. After about 4 seconds of standing still the car display asks <strong>SAVE STOP?</strong> for 10 seconds. <strong>Hold a finger on the screen</strong> until the ring is full to save it; a tap closes the question. After <strong>STOP SAVED</strong> you can tap within 8 seconds to take it back (<strong>UNDONE</strong>).</p>
       <ul>
-        <li>It asks only when you stop more than 2 in (5 cm) away from the saved stop, and not far beyond the warning distance.</li>
-        <li>A short stop on the way in does not count: move to your final spot and it asks there.</li>
-        <li>It asks once per parking: again only after the car has moved more than 1 ft (30 cm) farther away.</li>
+        <li>It asks only after the car came closer (about 4 in (10 cm) per second or faster), when you stop more than 2 in (5 cm) away from the saved stop and not far beyond the warning distance.</li>
+        <li>It can ask on the way in, if you stand there long enough. Drive on and the question closes; it asks again where you stop next.</li>
+        <li>If the question runs out after its 10 seconds, or you tap it away, it does not ask again until the car has moved more than 1 ft (30 cm) farther away.</li>
         <li><strong>NOT SAVED</strong> means nothing changed, for example because the car moved. Use <strong>SET STOP HERE</strong> in the page.</li>
-        <li><strong>Once, for a car display you already have:</strong> with it near the unit, open <strong>Car Display</strong> in the page and press <strong>Open 60 s Pairing Window</strong>. It shows <strong>STOP READY</strong>. A newly paired car display gets this by itself. Needs unit 2.69.0 and car display 0.43.2.</li>
+        <li><strong>It never asks?</strong> Once, with the car display near the unit, open <strong>Car Display</strong> in the page and press <strong>Open 60 s Pairing Window</strong>. The car display shows <strong>STOP READY</strong>. A newly paired one gets this by itself.</li>
       </ul>
       <h2>When the bay is empty</h2>
       <p>A reading farther than <strong>Empty beyond</strong> (<strong>Settings</strong>, <strong>View</strong> set to <strong>Advanced</strong>) is not a car: the page and the car display show <strong>EMPTY</strong> and no distance, and the distance history leaves it out. Set it a little short of the floor or wall the sensor sees, and farther than where you want the number to appear.</p>
       <h2>Swipe between screens</h2>
-      <p>On a phone, swipe left or right to move between <strong>Dashboard</strong>, <strong>Driver HUD</strong>, <strong>Car Display</strong> and <strong>Settings</strong>. The screen follows your finger; let go early and it springs back. It stops at the first and the last one. A drag on the units bar, a graph or a slider does its own job and does not change the screen. Needs unit 2.82.0.</p>
+      <p>On a phone, swipe left or right to move between <strong>Dashboard</strong>, <strong>Driver HUD</strong>, <strong>Car Display</strong> and <strong>Settings</strong>. The screen follows your finger; let go early and it springs back. It stops at the first and the last one. A drag on the units bar, a graph or a slider does its own job and does not change the screen.</p>
       <h2>Switch units by scrolling</h2>
-      <p>With more than one unit, scroll the units bar at the top (or press its arrows): the unit it stops on is shown, with no tap. A tap on a unit works as before. <strong>All units</strong> is chosen with a tap. Needs unit 2.83.0.</p>
+      <p>With more than one unit, scroll the units bar at the top (or press its arrows): the unit it stops on is shown, with no tap. A tap on a unit works as before. <strong>All units</strong> is chosen with a tap.</p>
       <h2>Choose your home screen</h2>
-      <p>In the page open <strong>Settings &gt; Home screen</strong>. <strong>Open on</strong> picks <strong>Dashboard</strong> or <strong>Driver HUD</strong>. With more than one unit, <strong>Show</strong> picks <strong>This unit</strong> or <strong>All units</strong>. The choice is kept on that phone or computer only. Needs unit 2.72.0.</p>
+      <p>In the page open <strong>Settings &gt; Home screen</strong>. <strong>Open on</strong> picks <strong>Dashboard</strong> or <strong>Driver HUD</strong>. With more than one unit, <strong>Show</strong> picks <strong>This unit</strong> or <strong>All units</strong>. The choice is kept on that phone or computer only.</p>
       <p class="note">A browser plays no sound before a tap: when the page opens on the Driver HUD, press <strong>TAP TO ENABLE BEEPS</strong>. Beeps work with <strong>This unit</strong> only.</p>
       <h2>Simple and Advanced</h2>
-      <p>At the top of <strong>Settings</strong>, <strong>View</strong> switches between <strong>Simple</strong> (the everyday settings) and <strong>Advanced</strong> (everything). It starts on Simple and is kept on that phone or computer only; settings on the unit do not change. Needs unit 2.73.0.</p>
+      <p>At the top of <strong>Settings</strong>, <strong>View</strong> switches between <strong>Simple</strong> (the everyday settings) and <strong>Advanced</strong> (everything). It starts on Simple and is kept on that phone or computer only; settings on the unit do not change.</p>
       <p>Only in Advanced: the distance history and recording on the Dashboard; adding a car display by MAC address; offset, empty distance and calibration; LED count, max current, mode and drive strength; installing from a file; setup Wi-Fi details, access point and connection speed; NTP server.</p>
       <p>On a computer, <strong>Enter</strong> on the keyboard does what <strong>Save</strong> does.</p>
-      <h2>Trip reports</h2>
-      <p>The car display records a trip from its motion sensor. As soon as it is back in range of the unit, the trip ends and it sends the report, also while you are still parking. Driving on starts a new trip. The unit keeps the reports until a browser collects them, also without power. If the engine is switched off before all were sent, the rest are sent the next time the car is started at home. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows. The line under it says what was found. The page collects from every unit it knows and is signed in to. Needs unit 2.85.0 and car display 0.45.0.</p>
+      <details><summary>Trip reports</summary>
+      <p>The car display records a trip from its motion sensor. As soon as it is back in range of the unit, the trip ends and it sends the report, also while you are still parking. Driving on starts a new trip. The unit keeps the reports until a browser collects them, also without power. If the engine is switched off before all were sent, the rest are sent the next time the car is started at home. Open the page: <strong>Car Display &gt; Trip reports</strong>. Press <strong>Check now</strong> if nothing shows. The line under it says what was found. The page collects from every unit it knows and is signed in to.</p>
       <ul>
         <li>Each unit shows the trip and RUN reports of its own car display; they are still collected from all your units. <strong>All cars</strong> shows everything, including reports whose display this browser does not know.</li>
         <li>The list is in the order of the drives, newest first. <strong>Car</strong> is the unit the car display is paired with (<strong>--</strong> until this browser has seen that display).</li>
-        <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps. The score starts at 100 and loses points for hard events (an event under 0.5 g counts half), bumps and jerky changes of speed.</li>
+        <li><strong>Analyse</strong> shows a smoothness score, hard braking, cornering and bumps. The score starts at 100 and loses points for hard events (an event under 0.5 g counts half), bumps and jerky changes of speed. A very short drive shows <strong>--</strong> instead of a score: there is too little to judge.</li>
         <li>After a browser collects a report, the unit deletes its copy: the report is then kept in your browsers. It first appears only in the browser that collected it; to have it on your other phones and computers too, use <strong>Sync devices</strong> (below). Download what you want to keep for good (JSON, CSV or Markdown). Downloaded files use the units you chose on the page.</li>
         <li><strong>Graphs:</strong> point with the mouse, or slide a finger sideways, to read the values at that moment. This works on the live distance chart, the trip graph and the RUN graph, also in the phone results.</li>
         <li><strong>Room for reports:</strong> the car display holds about an hour of driving. When it is full, the oldest report is dropped. A report that was sent to the unit no longer takes room on the car display, so park at home with the car on for a moment after each drive.</li>
-        <li>The unit holds about 90 KB of reports (about 2 hours of driving). When it is full, new reports wait in the car display.</li>
+        <li>The unit holds up to 24 reports, or about 90 KB (about 2 hours of driving), whichever comes first. When it is full, new reports wait in the car display.</li>
       </ul>
-      <h3>Sync your devices</h3>
-      <p><strong>Sync devices</strong> copies trip and RUN reports directly between your phone and computers at home. They do not pass through the internet or the unit. Needs unit 2.70.0 (<strong>Cancel</strong>: 2.70.1).</p>
+      </details>
+      <details><summary>Sync reports between your devices</summary>
+      <p><strong>Sync devices</strong> copies trip and RUN reports directly between your phone and computers at home. They do not pass through the internet or the unit.</p>
       <ol>
         <li>On every device, open the page of the <strong>same unit</strong>, sign in, and keep it open on the screen.</li>
         <li>On <strong>one</strong> device: <strong>Car Display &gt; Trip reports &gt; Sync devices</strong>.</li>
@@ -278,13 +279,13 @@
         <li>All devices that joined end up with the same reports: the first device and up to 3 others at a time. A device that pressed too late, or more devices? Press <strong>Sync devices</strong> again.</li>
         <li><strong>Deleting syncs too:</strong> a report you delete on one device is deleted on the others at the next sync. Download first what you want to keep.</li>
         <li>A device that was closed or asleep catches up the next time it joins a sync, new reports and deletions alike.</li>
-        <li>A report you deleted before version 2.70.0 can come back from a device that still has it. Delete it once more.</li>
         <li>Press <strong>Sync</strong> only for a sync you started yourself.</li>
         <li><strong>Changed your mind?</strong> <strong>Cancel</strong> stops the sync, on the first device or on one that joined. Reports that already arrived stay.</li>
         <li><strong>Could not reach the other device?</strong> Check that both are on your home Wi-Fi (not a guest network, not mobile data), keep both pages on the screen and try again.</li>
       </ul>
-      <h2>RUN: time an acceleration</h2>
-      <p>RUN estimates your top speed, your 0-100 km/h or 0-60 mph time and the slope of the road, from the motion sensor alone. Speeds are in km/h when the unit is set to cm and in mph otherwise; to choose yourself, set <strong>Speed</strong> on the page under <strong>Car Display &gt; RUN reports</strong> (Auto, km/h or mph). The car display takes it over when it is linked to the unit (car display 0.40.0 or newer). Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
+      </details>
+      <details><summary>RUN: time an acceleration</summary>
+      <p>RUN estimates your top speed, your 0-100 km/h or 0-60 mph time and the slope of the road, from the motion sensor alone. Speeds are in km/h when the unit is set to cm and in mph otherwise; to choose yourself, set <strong>Speed</strong> on the page under <strong>Car Display &gt; RUN reports</strong> (Auto, km/h or mph). The car display takes it over when it is linked to the unit. Keep the car display fixed in place: if it moves, the numbers are wrong.</p>
       <ol>
         <li>Stop the car and open <strong>RUN</strong>. Hold 2 seconds to arm it.</li>
         <li>Lift your finger and keep the car still until it says <strong>GO WHEN READY</strong>.</li>
@@ -293,7 +294,7 @@
         <li>Then slow down to a full stop and stand still for a moment. The result is corrected and marked <strong>CORRECTED</strong>. This has to happen within 3 minutes of the start.</li>
       </ol>
       <p>Hold 2 seconds at any time to cancel.</p>
-      <details><summary>Reading the result</summary>
+      <h3>Reading the result</h3>
         <p>Swipe <strong>up or down</strong> to move through the numbers:</p>
         <ol>
           <li>Top speed and the 0-60 mph time. <strong>--</strong> means that speed was not reached.</li>
@@ -305,9 +306,8 @@
         </ol>
         <p><strong>Tap</strong> for the graph of speed, acceleration and slope over time. Tap a name above the graph to hide or show that line; tap anywhere else to go back.</p>
         <p>The car display keeps your last 5 runs. When it is full, a new run replaces the oldest one that has not been delivered yet.</p>
-        <p><strong>Runs go to the unit by themselves.</strong> Back home, parked, with the main screen on, the car display sends each finished run to the unit, the same way it sends trip reports. Open <strong>Car Display &gt; RUN reports</strong> (below Trip reports). Each run shows the top speed, the 0-100 km/h (or 0-60 mph) time and the peak acceleration, in the speed unit you chose, and so do the downloaded files. Press <strong>Analyse</strong> for all its numbers and the same graph as on the phone: speed, acceleration and slope, each with a box to show or hide it and with its own scale in its colour. The arrow button downloads it (<strong>CSV</strong>, <strong>JSON</strong> or both), the bin deletes it from this browser, and the boxes on the left let you download or delete several at once. A run that you started as a test (RUN SIM) is never sent. The car display deletes a run only after the page confirms that it has stored it. Runs are kept only in that browser: download what you want to keep. <strong>SEND TO PHONE</strong> still works for a run that has not been delivered yet.</p>
-      </details>
-      <details><summary>Messages on the RUN screen</summary>
+        <p><strong>Runs go to the unit by themselves.</strong> Back home, parked, with the main screen on, the car display sends each finished run to the unit, the same way it sends trip reports. Open <strong>Car Display &gt; RUN reports</strong> (below Trip reports). Each run shows the top speed, the 0-100 km/h (or 0-60 mph) time and the peak acceleration, in the speed unit you chose, and so do the downloaded files. Press <strong>Analyse</strong> for all its numbers and the same graph as on the phone: speed, acceleration and slope, each with a box to show or hide it and with its own scale in its colour. The arrow button downloads it (<strong>CSV</strong>, <strong>JSON</strong> or both), the bin deletes it from this browser, and the boxes on the left let you download or delete several at once. The car display deletes a run only after the page confirms that it has stored it. Runs are kept only in that browser: download what you want to keep. <strong>SEND TO PHONE</strong> still works for a run that has not been delivered yet.</p>
+      <h3>Messages on the RUN screen</h3>
         <ul>
           <li><strong>NO RUN YET</strong>: nothing was recorded. Stop the car and hold 2 seconds.</li>
           <li><strong>STAND STILL</strong>: the car moved while it was getting ready. Stop and hold 2 seconds again.</li>
@@ -315,15 +315,14 @@
           <li><strong>DRIFT REJECTED</strong>: the stop did not give a believable correction, so the result stays RAW.</li>
           <li><strong>DIR EST</strong>: the car display had not learned which way is forward and took it from your start.</li>
         </ul>
-      </details>
-      <h2>RUN results on your phone</h2>
+      <h3>RUN results on your phone</h3>
       <ol>
         <li>Stop the car. Open <strong>RUN</strong> with a result on the screen.</li>
         <li>Swipe up until <strong>SEND TO PHONE</strong>, then hold 2 seconds.</li>
         <li>The car display opens its own Wi-Fi for 5 minutes. Scan the first code to join, swipe left and scan the second one. Tap a code to make it large. If a code does not scan, swipe left again for the network name, password and address.</li>
         <li>Press <strong>Save image</strong> or <strong>Download CSV</strong>. Slide a finger across the graph to read the values. Hold 2 seconds on the car display to close.</li>
       </ol>
-      <p class="note">Tried on Android phones; not yet on an iPhone.</p>
+      </details>
     </section>
 
     <section data-tab="units" hidden>
@@ -338,7 +337,7 @@
       <p>The sign-in screen also lists your other units with their ID. Leave ticked the units you want, and one press signs in to all of them, for example after an update, when every unit asks to sign in again. While the units are restarting the page opens no window; the one sign-in screen appears when they are back.</p>
       <p>On a new phone or browser, after you sign in, a window lists your other units. Nothing is ticked there for a unit this device never signed in to, on purpose: the password goes only to units you choose. Tap <strong>Tick all</strong> to choose them all at once, then <strong>Sign in</strong>.</p>
       <p>Units on the same Wi-Fi appear in the bar by themselves. When a new one appears, or one comes back after being off, a window offers to sign in to it. While a car is at a unit, its button in the bar turns green, amber or red like the light strip; in amber the line along its bottom fills as the car comes closer to the stop point.</p>
-      <p><strong>Removing a unit:</strong> only a unit that is off can be removed (<strong>Settings &gt; Base units &gt; Remove</strong>). It is removed on all your devices, and comes back by itself when you switch it on again. Needs unit 2.74.0.</p>
+      <p><strong>Removing a unit:</strong> only a unit that is off can be removed (<strong>Settings &gt; Base units &gt; Remove</strong>). It is removed on all your devices, and comes back by itself when you switch it on again.</p>
       <p class="note">A car display works with the one unit it is paired to.</p>
     </section>
 
@@ -368,6 +367,8 @@
       <details><summary>The car display shows NO LINK</summary><p>Make sure the unit is powered, Car Display Link is ON (Car Display page) and the car display is within range.</p></details>
       <details><summary>The unit restarts by itself while it is not on the Wi-Fi</summary><p>If a unit can see your home Wi-Fi but cannot join it, it restarts after 3 minutes, then after 10 and after 30 minutes, and then stays on. It does not do this while something moves in front of it.</p></details>
       <details><summary>The setup network does not appear</summary><p>Wait a minute after power-up. It normally appears only when the unit is not connected to a home Wi-Fi.</p></details>
+      <details><summary>A new router, or a new Wi-Fi password</summary><p>A new router with the same network name and password needs nothing. Otherwise: wait until the unit has lost the old network for about 30 seconds, join its setup Wi-Fi <code>Base-Unit-Setup-XXXX</code> (password <code>irisdyne1</code>, or your own if you set one), open <code>http://192.168.4.2</code>, sign in, then under <strong>Settings &gt; Home Wi-Fi</strong> choose the network, type its password and press <strong>Save</strong>. If the setup network disappears for a moment, the unit is restarting: join it again.</p></details>
+      <details><summary>Change the admin password</summary><p>Signed in, open <strong>Settings &gt; Sign-in &gt; Change sign-in or Wi-Fi</strong>.</p></details>
       <details><summary>I forgot the admin password</summary><p>There is no reset button. Write to <code>irisdynehq@gmail.com</code></p></details>
       <p><a href="setup.html">Set up a unit again: installation guide</a></p>
     </section>

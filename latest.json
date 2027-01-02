@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.89.0",
+    "version": "2.89.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.89.0.bota",
-      "size": 1666728
+      "file": "firmware-esp32dev-2.89.1.bota",
+      "size": 1666600
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.89.0.bota",
-      "size": 1686376
+      "file": "firmware-base_c3-2.89.1.bota",
+      "size": 1686264
     }
   },
   "watch": {
@@ -17,6 +17,15 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.89.1",
+      "watch": "0.45.6",
+      "items": [
+        "The sign-in screen no longer shows a reset button that could not be used there.",
+        "User guide: saving the stop point is described as it works, with new help for a new router or password."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.89.0",
       "watch": "0.45.6",
@@ -70,14 +79,6 @@
       "watch": "0.45.3",
       "items": [
         "Settings: Update now sits next to Check now; the Name and Position fields are level again."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.87.0",
-      "watch": "0.45.3",
-      "items": [
-        "Each unit shows the trip and RUN reports of its own car display. All cars shows everything."
       ],
       "guide": "use"
     }
