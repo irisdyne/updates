@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.90.0",
+    "version": "2.90.1",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.90.0.bota",
-      "size": 1664184
+      "file": "firmware-esp32dev-2.90.1.bota",
+      "size": 1664296
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.90.0.bota",
-      "size": 1683496
+      "file": "firmware-base_c3-2.90.1.bota",
+      "size": 1683624
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.90.1",
+      "watch": "0.45.6",
+      "items": [
+        "Larger text in the page header on computers and tablets."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.90.0",
       "watch": "0.45.6",
@@ -71,14 +79,6 @@
       "watch": "0.45.3",
       "items": [
         "After an update you sign in once, then one press signs in to all your units."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.87.2",
-      "watch": "0.45.3",
-      "items": [
-        "Times since something happened are shown in seconds, minutes or hours, and after a day as LONG TIME AGO."
       ],
       "guide": "use"
     }
