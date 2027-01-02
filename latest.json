@@ -12,11 +12,19 @@
     }
   },
   "watch": {
-    "version": "0.45.4",
-    "file": "watch-0.45.4.wota",
-    "size": 1540648
+    "version": "0.45.6",
+    "file": "watch-0.45.6.wota",
+    "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.89.0",
+      "watch": "0.45.6",
+      "items": [
+        "Car display: INCLINE follows the road much better while driving; pulling away and braking disturb it less."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.89.0",
       "watch": "0.45.4",
@@ -70,15 +78,6 @@
       "watch": "0.45.3",
       "items": [
         "Each unit shows the trip and RUN reports of its own car display. All cars shows everything."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.86.0",
-      "watch": "0.45.3",
-      "items": [
-        "Car display: INCLINE corrects a smaller tilt error while you drive, so it drifts less.",
-        "Trip reports: each report names its car, and the list is in the order of the drives."
       ],
       "guide": "use"
     }
