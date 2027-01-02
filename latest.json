@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.90.5",
+    "version": "2.90.6",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.90.5.bota",
-      "size": 1663240
+      "file": "firmware-esp32dev-2.90.6.bota",
+      "size": 1663256
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.90.5.bota",
-      "size": 1682552
+      "file": "firmware-base_c3-2.90.6.bota",
+      "size": 1682584
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.90.6",
+      "watch": "0.45.6",
+      "items": [
+        "The Full screen button looks like the Logout button; its icon is lit while full screen is on."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.90.5",
       "watch": "0.45.6",
@@ -72,14 +80,6 @@
       "items": [
         "The sign-in screen no longer shows a reset button that could not be used there.",
         "User guide: saving the stop point is described as it works, with new help for a new router or password."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.89.0",
-      "watch": "0.45.6",
-      "items": [
-        "Car display: INCLINE follows the road much better while driving; pulling away and braking disturb it less."
       ],
       "guide": "use"
     }
