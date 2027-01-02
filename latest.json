@@ -1,14 +1,14 @@
 {
   "format": 1,
   "base": {
-    "version": "2.89.1",
+    "version": "2.90.0",
     "esp32dev": {
-      "file": "firmware-esp32dev-2.89.1.bota",
-      "size": 1666600
+      "file": "firmware-esp32dev-2.90.0.bota",
+      "size": 1664184
     },
     "base_c3": {
-      "file": "firmware-base_c3-2.89.1.bota",
-      "size": 1686264
+      "file": "firmware-base_c3-2.90.0.bota",
+      "size": 1683496
     }
   },
   "watch": {
@@ -17,6 +17,14 @@
     "size": 1539864
   },
   "notes": [
+    {
+      "base": "2.90.0",
+      "watch": "0.45.6",
+      "items": [
+        "Forgot the password? It can now be changed over a USB cable with a small tool, and your settings stay."
+      ],
+      "guide": "use"
+    },
     {
       "base": "2.89.1",
       "watch": "0.45.6",
@@ -71,14 +79,6 @@
       "watch": "0.45.3",
       "items": [
         "Times since something happened are shown in seconds, minutes or hours, and after a day as LONG TIME AGO."
-      ],
-      "guide": "use"
-    },
-    {
-      "base": "2.87.1",
-      "watch": "0.45.3",
-      "items": [
-        "Settings: Update now sits next to Check now; the Name and Position fields are level again."
       ],
       "guide": "use"
     }
